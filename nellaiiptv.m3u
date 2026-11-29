@@ -35,10 +35,6 @@ rtmp://gjvtv.nellaiiptv.com/live/shygkw
 https://srv-i.maduraiiptv.in/live/righttv-hd/index.m3u8
 #EXTINF:-1 tvg-chno="12" tvg-id="301" tvg-name="RIGHT TV" tvg-logo="https://files.catbox.moe/bjqn2m.gif" group-title="Entertainment",12 RIGHT TV [RTMP]
 rtmp://righttv.stream.onecloudlive.in:1935/righttv/live
-#EXTINF:-1 tvg-chno="13" tvg-id="16" tvg-name="NAMMA GOPI TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/namma_gopi_tv_1770713623.webp" group-title="Entertainment",13 NAMMA GOPI TV
-https://cdn1.rojatv.cloud/nammagobi/tv/index.m3u8
-#EXTINF:-1 tvg-chno="13" tvg-id="16" tvg-name="NAMMA GOPI TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/namma_gopi_tv_1770713623.webp" group-title="Entertainment",13 NAMMA GOPI TV [RTMP]
-null
 #EXTINF:-1 tvg-chno="14" tvg-id="112" tvg-name="SHAKTHI TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/shakthi_tv_1770713832.webp" group-title="Entertainment",14 SHAKTHI TV
 https://stream.onecloudlive.in/sachintv/sakthitv/index.m3u8
 #EXTINF:-1 tvg-chno="14" tvg-id="112" tvg-name="SHAKTHI TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/shakthi_tv_1770713832.webp" group-title="Entertainment",14 SHAKTHI TV [RTMP]
@@ -243,6 +239,10 @@ null
 https://sanplayout.xyz/live2/retromusichd/playlist.m3u8
 #EXTINF:-1 tvg-chno="151" tvg-id="363" tvg-name="RETRO MUSIC TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1782119238.webp" group-title="Music",151 RETRO MUSIC TV [RTMP]
 
+#EXTINF:-1 tvg-chno="152" tvg-id="16" tvg-name="NAMMA GOPI TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/namma_gopi_tv_1770713623.webp" group-title="Entertainment",152 NAMMA GOPI TV
+https://cdn1.rojatv.cloud/nammagobi/tv/index.m3u8
+#EXTINF:-1 tvg-chno="152" tvg-id="16" tvg-name="NAMMA GOPI TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/namma_gopi_tv_1770713623.webp" group-title="Entertainment",152 NAMMA GOPI TV [RTMP]
+null
 #EXTINF:-1 tvg-chno="252" tvg-id="293" tvg-name="VTR TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1773206480.webp" group-title="Entertainment",252 VTR TV
 http://xstream.onecloudlive.in:8080/vtrtelevision/vtrhd/index.m3u8
 #EXTINF:-1 tvg-chno="252" tvg-id="293" tvg-name="VTR TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1773206480.webp" group-title="Entertainment",252 VTR TV [RTMP]
