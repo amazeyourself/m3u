@@ -132,7 +132,7 @@ https://account33.livebox.co.in/7GREEN4Khls/live.m3u8
 #EXTINF:-1 tvg-chno="35" tvg-id="409" tvg-name="7GREEN 4K TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1788351842.webp" group-title="Entertainment",35 7GREEN 4K TV [RTMP]
 
 #EXTINF:-1 tvg-chno="36" tvg-id="410" tvg-name="THARUN MOVIES TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1788352620.webp" group-title="Movies",36 THARUN MOVIES TV
-https://streaming.livebox.co.in/tharunmovieshls/live.m3u8
+https://streaming.livebox.co.in/Tharunmovieshls/live.m3u8
 #EXTINF:-1 tvg-chno="36" tvg-id="410" tvg-name="THARUN MOVIES TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1788352620.webp" group-title="Movies",36 THARUN MOVIES TV [RTMP]
 
 #EXTINF:-1 tvg-chno="37" tvg-id="192" tvg-name="KC MUSIC TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1771243192.webp" group-title="Music",37 KC MUSIC TV
@@ -147,9 +147,9 @@ rtmp://rtmp.applelive.in/gvkumaritv/gvkumaritv
 https://jayamtv-ott.tamilstream.in/jayamtv/sivakasi/playlist.m3u8
 #EXTINF:-1 tvg-chno="39" tvg-id="507" tvg-name="jayam tv sivakasi" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1788844184.webp" group-title="Entertainment",39 jayam tv sivakasi [RTMP]
 
-#EXTINF:-1 tvg-chno="40" tvg-id="540" tvg-name="V BHAKTHI TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1789917873.webp" group-title="Regional",40 V BHAKTHI TV
-https://siii.mystreams.in/live/vbhakthi/index.m3u8
-#EXTINF:-1 tvg-chno="40" tvg-id="540" tvg-name="V BHAKTHI TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1789917873.webp" group-title="Regional",40 V BHAKTHI TV [RTMP]
+#EXTINF:-1 tvg-chno="40" tvg-id="438" tvg-name="dharshantv" tvg-logo="" group-title="Regional",40 dharshantv
+https:\\cable91tataplay.akamaized.net\live\dharshantv\index.m3u8
+#EXTINF:-1 tvg-chno="40" tvg-id="438" tvg-name="dharshantv" tvg-logo="" group-title="Regional",40 dharshantv [RTMP]
 
 #EXTINF:-1 tvg-chno="41" tvg-id="402" tvg-name=" AADHAVANTAMIL TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1787291365.webp" group-title="Entertainment",41  AADHAVANTAMIL TV
 https://aadhavantamiltv-ashoka.tamilstream.in/aadhavantamiltv/aadhavantamiltv/playlist.m3u8
@@ -262,6 +262,10 @@ null
 #EXTINF:-1 tvg-chno="72" tvg-id="413" tvg-name="Puthiya Thalaimurai TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1787403355.webp" group-title="News",72 Puthiya Thalaimurai TV
 https://cdn.pishow.tv/ott/live/1261/master.m3u8
 #EXTINF:-1 tvg-chno="72" tvg-id="413" tvg-name="Puthiya Thalaimurai TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1787403355.webp" group-title="News",72 Puthiya Thalaimurai TV [RTMP]
+
+#EXTINF:-1 tvg-chno="73" tvg-id="484" tvg-name="M NADU TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1789368280.webp" group-title="News",73 M NADU TV
+https:\\cloudcdnplayer.mslivestream.net\mslivecdn\mnadu\index.m3u8
+#EXTINF:-1 tvg-chno="73" tvg-id="484" tvg-name="M NADU TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1789368280.webp" group-title="News",73 M NADU TV [RTMP]
 
 #EXTINF:-1 tvg-chno="74" tvg-id="414" tvg-name="News18 Tamil Nadu" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1787403794.webp" group-title="News",74 News18 Tamil Nadu
 https://n18syndication.akamaized.net/bpk-tv/News18_Tamil_Nadu_NW18_MOB/output01/master.m3u8
@@ -423,6 +427,26 @@ https://mntv.livebox.co.in/musichls/live.m3u8
 http://147.93.29.33:8888/theni/channel1/index.m3u8
 #EXTINF:-1 tvg-chno="117" tvg-id="582" tvg-name="ARUN TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1793792714.webp" group-title="Entertainment",117 ARUN TV [RTMP]
 null
+#EXTINF:-1 tvg-chno="118" tvg-id="436" tvg-name="athvan tv" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1795851021.webp" group-title="Entertainment",118 athvan tv
+https:\\yuppmumfta1.vgcdn.net\211125\athvantv\manifest.mpd
+#EXTINF:-1 tvg-chno="118" tvg-id="436" tvg-name="athvan tv" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1795851021.webp" group-title="Entertainment",118 athvan tv [RTMP]
+
+#EXTINF:-1 tvg-chno="119" tvg-id="289" tvg-name="MKSIX TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1795851157.webp" group-title="Entertainment",119 MKSIX TV
+https:\\mumt06.tangotv.in\qYyB8fXVMKSIX\index.m3u8
+#EXTINF:-1 tvg-chno="119" tvg-id="289" tvg-name="MKSIX TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1795851157.webp" group-title="Entertainment",119 MKSIX TV [RTMP]
+
+#EXTINF:-1 tvg-chno="120" tvg-id="244" tvg-name="MN TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1786972361.webp" group-title="Entertainment",120 MN TV
+https:\\mntv.livebox.co.in\mntvhls\live.m3u8
+#EXTINF:-1 tvg-chno="120" tvg-id="244" tvg-name="MN TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1786972361.webp" group-title="Entertainment",120 MN TV [RTMP]
+
+#EXTINF:-1 tvg-chno="128" tvg-id="327" tvg-name="MAKKAL TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1786947382.webp" group-title="Entertainment",128 MAKKAL TV
+https:\\5k8q87azdy4v-hls-live.wmncdn.net\MAKKAL\271ddf829afeece44d8732757fba1a66.sdp\playlist.m3u8
+#EXTINF:-1 tvg-chno="128" tvg-id="327" tvg-name="MAKKAL TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1786947382.webp" group-title="Entertainment",128 MAKKAL TV [RTMP]
+
+#EXTINF:-1 tvg-chno="129" tvg-id="384" tvg-name="MURASU TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1786946996.webp" group-title="News",129 MURASU TV
+https:\\fta.ektv.in\live\690\master.m3u8
+#EXTINF:-1 tvg-chno="129" tvg-id="384" tvg-name="MURASU TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1786946996.webp" group-title="News",129 MURASU TV [RTMP]
+
 #EXTINF:-1 tvg-chno="130" tvg-id="11" tvg-name="YAAL TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/aalaya_magimai_tv_1771225296.webp" group-title="Regional",130 YAAL TV
 http://198.144.149.206:8080/DINESH/YAALTV/index.m3u8?origin=github.com/amazeyourself&token=YAAL
 #EXTINF:-1 tvg-chno="130" tvg-id="11" tvg-name="YAAL TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/aalaya_magimai_tv_1771225296.webp" group-title="Regional",130 YAAL TV [RTMP]
@@ -531,6 +555,14 @@ rtmp://premium.7starcloud.com:1935/live/7starmusic
 https:\\d3arbp6l7f096k.cloudfront.net\v1\master\3722c60a815c199d9c0ef36c5b73da68a62b09d1\pb-gv6wgpbb4mgwk\playlist.m3u8?ads.ads_cdn=cf&ads.app_domain=APP_DOMAIN&ads.cdn=cf
 #EXTINF:-1 tvg-chno="233" tvg-id="266" tvg-name="NH TAMIL GOLD TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1795787110.webp" group-title="Entertainment",233 NH TAMIL GOLD TV [RTMP]
 
+#EXTINF:-1 tvg-chno="234" tvg-id="512" tvg-name="colors tami HD TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1789198544.webp" group-title="Entertainment",234 colors tami HD TV
+https:\\da86m1sqpm3o0.cloudfront.net\28072023\smil:colorstamilhd11.smil\playlist.m3u8
+#EXTINF:-1 tvg-chno="234" tvg-id="512" tvg-name="colors tami HD TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1789198544.webp" group-title="Entertainment",234 colors tami HD TV [RTMP]
+
+#EXTINF:-1 tvg-chno="235" tvg-id="514" tvg-name="KALAIGNAR TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1789198554.webp" group-title="Entertainment",235 KALAIGNAR TV
+https:\\segment.yuppcdn.net\240122\kalaignartv\playlist.m3u8
+#EXTINF:-1 tvg-chno="235" tvg-id="514" tvg-name="KALAIGNAR TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1789198554.webp" group-title="Entertainment",235 KALAIGNAR TV [RTMP]
+
 #EXTINF:-1 tvg-chno="236" tvg-id="268" tvg-name="SMCV TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1771900021.webp" group-title="Entertainment",236 SMCV TV
 http://27.124.71.27/Movies_Now/index.m3u8
 #EXTINF:-1 tvg-chno="236" tvg-id="268" tvg-name="SMCV TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1771900021.webp" group-title="Entertainment",236 SMCV TV [RTMP]
@@ -599,6 +631,10 @@ null
 https://mumt04.tangotv.in/m18aqlK4VASANTHTV/index.m3u8
 #EXTINF:-1 tvg-chno="350" tvg-id="552" tvg-name="VASANTH TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1790686498.webp" group-title="Entertainment",350 VASANTH TV [RTMP]
 
+#EXTINF:-1 tvg-chno="351" tvg-id="175" tvg-name="BHAGYAM TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1782117433.webp" group-title="Regional",351 BHAGYAM TV
+https:\\ott.bhagyam.net\hls\bhagyamweb\index-1409148900-now.m3u8
+#EXTINF:-1 tvg-chno="351" tvg-id="175" tvg-name="BHAGYAM TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1782117433.webp" group-title="Regional",351 BHAGYAM TV [RTMP]
+null
 #EXTINF:-1 tvg-chno="352" tvg-id="176" tvg-name="IDHAYAM TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1771243717.webp" group-title="Entertainment",352 IDHAYAM TV
 http://sanplayout.xyz/live2/idhayamtv/index.m3u8
 #EXTINF:-1 tvg-chno="352" tvg-id="176" tvg-name="IDHAYAM TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1771243717.webp" group-title="Entertainment",352 IDHAYAM TV [RTMP]
@@ -1262,6 +1298,10 @@ https://amg00861-terninternation-inwild-samsunguk-w5wic.amagi.tv/playlist/amg008
 #EXTINF:-1 tvg-chno="931" tvg-id="526" tvg-name="TTN TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1789364008.webp" group-title="Entertainment",931 TTN TV
 https://web.applelive.in/stream/ttntv/index.m3u8
 #EXTINF:-1 tvg-chno="931" tvg-id="526" tvg-name="TTN TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1789364008.webp" group-title="Entertainment",931 TTN TV [RTMP]
+
+#EXTINF:-1 tvg-chno="956" tvg-id="540" tvg-name="V BHAKTHI TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1789917873.webp" group-title="Regional",956 V BHAKTHI TV
+https://siii.mystreams.in/live/vbhakthi/index.m3u8
+#EXTINF:-1 tvg-chno="956" tvg-id="540" tvg-name="V BHAKTHI TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1789917873.webp" group-title="Regional",956 V BHAKTHI TV [RTMP]
 
 #EXTINF:-1 tvg-chno="1212" tvg-id="395" tvg-name="RIGHT TV SD" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1787209055.webp" group-title="Entertainment",1212 RIGHT TV SD
 https://srv-i.maduraiiptv.in/live/righttv-sd/index.m3u8
