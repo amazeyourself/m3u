@@ -113,3 +113,7 @@ http://velavantv-iptv.sscloud7.in/live/velavantv/index.m3u8
 http://198.144.149.206:8080/DINESH/PT/index.m3u8?token=YAAL
 #EXTINF:-1 tvg-id="62" tvg-chno="62" tvg-name="சாரா டிவி" tvg-logo="http://phoenixcreations.online/ott/jayamott/uploads/1785900010_WhatsApp Image 2026-08-04 at 9.34.30 PM.jpeg" tvg-region="",சாரா டிவி
 http://sarah.7starcloud.com:1935/live/sarahtv/live.m3u8
+#EXTINF:-1 tvg-id="63" tvg-chno="63" tvg-name="Bharathi Tv" tvg-logo="" tvg-region="",Bharathi Tv
+https://rtmphub.in/hls/bharathichannel/live/6NJr4zhjW3Dctj7aoEbvQ85CfhVokwPR/index.m3u8
+#EXTINF:-1 tvg-id="65" tvg-chno="65" tvg-name="ilantv" tvg-logo="" tvg-region="",ilantv
+https://rtmphub.in/hls/ilantv/live/YesMTyuJdQmyMeWf4ktWAQ3ELJSBSDTR/index.m3u8
