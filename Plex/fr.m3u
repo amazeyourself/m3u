@@ -229,8 +229,6 @@ https://jmp2.uk/plex-6430aa45fc3be5947780904e-60d4edd6b2fdec002c141123.m3u8
 https://jmp2.uk/plex-6430aa45fc3be5947780904e-67d9a3d663c5439aeaf61305.m3u8
 #EXTINF:-1 tvg-id="6430aa45fc3be5947780904e-69bb1f002028859eafc637e1" tvg-name="Legacy" tvg-logo="https://provider-static.plex.tv/epg/cms/production/10926a84-a943-418b-bd8f-885c7b212ef8/LEgacy_Light_Logo__4_RDX.png",Legacy
 https://jmp2.uk/plex-6430aa45fc3be5947780904e-69bb1f002028859eafc637e1.m3u8
-#EXTINF:-1 tvg-id="6430aa45fc3be5947780904e-656fbbd6dbcce28c3a41741b" tvg-name="Surf Cinema" tvg-logo="https://provider-static.plex.tv/epg/cms/production/a244db09-7052-4237-ab42-58bcb2b56fe1/SurfCinemaStacked-DarkBackground-1500x1000y.png",Surf Cinema
-https://jmp2.uk/plex-6430aa45fc3be5947780904e-656fbbd6dbcce28c3a41741b.m3u8
 #EXTINF:-1 tvg-id="6430aa45fc3be5947780904e-63894c1965b848bf2c8a7800" tvg-name="5-Minute Crafts" tvg-logo="https://provider-static.plex.tv/epg/cms/production/52b33d5e-f48e-472d-896c-94759eccc1e4/5-Minute_Crafts_1500x1000_White.png",5-Minute Crafts
 https://jmp2.uk/plex-6430aa45fc3be5947780904e-63894c1965b848bf2c8a7800.m3u8
 #EXTINF:-1 tvg-id="6430aa45fc3be5947780904e-68caada21fabab6eb2e99331" tvg-name="Bassmaster" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f6d14e42-d9be-4f81-893f-cb676d32c473/BassmasterChannel_DarkBackground_-_Will_Flowers.png",Bassmaster
@@ -383,7 +381,7 @@ https://jmp2.uk/plex-6430aa45fc3be5947780904e-62ba4aaff663580a7238f327.m3u8
 https://jmp2.uk/plex-6430aa45fc3be5947780904e-639b8d803f4612cc150a5721.m3u8
 #EXTINF:-1 tvg-id="6430aa45fc3be5947780904e-689e1f0dd84bfb3d54b6756f" tvg-name="Bizaar" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f40521f6-1074-4664-b673-96a2eab164a0/Bizaar_Logo_For_Dark_Background_-_1500_x_1000_-_Michael_Bromberg.png",Bizaar
 https://jmp2.uk/plex-6430aa45fc3be5947780904e-689e1f0dd84bfb3d54b6756f.m3u8
-#EXTINF:-1 tvg-id="6430aa45fc3be5947780904e-67884bd6d37f2fd48d6220db" tvg-name="Creator Television" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f33d90dc-14d4-4034-8959-30dac5ed085c/CTV-WHITE_PINK_4RDXx.png",Creator Television
+#EXTINF:-1 tvg-id="6430aa45fc3be5947780904e-67884bd6d37f2fd48d6220db" tvg-name="Creator TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c9314545-2c15-4149-b2fe-92223dbe1b24/CreatorTV-Logo-whitepink_-_Kristi_HillRDX.png",Creator TV
 https://jmp2.uk/plex-6430aa45fc3be5947780904e-67884bd6d37f2fd48d6220db.m3u8
 #EXTINF:-1 tvg-id="6430aa45fc3be5947780904e-652875586425fdb1f32d2169" tvg-name="World Surf League 24/7" tvg-logo="https://provider-static.plex.tv/epg/cms/production/b4cf623f-e45e-4706-ba5c-fdf92a9e1e44/WSL_WHITE_LOGO.png",World Surf League 24/7
 https://jmp2.uk/plex-6430aa45fc3be5947780904e-652875586425fdb1f32d2169.m3u8
