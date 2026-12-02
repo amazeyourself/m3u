@@ -57,7 +57,7 @@ https://jmp2.uk/stvp-ES4700001VS
 https://jmp2.uk/stvp-ES4300006I4
 #EXTINF:-1 tvg-id="ES4400002LI" tvg-name="Mi Casa" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES4400002LI_20260707T050954SQUARE.png",Mi Casa
 https://jmp2.uk/stvp-ES4400002LI
-#EXTINF:-1 tvg-id="ES1700003C6" tvg-name="CJ ENM K-Novela en Español" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1700003C6_20261201T052754SQUARE.png",CJ ENM K-Novela en Español
+#EXTINF:-1 tvg-id="ES1700003C6" tvg-name="CJ ENM K-Novelas en Español" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1700003C6_20261201T052754SQUARE.png",CJ ENM K-Novelas en Español
 https://jmp2.uk/stvp-ES1700003C6
 #EXTINF:-1 tvg-id="ES400002P5" tvg-name="Cuéntame cómo pasó" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES400002P5_20261124T072646SQUARE.png",Cuéntame cómo pasó
 https://jmp2.uk/stvp-ES400002P5
@@ -105,7 +105,7 @@ https://jmp2.uk/stvp-ESBC1400001L8
 https://jmp2.uk/stvp-ESBD190000137
 #EXTINF:-1 tvg-id="ESBD36000026Z" tvg-name="CNBC" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBD36000026Z_20260317T034118SQUARE.png",CNBC
 https://jmp2.uk/stvp-ESBD36000026Z
-#EXTINF:-1 tvg-id="ES2300004XW" tvg-name="Al Jazeera" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2300004XW_20251118T015346SQUARE.png",Al Jazeera
+#EXTINF:-1 tvg-id="ES2300004XW" tvg-name="Al Jazeera" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES2300004XW_20261202T005450SQUARE.png",Al Jazeera
 https://jmp2.uk/stvp-ES2300004XW
 #EXTINF:-1 tvg-id="ES34000039I" tvg-name="CNN en Español" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES34000039I_20260622T063630SQUARE.png",CNN en Español
 https://jmp2.uk/stvp-ES34000039I
@@ -305,6 +305,10 @@ https://jmp2.uk/stvp-ES1700005ME
 https://jmp2.uk/stvp-ES3900001QG
 #EXTINF:-1 tvg-id="ES1000001EF" tvg-name="SMTOWN" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1000001EF_20261201T052720SQUARE.png",SMTOWN
 https://jmp2.uk/stvp-ES1000001EF
+#EXTINF:-1 tvg-id="ES4100006L1" tvg-name="Holiday Fireplace Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES4100006L1_20261201T052824SQUARE.png",Holiday Fireplace Vibes
+https://jmp2.uk/stvp-ES4100006L1
+#EXTINF:-1 tvg-id="ES41000054B" tvg-name="Christmas Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES41000054B_20261201T052816SQUARE.png",Christmas Vibes
+https://jmp2.uk/stvp-ES41000054B
 #EXTINF:-1 tvg-id="ESBA1500001C4" tvg-name="Deluxe Lounge HD" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ESBA1500001C4_20260915T043012SQUARE.png",Deluxe Lounge HD
 https://jmp2.uk/stvp-ESBA1500001C4
 #EXTINF:-1 tvg-id="ES190000224" tvg-name="Cozy Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES190000224_20260528T055738SQUARE.png",Cozy Vibes
@@ -313,7 +317,7 @@ https://jmp2.uk/stvp-ES190000224
 https://jmp2.uk/stvp-ES1900003JT
 #EXTINF:-1 tvg-id="ES1800006ZS" tvg-name="Rainy Day Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1800006ZS_20260528T055835SQUARE.png",Rainy Day Vibes
 https://jmp2.uk/stvp-ES1800006ZS
-#EXTINF:-1 tvg-id="ES1800009VX" tvg-name="Fall Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1800009VX_20261201T052731SQUARE.png",Fall Vibes
+#EXTINF:-1 tvg-id="ES1800009VX" tvg-name="Winter Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1800009VX_20261201T052731SQUARE.png",Winter Vibes
 https://jmp2.uk/stvp-ES1800009VX
 #EXTINF:-1 tvg-id="ES1800007GH" tvg-name="Island Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ES1800007GH_20260528T055756SQUARE.png",Island Vibes
 https://jmp2.uk/stvp-ES1800007GH

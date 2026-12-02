@@ -19,6 +19,8 @@ https://jmp2.uk/stvp-AT2800001N5
 https://jmp2.uk/stvp-AT320000879
 #EXTINF:-1 tvg-id="AT500002TW" tvg-name="The Graham Norton Show" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT500002TW_20260622T063014SQUARE.png",The Graham Norton Show
 https://jmp2.uk/stvp-AT500002TW
+#EXTINF:-1 tvg-id="AT2800006N0" tvg-name="TV total" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT2800006N0_20261201T052105SQUARE.png",TV total
+https://jmp2.uk/stvp-AT2800006N0
 #EXTINF:-1 tvg-id="AT3800001SY" tvg-name="Dhar Mann TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT3800001SY_20251111T013639SQUARE.png",Dhar Mann TV
 https://jmp2.uk/stvp-AT3800001SY
 #EXTINF:-1 tvg-id="AT32000109U" tvg-name="Ladykracher" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT32000109U_20260324T040408SQUARE.png",Ladykracher
@@ -213,6 +215,8 @@ https://jmp2.uk/stvp-ATBA2200008XN
 https://jmp2.uk/stvp-ATBD1500003ES
 #EXTINF:-1 tvg-id="ATAJ0500433A" tvg-name="Sportdigital Free" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATAJ0500433A_20250527T015549SQUARE.png",Sportdigital Free
 https://jmp2.uk/stvp-ATAJ0500433A
+#EXTINF:-1 tvg-id="AT28000054P" tvg-name="Find the Pro" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT28000054P_20261201T052054SQUARE.png",Find the Pro
+https://jmp2.uk/stvp-AT28000054P
 #EXTINF:-1 tvg-id="AT3200009QJ" tvg-name="GRIP - Das Motormagazin" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT3200009QJ_20260528T052717SQUARE.png",GRIP - Das Motormagazin
 https://jmp2.uk/stvp-AT3200009QJ
 #EXTINF:-1 tvg-id="ATBD2600011EO" tvg-name="Motorvision" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBD2600011EO_20250107T022147SQUARE.png",Motorvision
@@ -257,6 +261,10 @@ https://jmp2.uk/stvp-ATAJ0500451A
 https://jmp2.uk/stvp-AT44000011M
 #EXTINF:-1 tvg-id="AT700006W8" tvg-name="Rolling Stones Takeover" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT700006W8_20260707T052750SQUARE.png",Rolling Stones Takeover
 https://jmp2.uk/stvp-AT700006W8
+#EXTINF:-1 tvg-id="AT4100004H9" tvg-name="Holiday Fireplace Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT4100004H9_20261201T055014SQUARE.png",Holiday Fireplace Vibes
+https://jmp2.uk/stvp-AT4100004H9
+#EXTINF:-1 tvg-id="AT41000030J" tvg-name="Christmas Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT41000030J_20261201T055007SQUARE.png",Christmas Vibes
+https://jmp2.uk/stvp-AT41000030J
 #EXTINF:-1 tvg-id="ATAJ0500413A" tvg-name="Deluxe Lounge HD" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATAJ0500413A_20260915T034813SQUARE.png",Deluxe Lounge HD
 https://jmp2.uk/stvp-ATAJ0500413A
 #EXTINF:-1 tvg-id="AT2000006OM" tvg-name="Cozy Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT2000006OM_20260609T041706SQUARE.png",Cozy Vibes
@@ -265,7 +273,7 @@ https://jmp2.uk/stvp-AT2000006OM
 https://jmp2.uk/stvp-AT2000010RT
 #EXTINF:-1 tvg-id="AT20000098I" tvg-name="Rainy Day Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT20000098I_20260609T041752SQUARE.png",Rainy Day Vibes
 https://jmp2.uk/stvp-AT20000098I
-#EXTINF:-1 tvg-id="AT2000011A3" tvg-name="Fall Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT2000011A3_20261201T052039SQUARE.png",Fall Vibes
+#EXTINF:-1 tvg-id="AT2000011A3" tvg-name="Winter Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT2000011A3_20261201T052039SQUARE.png",Winter Vibes
 https://jmp2.uk/stvp-AT2000011A3
 #EXTINF:-1 tvg-id="AT20000077X" tvg-name="Island Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT20000077X_20260609T041729SQUARE.png",Island Vibes
 https://jmp2.uk/stvp-AT20000077X
