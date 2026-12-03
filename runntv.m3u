@@ -1,4 +1,12 @@
 #EXTM3U
+#EXTINF:-1 tvg-id="40" tvg-name="NH BollyFlix" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/BLYFLX/TV/thumbnail/6a1057f7-2779-44a6-aed2-5e7e31aa821d.png" group-title="Movies",NH BollyFlix
+https://nh-runntv-blyflx.cdn.runn.tv/nhstdz/stream/blyflx/playlist.m3u8
+#EXTINF:-1 tvg-id="39" tvg-name="NH BollyGold" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/BLYGLD/TV/thumbnail/eaf5477a-82cb-45f8-a200-2c8c136e57b7.png" group-title="Movies",NH BollyGold
+https://nh-runntv-blygld.cdn.runn.tv/nhstdz/stream/blygld/playlist.m3u8
+#EXTINF:-1 tvg-id="41" tvg-name="NH BollyRaga" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/BLYRAG/TV/thumbnail/ee2bcbec-b42c-4179-b3d5-57d780349c0d.png" group-title="Music",NH BollyRaga
+https://nh-runntv-blyrag.cdn.runn.tv/nhstdz/stream/blyrag/playlist.m3u8
+#EXTINF:-1 tvg-id="97" tvg-name="Saga Music" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/SAGMUS/TV/thumbnail/47a678fe-4bee-4ebe-8351-590475ca8591.png" group-title="Music",Saga Music
+https://runntv.kableone.com/hls/live/2111218/SagaMusic/master.m3u8
 #EXTINF:-1 tvg-id="4" tvg-name="Pocket Films" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/P_PKTFLM/TV/thumbnail/logo_web.png" group-title="Entertainment",Pocket Films
 https://pktflm.cdn.runn.tv/runntv/stream/p_pktflm/playlist.m3u8
 #EXTINF:-1 tvg-id="38" tvg-name="Pitaara Comedy" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/PITCOM/TV/thumbnail/ef6777fd-5ad9-40d1-9aae-d28c5ca8881b.png" group-title="Entertainment",Pitaara Comedy
@@ -19,10 +27,6 @@ https://gtc.ottlive.co.in/gtcpunjabi/index.m3u8
 https://gtc.ottlive.co.in/punjabshort/index.m3u8
 #EXTINF:-1 tvg-id="138" tvg-name="Kutingg" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/KUTING/TV/thumbnail/c7705409-db88-486a-9667-6a5b1c31539c.png" group-title="Entertainment",Kutingg
 https://balajitelefilms-runntv.vgcdn.net/vglive-sk-864130/v1/019d675553f51ea540a815e5635b31/019d67562bdd1ea540a815e5635b34/playlist.m3u8
-#EXTINF:-1 tvg-id="40" tvg-name="NH BollyFlix" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/BLYFLX/TV/thumbnail/6a1057f7-2779-44a6-aed2-5e7e31aa821d.png" group-title="Movies",NH BollyFlix
-https://nh-runntv-blyflx.cdn.runn.tv/nhstdz/stream/blyflx/playlist.m3u8
-#EXTINF:-1 tvg-id="39" tvg-name="NH BollyGold" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/BLYGLD/TV/thumbnail/eaf5477a-82cb-45f8-a200-2c8c136e57b7.png" group-title="Movies",NH BollyGold
-https://nh-runntv-blygld.cdn.runn.tv/nhstdz/stream/blygld/playlist.m3u8
 #EXTINF:-1 tvg-id="31" tvg-name="News Nation" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/NEWNAT/TV/thumbnail/NEWS NATION Channel Logo.png" group-title="News & Opinion",News Nation
 https://newsnation.cdn.runn.tv/national/master_nnna_runntv.m3u8
 #EXTINF:-1 tvg-id="36" tvg-name="News State UP/UK" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/NNATUK/TV/thumbnail/41a67ed0-e6ce-42f5-8b3a-e77ce5488927.png" group-title="News & Opinion",News State UP/UK
@@ -35,10 +39,6 @@ https://newsnation.cdn.runn.tv/nnbrjh/master_nnbrjh_runntv.m3u8
  https://newsnation.cdn.runn.tv/nnpunj/master_nnpunj_runntv.m3u8
 #EXTINF:-1 tvg-id="107" tvg-name="GTC News" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/GTCNEW/TV/thumbnail/990649f4-e2ab-41da-a027-7a339d73f380.png" group-title="News & Opinion",GTC News
 https://gtc.ottlive.co.in/gtcnews/index.m3u8
-#EXTINF:-1 tvg-id="41" tvg-name="NH BollyRaga" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/BLYRAG/TV/thumbnail/ee2bcbec-b42c-4179-b3d5-57d780349c0d.png" group-title="Music",NH BollyRaga
-https://nh-runntv-blyrag.cdn.runn.tv/nhstdz/stream/blyrag/playlist.m3u8
-#EXTINF:-1 tvg-id="97" tvg-name="Saga Music" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/SAGMUS/TV/thumbnail/47a678fe-4bee-4ebe-8351-590475ca8591.png" group-title="Music",Saga Music
-https://runntv.kableone.com/hls/live/2111218/SagaMusic/master.m3u8
 #EXTINF:-1 tvg-id="66" tvg-name="Divya TV" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/DIVDIV/TV/thumbnail/e7329e55-14b3-4c0d-9704-c54725f7c48a.png" group-title="Devotional",Divya TV
 https://pitaaratv.cdn.runn.tv/ptnr-RunnTV/title-DivyaTV/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/vglive-sk-906482/playlist.m3u8
 #EXTINF:-1 tvg-id="99" tvg-name="Sikh Ratnavali" tvg-logo="https://dnuk7lvye3m03.cloudfront.net/runntv/platform/channels/SIKRAT/TV/thumbnail/8804f72d-4fa7-4f10-885f-9232ea32b541.png" group-title="Devotional",Sikh Ratnavali
