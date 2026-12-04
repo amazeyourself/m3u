@@ -1,302 +1,292 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/amazeyourself/epg/epg/neotv.xml.gz"
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/amazeyourself/epg/epg/olitv.xml.gz"
-#EXTINF:-1 tvg-id="Newsnation" tvg-chno="180" tvg-name="News Nation" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/news-nation-1732293745825-1739730543958.png" group-title="News",News Nation
+#EXTINF:-1 tvg-id="Newsnation" tvg-chno="180" tvg-name="News Nation" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/news-nation-1732293745825-1739730543958.webp" group-title="News",News Nation
 https://nn-khabriyatv.originein.in/nntv/national/master_nnna_khabriyatv.m3u8
-#EXTINF:-1 tvg-id="" tvg-chno="220" tvg-name="Live Times" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/livetimes-1776462448775.jpg" group-title="News",Live Times
+#EXTINF:-1 tvg-id="" tvg-chno="220" tvg-name="Live Times" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/livetimes-1776462448775.webp" group-title="News",Live Times
 https://stream.ottlive.co.in/livetimetv/index.m3u8
-#EXTINF:-1 tvg-id="BharatExpress" tvg-chno="240" tvg-name="Bharat Express" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/bharat-express-1732294980651.png" group-title="News",Bharat Express
+#EXTINF:-1 tvg-id="BharatExpress" tvg-chno="240" tvg-name="Bharat Express" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/bharat-express-1732294980651.webp" group-title="News",Bharat Express
 https://stream.ottlive.co.in/bharatexpress/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-chno="270" tvg-name="India Daily" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/idl-1750947582479.jpg" group-title="News",India Daily
+#EXTINF:-1 tvg-id="" tvg-chno="270" tvg-name="India Daily" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/idl-1750947582479.webp" group-title="News",India Daily
 https://cdn.ottlive.co.in/indiadailylive/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-chno="280" tvg-name="Sadhna Plus News" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/Sadhna-Plus-News-1650909668460.jpg" group-title="News",Sadhna Plus News
+#EXTINF:-1 tvg-id="" tvg-chno="280" tvg-name="Sadhna Plus News" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/Sadhna-Plus-News-1650909668460.webp" group-title="News",Sadhna Plus News
 https://6n3yow8pl9ok-hls-live.5centscdn.com/sadhananewstv/live.stream/chunks.m3u8
-#EXTINF:-1 tvg-id="Aaj Ki Khabar" tvg-chno="290" tvg-name="Aaj Ki Khabar" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/aj-1755813648475.jpg" group-title="News",Aaj Ki Khabar
+#EXTINF:-1 tvg-id="Aaj Ki Khabar" tvg-chno="290" tvg-name="Aaj Ki Khabar" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/aj-1755813648475.webp" group-title="News",Aaj Ki Khabar
 https://stream.ottlive.co.in/aajkikhabar/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-chno="330" tvg-name="Bonus Business" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/bonus-1792417058870.jpg" group-title="News",Bonus Business
+#EXTINF:-1 tvg-id="" tvg-chno="330" tvg-name="Bonus Business" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/bonus-1792417058870.webp" group-title="News",Bonus Business
 https://stream.ottlive.co.in/thebonus/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-chno="340" tvg-name="Amar Ujala" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/au-channel-1768321022681.jpg" group-title="News",Amar Ujala
+#EXTINF:-1 tvg-id="" tvg-chno="340" tvg-name="Amar Ujala" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/au-channel-1768321022681.webp" group-title="News",Amar Ujala
 https://ssai.aniview.com/api/v1/hls/stream.m3u8?AV_PUBLISHERID=671b62be995a1cf780079b55&AV_CHANNELID=&AVS_SSAIID=6a09dadf1894bf701301d6a6&AVS_SOURCE=https%3A%2F%2Fstream.ottlive.co.in%2Famarujalatv%2Findex.m3u8&AVS_STREAM_TYPE=LIVE&AVS_STREAM_FORMAT=HLS&AVS_TEMPLATE=IN_APP&AVS_ADSERVER_RESPONSE_TYPE=VAST&AVS_NOMARK=true&ssai=1
-#EXTINF:-1 tvg-id="" tvg-chno="380" tvg-name="C News Bharat" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/ChanJor-1762193506271.jpg" group-title="News",C News Bharat
+#EXTINF:-1 tvg-id="" tvg-chno="380" tvg-name="C News Bharat" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/ChanJor-1762193506271.webp" group-title="News",C News Bharat
 https://legitpro.co.in/cnews/cnews/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="Bollywood Masala" tvg-chno="820" tvg-name="Bollywood Masala" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/bm-1767112336664.jpg" group-title="Entertainment",Bollywood Masala
+#EXTINF:-1 tvg-id="Bollywood Masala" tvg-chno="820" tvg-name="Bollywood Masala" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/bm-1767112336664.webp" group-title="Entertainment",Bollywood Masala
 https://lamhas.net/bollywoodmasala/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-chno="830" tvg-name="Swastik Stories" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/swastik-1775043332365.jpg" group-title="Entertainment",Swastik Stories
+#EXTINF:-1 tvg-id="" tvg-chno="830" tvg-name="Swastik Stories" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/swastik-1775043332365.webp" group-title="Entertainment",Swastik Stories
 https://amg14122-amg14122c1-amgplt0835.playout.now3.amagi.tv/playout/amg14122/amg14122c1/amgplt0835/amgplt0835.m3u8
-#EXTINF:-1 tvg-id="ComedyTadka" tvg-chno="880" tvg-name="Comedy Tadka" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/comedy-tadka-1731693885418.jpg" group-title="Entertainment",Comedy Tadka
+#EXTINF:-1 tvg-id="ComedyTadka" tvg-chno="880" tvg-name="Comedy Tadka" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/comedy-tadka-1731693885418.webp" group-title="Entertainment",Comedy Tadka
 https://streams2.sofast.tv/ptnr-khabriya/title-Comedy_Tadka_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/fe323c2c-f5d1-469c-91cc-c35b9324bd6f/master.m3u8?ads.app_storeid=com.neotv.app&ads.app_storeurl=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.neotv.app&ads.app_name=NeoTV+&ads.language=EN&ads.inapp_browser=inapp&ads.w=1080&ads.h=720&ads.os_code=2&ads.device_type_code=3&ads.us_privacy=1NYN&ads.coppa=0&ads.lmt=0
-#EXTINF:-1 tvg-id="Bollywood4u" tvg-chno="890" tvg-name="Bollywood 4U" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/Bollywood4u logo-1705933938127.png" group-title="Entertainment",Bollywood 4U
+#EXTINF:-1 tvg-id="Bollywood4u" tvg-chno="890" tvg-name="Bollywood 4U" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/bollywood4u-1783424955772-1796357289965.webp" group-title="Entertainment",Bollywood 4U
 https://streams2.sofast.tv/ptnr-Khabriya/title-BOLLYWOOD-4U-ENG_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/ab3710a6-be03-4a66-94c0-aea1d893c1ca/manifest.m3u8?ads.app_storeid=com.neotv.app&ads.app_storeurl=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.neotv.app&ads.app_name=NeoTV+&ads.language=EN&ads.inapp_browser=inapp&ads.w=1080&ads.h=720&ads.os_code=2&ads.device_type_code=3&ads.us_privacy=1NYN&ads.coppa=0&ads.lmt=0
-#EXTINF:-1 tvg-id="Color Blind" tvg-chno="900" tvg-name="CB" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/CB2-1762193734626.jpg" group-title="Entertainment",CB
+#EXTINF:-1 tvg-id="Color Blind" tvg-chno="900" tvg-name="CB" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/CB2-1762193734626.webp" group-title="Entertainment",CB
 https://streams2.sofast.tv/ptnr-Khabriya/title-COLOUR-BLIND-ENG_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/bd8246ea-5735-4af5-8009-99309c4c8070/manifest.m3u8?ads.app_storeid=com.neotv.app&ads.app_storeurl=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.neotv.app&ads.app_name=NeoTV+&ads.language=EN&ads.inapp_browser=inapp&ads.w=1080&ads.h=720&ads.os_code=2&ads.device_type_code=3&ads.us_privacy=1NYN&ads.coppa=0&ads.lmt=0
-#EXTINF:-1 tvg-id="Sadhana" tvg-chno="1020" tvg-name="SADHNA TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/sadhna-1776463668469.jpg" group-title="Religious",SADHNA TV
+#EXTINF:-1 tvg-id="Sadhana" tvg-chno="1020" tvg-name="SADHNA TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/sadhna-1776463668469.webp" group-title="Religious",SADHNA TV
 https://6n3yow8pl9ok-hls-live.5centscdn.com/sadhanalivetv/live.stream/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-chno="1050" tvg-name="Bless TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/Untitled design-1734652842919.jpeg" group-title="Religious",Bless TV
+#EXTINF:-1 tvg-id="" tvg-chno="1050" tvg-name="Bless TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/bless-tv-1796357423986.webp" group-title="Religious",Bless TV
 https://932y483pdjv8-hls-live.5centscdn.com/blesstv/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="Pitaara" tvg-chno="2000" tvg-name="Pitaara TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/pitaara-1722633239590-1739730034535.jpg" group-title="Entertainment",Pitaara TV
+#EXTINF:-1 tvg-id="Pitaara" tvg-chno="2000" tvg-name="Pitaara TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/pitaara-1722633239590-1739730034535.webp" group-title="Entertainment",Pitaara TV
 https://janya-pitaaralive.akamaized.net/ptnr-Khabriya/title-PitaaraTV_SSAI/v1/vglive-sk-326599/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-chno="2010" tvg-name="PTC Punjabi Canada" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/ptc-1767392027848.jpg" group-title="Entertainment",PTC Punjabi Canada
+#EXTINF:-1 tvg-id="" tvg-chno="2010" tvg-name="PTC Punjabi Canada" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/ptc-1767392027848.webp" group-title="Entertainment",PTC Punjabi Canada
 https://stream.ottlive.co.in/ptccanada/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-chno="2020" tvg-name="GTC Punjabi" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/gtc-1774906973031.jpg" group-title="Entertainment",GTC Punjabi
+#EXTINF:-1 tvg-id="" tvg-chno="2020" tvg-name="GTC Punjabi" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/gtc-1774906973031.webp" group-title="Entertainment",GTC Punjabi
 https://stream.ottlive.co.in/gtcpunjabi/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-chno="2040" tvg-name="Knock TV Punjabi" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/knock-tv-1777673558733.jpg" group-title="Entertainment",Knock TV Punjabi
+#EXTINF:-1 tvg-id="" tvg-chno="2040" tvg-name="Knock TV Punjabi" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/knock-tv-1777673558733.webp" group-title="Entertainment",Knock TV Punjabi
 https://knocktv.wiseplayout.com/Knock_TV/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-chno="2050" tvg-name="Pure Pink Punjabi" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/pure-pink-1777672998614.jpg" group-title="Entertainment",Pure Pink Punjabi
+#EXTINF:-1 tvg-id="" tvg-chno="2050" tvg-name="Pure Pink Punjabi" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/pure-pink-1777672998614.webp" group-title="Entertainment",Pure Pink Punjabi
 https://knocktv1.wiseplayout.com/PurePink/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-chno="2070" tvg-name="Sanjha TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/1000115688-1771023397782.jpg" group-title="Entertainment",Sanjha TV
+#EXTINF:-1 tvg-id="" tvg-chno="2070" tvg-name="Sanjha TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/1000115688-1771023397782.webp" group-title="Entertainment",Sanjha TV
 https://livestream.unlimitedcdn.com/sanjhatv/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-chno="2080" tvg-name="Daily Post" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/dailypost-1774906333492.jpg" group-title="Entertainment",Daily Post
+#EXTINF:-1 tvg-id="" tvg-chno="2080" tvg-name="Daily Post" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/dailypost-1774906333492.webp" group-title="Entertainment",Daily Post
 https://stream.ottlive.co.in/dailypost/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-chno="2090" tvg-name="Vii Media" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/vii-media-1774023100562.jpg" group-title="Entertainment",Vii Media
+#EXTINF:-1 tvg-id="" tvg-chno="2090" tvg-name="Vii Media" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/vii-media-1774023100562.webp" group-title="Entertainment",Vii Media
 https://viimediacdn.wiseplayout.com/viimedia/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-chno="2100" tvg-name="Desi Channel" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/Desi-1771023786778.jpg" group-title="Entertainment",Desi Channel
+#EXTINF:-1 tvg-id="" tvg-chno="2100" tvg-name="Desi Channel" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/Desi-1771023786778.webp" group-title="Entertainment",Desi Channel
 https://livestream.unlimitedcdn.com/agm-dc/desi-channel/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-chno="2110" tvg-name="Punjab Mail USA" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/375062410_746674004142191_3679713481887418192_n-1695131283758.jpg" group-title="News",Punjab Mail USA
+#EXTINF:-1 tvg-id="" tvg-chno="2110" tvg-name="Punjab Mail USA" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/375062410_746674004142191_3679713481887418192_n-1695131283758.webp" group-title="News",Punjab Mail USA
 https://cdn12.henico.net:8443/live/punjabmailusa/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-chno="2120" tvg-name="TV NRI Canada" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/286040681_5114536905296977_5286246418919181607_n-1695221089105.jpg" group-title="News",TV NRI Canada
+#EXTINF:-1 tvg-id="" tvg-chno="2120" tvg-name="TV NRI Canada" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/286040681_5114536905296977_5286246418919181607_n-1695221089105.webp" group-title="News",TV NRI Canada
 https://streamer12.vdn.dstreamone.net/nritv/nritv/chunks.m3u8
-#EXTINF:-1 tvg-id="" tvg-chno="2130" tvg-name="Tabbar Hits" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/z-1755812800468.jpg" group-title="Movies",Tabbar Hits
-https://stream.ottlive.co.in/tabbarhits/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-chno="2130" tvg-name="D5 Punjabi" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/Hitube_JO6tXXNanI_2024_11_17_07_19_19 2-1731846120764.jpg" group-title="News",D5 Punjabi
+#EXTINF:-1 tvg-id="" tvg-chno="2130" tvg-name="D5 Punjabi" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/d5-1796357579498.webp" group-title="News",D5 Punjabi
 https://d5.tv360.ca/p/3453/live/cd5live.m3u8
-#EXTINF:-1 tvg-id="Balleballe" tvg-chno="2140" tvg-name="Balle Balle" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/balle-balle-min-1732294422434.png" group-title="Music",Balle Balle
+#EXTINF:-1 tvg-id="" tvg-chno="2130" tvg-name="Tabbar Hits" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/z-1755812800468.webp" group-title="Movies",Tabbar Hits
+https://stream.ottlive.co.in/tabbarhits/index.m3u8
+#EXTINF:-1 tvg-id="Balleballe" tvg-chno="2140" tvg-name="Balle Balle" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/balle-balle-min-1732294422434.webp" group-title="Music",Balle Balle
 https://mcncdndigital.com/balleballetv/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 tvg-id="" tvg-chno="2150" tvg-name="Hamdard TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/hamdard-tv-1650133223593.png" group-title="News",Hamdard TV
+#EXTINF:-1 tvg-id="" tvg-chno="2150" tvg-name="Hamdard TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/hamdard-tv-1650133223593.webp" group-title="News",Hamdard TV
 https://tv.hamdardtv.com/hamdard/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="Garv Gurbani" tvg-chno="2190" tvg-name="Gurbani TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/gurbani-tv-1739452049033-1744825317965.jpg" group-title="Religious",Gurbani TV
+#EXTINF:-1 tvg-id="Garv Gurbani" tvg-chno="2190" tvg-name="Gurbani TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/gurbani-tv-1739452049033-1744825317965.webp" group-title="Religious",Gurbani TV
 https://stream.ottlive.co.in/distrogarvgurbani/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-chno="2210" tvg-name="Gur Ki Bani" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/1000115691-1771023142514.jpg" group-title="Religious",Gur Ki Bani
+#EXTINF:-1 tvg-id="" tvg-chno="2210" tvg-name="Gur Ki Bani" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/1000115691-1771023142514.webp" group-title="Religious",Gur Ki Bani
 https://livestream.unlimitedcdn.com/gurkibani/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-chno="2220" tvg-name="Knock Bhakti Punjabi" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/KNOCK-BHAKTI-1778019474657.jpg" group-title="Religious",Knock Bhakti Punjabi
+#EXTINF:-1 tvg-id="" tvg-chno="2220" tvg-name="Knock Bhakti Punjabi" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/KNOCK-BHAKTI-1778019474657.webp" group-title="Religious",Knock Bhakti Punjabi
 https://knocktv2.wiseplayout.com/Knock_Bhakti_EST/master.m3u8
-#EXTINF:-1 tvg-id="Rozana Spokesman" tvg-chno="2300" tvg-name="Roazana Spokesman" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/rz-1755813141621.jpg" group-title="News",Roazana Spokesman
+#EXTINF:-1 tvg-id="Rozana Spokesman" tvg-chno="2300" tvg-name="Roazana Spokesman" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/rz-1755813141621.webp" group-title="News",Roazana Spokesman
 https://stream.ottlive.co.in/spokesman/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-chno="2320" tvg-name="GTC News" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/gtc-1768862639236.jpg" group-title="News",GTC News
+#EXTINF:-1 tvg-id="" tvg-chno="2320" tvg-name="GTC News" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/gtc-1768862639236.webp" group-title="News",GTC News
 https://stream.ottlive.co.in/gtcnews/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-chno="2330" tvg-name="Knock News Punjabi" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/knock-news-1777673381670.jpg" group-title="News",Knock News Punjabi
-https://knocktv.wiseplayout.com/Knock_News/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-chno="2370" tvg-name="TV Punjab" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/81f70XEPGOL-1652167939940.jpg" group-title="News",TV Punjab
+#EXTINF:-1 tvg-id="" tvg-chno="2370" tvg-name="TV Punjab" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/81f70XEPGOL-1652167939940.webp" group-title="News",TV Punjab
 https://932y483pdjv8-hls-live.5centscdn.com/stream/deb10bae362f810630ec3abedcae5894.sdp/chunks.m3u8
-#EXTINF:-1 tvg-id="RojaTV" tvg-chno="3040" tvg-name="Roja TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/ROJA TV 512512-1774979167302.jpg" group-title="Entertainment",Roja TV
+#EXTINF:-1 tvg-id="RojaTV" tvg-chno="3040" tvg-name="Roja TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/rojatv-1796357669705.webp" group-title="Entertainment",Roja TV
 https://hls.rojatv.cloud/rojatv/rojatv/index.m3u8
-#EXTINF:-1 tvg-id="UTV" tvg-chno="3050" tvg-name="UTV Tamil" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/utv-logo-com-1774905266556.png" group-title="Entertainment",UTV Tamil
+#EXTINF:-1 tvg-id="UTV" tvg-chno="3050" tvg-name="UTV Tamil" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/utv-logo-com-1774905266556.webp" group-title="Entertainment",UTV Tamil
 https://stream.ottlive.co.in/utvtamil/index.m3u8
-#EXTINF:-1 tvg-id="OLI TV" tvg-chno="3070" tvg-name="Oli TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/oli-1776458876096.jpg" group-title="Entertainment",Oli TV
+#EXTINF:-1 tvg-id="OLI TV" tvg-chno="3070" tvg-name="Oli TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/oli-1776458876096.webp" group-title="Entertainment",Oli TV
 https://hlslive.olidigital.in/olitv/olitv/index.m3u8
-#EXTINF:-1 tvg-id="RojaMovies" tvg-chno="3120" tvg-name="Roja Movies" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/IMG-20260331-WA0002-1774979228956.jpg" group-title="Movies",Roja Movies
+#EXTINF:-1 tvg-id="RojaMovies" tvg-chno="3120" tvg-name="Roja Movies" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/IMG-20260331-WA0002-1774979228956.webp" group-title="Movies",Roja Movies
 https://hls.rojatv.cloud/rojamovies/rojamovies/index.m3u8
-#EXTINF:-1 tvg-id="Thalatv" tvg-chno="3130" tvg-name="Thalaa TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/thala-1773786599312.jpg" group-title="Movies",Thalaa TV
+#EXTINF:-1 tvg-id="Thalatv" tvg-chno="3130" tvg-name="Thalaa TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/thala-1773786599312.webp" group-title="Movies",Thalaa TV
 https://streams2.sofast.tv/ptnr-khabriya/title-THALAA-TV-TAM_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/c9d5c8a0-8c52-47bc-954d-e64a11314de2/manifest.m3u8?ads.app_storeid=com.neotv.app&ads.app_storeurl=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.neotv.app&ads.app_name=NeoTV+&ads.language=EN&ads.inapp_browser=inapp&ads.w=1080&ads.h=720&ads.os_code=2&ads.device_type_code=3&ads.us_privacy=1NYN&ads.coppa=0&ads.lmt=0
-#EXTINF:-1 tvg-id="Bongo Movies" tvg-chno="3140" tvg-name="Prime Music HD" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/PRIME-1776360229431.jpg" group-title="Music",Prime Music HD
+#EXTINF:-1 tvg-id="Bongo Movies" tvg-chno="3140" tvg-name="Prime Music HD" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/PRIME-1776360229431.webp" group-title="Music",Prime Music HD
 https://live.primestream.in/prime/music/index.m3u8
-#EXTINF:-1 tvg-id="Tollytv" tvg-chno="3310" tvg-name="Tolly TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/tolly-1773786489879.jpg" group-title="Movies",Tolly TV
+#EXTINF:-1 tvg-id="Tollytv" tvg-chno="3310" tvg-name="Tolly TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/tolly-1773786489879.webp" group-title="Movies",Tolly TV
 https://streams2.sofast.tv/ptnr-khabriya/title-TOLLY-TV-TEL_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/9bb55dff-7a74-43aa-bcf7-ea537e8b9e92/manifest.m3u8?ads.app_storeid=com.neotv.app&ads.app_storeurl=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.neotv.app&ads.app_name=NeoTV+&ads.language=EN&ads.inapp_browser=inapp&ads.w=1080&ads.h=720&ads.os_code=2&ads.device_type_code=3&ads.us_privacy=1NYN&ads.coppa=0&ads.lmt=0
-#EXTINF:-1 tvg-id="" tvg-chno="3470" tvg-name="NKR TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/nkr-tv-1775855374610.jpg" group-title="Entertainment",NKR TV
+#EXTINF:-1 tvg-id="" tvg-chno="3470" tvg-name="NKR TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/nkr-tv-1775855374610.webp" group-title="Entertainment",NKR TV
 https://stream.ottlive.co.in/nkrtv/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-chno="3620" tvg-name="GlobeON TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/globeon-1794431416967.jpg" group-title="Entertainment",GlobeON TV
+#EXTINF:-1 tvg-id="" tvg-chno="3620" tvg-name="GlobeON TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/globeon-1794431416967.webp" group-title="Entertainment",GlobeON TV
 https://apiroot.in/globeon/video.m3u8
-#EXTINF:-1 tvg-id="" tvg-chno="3800" tvg-name="SGB TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/1000159114-1781435419226.jpg" group-title="Entertainment",SGB TV
+#EXTINF:-1 tvg-id="" tvg-chno="3800" tvg-name="SGB TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/1000159114-1781435419226.webp" group-title="Entertainment",SGB TV
 https://hlsstream.olidigital.in/sgbtv/sgbtv/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-chno="4010" tvg-name="JJ News" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/jjnews-1776875451411.jpg" group-title="News",JJ News
+#EXTINF:-1 tvg-id="" tvg-chno="4010" tvg-name="JJ News" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/jjnews-1776875451411.webp" group-title="News",JJ News
 https://hlsstream.olidigital.in/jjtvnewstamil/jjtvnewstamil/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-chno="4190" tvg-name="Aman Ki Shaan" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/GET FACTUAL_20260729_130322_0000-1785344628557.jpg" group-title="Religious",Aman Ki Shaan
-https://newsliveindia.com:4433/aks/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-chno="6060" tvg-name="News Bartaman 24×7" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/cnnews-1775854466712.jpg" group-title="News",News Bartaman 24×7
+#EXTINF:-1 tvg-id="" tvg-chno="6060" tvg-name="News Bartaman 24×7" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/cnnews-1775854466712.webp" group-title="News",News Bartaman 24×7
 https://stream.ottlive.co.in/cnnnews/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-chno="7080" tvg-name="GB News" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/gb-news-1776691923182.jpg" group-title="News",GB News
+#EXTINF:-1 tvg-id="" tvg-chno="7080" tvg-name="GB News" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/gb-news-1776691923182.webp" group-title="News",GB News
 https://hlspackager.akamaized.net/live/DB/GB_NEWS/HLS/GB_NEWS.m3u8
 #EXTINF:-1 tvg-id="" tvg-chno="7090" tvg-name="Ticker" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/IMG_3739-1711106235894.webp" group-title="News",Ticker
 https://live-hls-7agy.livepush.io/live_abr_cdn/nsitWAl1pTZtwca/emnmZbKZcO8RfwJR/index.m3u8
-#EXTINF:-1 tvg-id="BloombergTV" tvg-chno="7100" tvg-name="Bloomberg TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/bloomberg-1732633054212.jpg" group-title="News",Bloomberg TV
+#EXTINF:-1 tvg-id="BloombergTV" tvg-chno="7100" tvg-name="Bloomberg TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/bloomberg-1732633054212.webp" group-title="News",Bloomberg TV
 https://m113640-fcdn.mp.lura.live/live/origin-contribution-m1-btv-plus-khabriyadigitalmedia.m3u8
-#EXTINF:-1 tvg-id="Bloomberg Originals" tvg-chno="7110" tvg-name="BTV Originals" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/IMG_1643-1722608132541.png" group-title="News",BTV Originals
+#EXTINF:-1 tvg-id="Bloomberg Originals" tvg-chno="7110" tvg-name="BTV Originals" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/IMG_1643-1722608132541.webp" group-title="News",BTV Originals
 https://m113640-fcdn.mp.lura.live/live/origin-contribution-m1-bloomberg-quicktake-khabriyadigitalmedia.m3u8
-#EXTINF:-1 tvg-id="CNA-singapore" tvg-chno="7140" tvg-name="CNA Singapore" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/CNA-1689340822049.jpeg" group-title="News",CNA Singapore
+#EXTINF:-1 tvg-id="CNA-singapore" tvg-chno="7140" tvg-name="CNA Singapore" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/CNA-1689340822049.webp" group-title="News",CNA Singapore
 https://amg01082-amg01082c1-cna-worldwide-2842.playouts.now.amagi.tv/cna-cnanews-samsung/playlist.m3u8
-#EXTINF:-1 tvg-id="Arirang" tvg-chno="7150" tvg-name="Arirang TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/arirang-app-logo1-1692109738967.png" group-title="News",Arirang TV
+#EXTINF:-1 tvg-id="Arirang" tvg-chno="7150" tvg-name="Arirang TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/arirang-app-logo1-1692109738967.webp" group-title="News",Arirang TV
 https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b3256000_sleng.m3u8
-#EXTINF:-1 tvg-id="nhk-japan" tvg-chno="7160" tvg-name="NHK World" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/NHK-World-Japan-1625537551713.png" group-title="News",NHK World
+#EXTINF:-1 tvg-id="nhk-japan" tvg-chno="7160" tvg-name="NHK World" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/NHK-World-Japan-1625537551713.webp" group-title="News",NHK World
 https://media-tyo.hls.nhkworld.jp/hls/w/live/1/sig/e52230f79050aa333c4ac6430f40a08f0898e6ec1c43d5cb9bcb82f9573797c4/v2.m3u8
-#EXTINF:-1 tvg-id="RT" tvg-chno="7170" tvg-name="Russia Today" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/IMG-20260313-WA0002-1773408425170.jpg" group-title="News",Russia Today
+#EXTINF:-1 tvg-id="RT" tvg-chno="7170" tvg-name="Russia Today" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/IMG-20260313-WA0002-1773408425170.webp" group-title="News",Russia Today
 https://streams2.sofast.tv/ptnr-khabriya/title-RT_News_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/2f0357f5-9372-4de4-85e2-cf9773440958/master.m3u8
-#EXTINF:-1 tvg-id="" tvg-chno="7180" tvg-name="i24 NEWS" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/I24-1775733853052.jpg" group-title="News",i24 NEWS
+#EXTINF:-1 tvg-id="" tvg-chno="7180" tvg-name="i24 NEWS" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/I24-1775733853052.webp" group-title="News",i24 NEWS
 https://hlspackager.akamaized.net//live/DB/i24_ENGLISH/NEO/i24_ENGLISH.m3u8
-#EXTINF:-1 tvg-id="" tvg-chno="7210" tvg-name="CGTN Global Biz" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/GLOBAL BIZ_20260917_212713_0000-1789695274179.jpg" group-title="News",CGTN Global Biz
-https://fastlive.cctvplus.com/out/v1/2b3d8a0c805d437f9dc85b764c2ac599/index.m3u8
-#EXTINF:-1 tvg-id="CGNTV" tvg-chno="7220" tvg-name="CGTN Global" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/cgntv-1693594532150.jpg" group-title="News",CGTN Global
+#EXTINF:-1 tvg-id="CGNTV" tvg-chno="7220" tvg-name="CGTN Global" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/cgntv-1693594532150.webp" group-title="News",CGTN Global
 https://english-livebkali.cgtn.com/live/encgtn_1.m3u8
-#EXTINF:-1 tvg-id="TRT-world" tvg-chno="7230" tvg-name="TRT World" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/trt-1739730723789.jpg" group-title="News",TRT World
+#EXTINF:-1 tvg-id="TRT-world" tvg-chno="7230" tvg-name="TRT World" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/trt-1739730723789.webp" group-title="News",TRT World
 https://tv-trtworld.medya.trt.com.tr/master.m3u8
-#EXTINF:-1 tvg-id="Tensions TV" tvg-chno="7400" tvg-name="Tensions TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/tensions-1767393146957.jpg" group-title="Entertainment",Tensions TV
+#EXTINF:-1 tvg-id="Tensions TV" tvg-chno="7400" tvg-name="Tensions TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/tensions-1767393146957.webp" group-title="Entertainment",Tensions TV
 https://streams2.sofast.tv/ptnr-Khabriya/title-TENSIONS-TV-ENG_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/7d22d522-68c9-4de6-87a8-6fe98c85d84e/manifest.m3u8?ads.app_storeid=com.neotv.app&ads.app_storeurl=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.neotv.app&ads.app_name=NeoTV+&ads.language=EN&ads.inapp_browser=inapp&ads.w=1080&ads.h=720&ads.os_code=2&ads.device_type_code=3&ads.us_privacy=1NYN&ads.coppa=0&ads.lmt=0
-#EXTINF:-1 tvg-id="space-series" tvg-chno="7410" tvg-name="Space Series" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/space-1777930764045.jpg" group-title="Entertainment",Space Series
+#EXTINF:-1 tvg-id="space-series" tvg-chno="7410" tvg-name="Space Series" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/space-1777930764045.webp" group-title="Entertainment",Space Series
 https://streams2.sofast.tv/ptnr-khabriya/title-Space_Series_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/7ee8933b-9e83-4cca-8264-ea0b05f386bf/manifest.m3u8
-#EXTINF:-1 tvg-id="BRAT TV" tvg-chno="7430" tvg-name="Brat TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/BRATTV-1737594388171.jpg" group-title="Entertainment",Brat TV
+#EXTINF:-1 tvg-id="BRAT TV" tvg-chno="7430" tvg-name="Brat TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/BRATTV-1737594388171.webp" group-title="Entertainment",Brat TV
 https://streams2.sofast.tv/ptnr-Khabriya/title-BRATTV_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/5db875db-cb1f-49fe-96d6-199f6a60b9a4/playlist.m3u8?ads.app_storeid=com.neotv.app&ads.app_storeurl=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.neotv.app&ads.app_name=NeoTV+&ads.language=EN&ads.inapp_browser=inapp&ads.w=1080&ads.h=720&ads.os_code=2&ads.device_type_code=3&ads.us_privacy=1NYN&ads.coppa=0&ads.lmt=0
-#EXTINF:-1 tvg-id="LOL TV" tvg-chno="7440" tvg-name="Lol TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/lol-tv-1737593067033.jpg" group-title="Entertainment",Lol TV
+#EXTINF:-1 tvg-id="LOL TV" tvg-chno="7440" tvg-name="Lol TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/lol-tv-1737593067033.webp" group-title="Entertainment",Lol TV
 https://streams2.sofast.tv/ptnr-khabriya/title-LOL-TV-ENG_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/9e09b0a9-155e-4a16-a48f-e52ab00ebe6f/manifest.m3u8?ads.app_storeid=com.neotv.app&ads.app_storeurl=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.neotv.app&ads.app_name=NeoTV+&ads.language=EN&ads.inapp_browser=inapp&ads.w=1080&ads.h=720&ads.os_code=2&ads.device_type_code=3&ads.us_privacy=1NYN&ads.coppa=0&ads.lmt=0
-#EXTINF:-1 tvg-id="USERIES" tvg-chno="7460" tvg-name="USERIES" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/US-1767392581709.jpg" group-title="Entertainment",USERIES
+#EXTINF:-1 tvg-id="USERIES" tvg-chno="7460" tvg-name="USERIES" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/US-1767392581709.webp" group-title="Entertainment",USERIES
 https://streams2.sofast.tv/ptnr-Khabriya/title-USERIES-TV_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/67af6275-e50d-4aaf-b3f4-ac1f4fbbe75b/master.m3u8?ads.app_storeid=com.neotv.app&ads.app_storeurl=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.neotv.app&ads.app_name=NeoTV+&ads.language=EN&ads.inapp_browser=inapp&ads.w=1080&ads.h=720&ads.os_code=2&ads.device_type_code=3&ads.us_privacy=1NYN&ads.coppa=0&ads.lmt=0
-#EXTINF:-1 tvg-id="" tvg-chno="7470" tvg-name="AWE Plus" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/awe-plus-1737588938599.jpg" group-title="Entertainment",AWE Plus
+#EXTINF:-1 tvg-id="" tvg-chno="7470" tvg-name="AWE Plus" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/awe-plus-1737588938599.webp" group-title="Entertainment",AWE Plus
 https://streams2.sofast.tv/ptnr-khabriya/title-AWEPlus_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/7122edd2-f7d3-40df-a08b-0393a37bc589/playlist.m3u8?ads.app_storeid=com.neotv.app&ads.app_storeurl=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.neotv.app&ads.app_name=NeoTV+&ads.language=EN&ads.inapp_browser=inapp&ads.w=1080&ads.h=720&ads.os_code=2&ads.device_type_code=3&ads.us_privacy=1NYN&ads.coppa=0&ads.lmt=0
-#EXTINF:-1 tvg-id="wedo legacy" tvg-chno="7480" tvg-name="WeDO TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/wedo-1781439735981.jpg" group-title="Entertainment",WeDO TV
+#EXTINF:-1 tvg-id="wedo legacy" tvg-chno="7480" tvg-name="WeDO TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/wedo-1781439735981.webp" group-title="Entertainment",WeDO TV
 https://amg00735-amg00735c80-amgplt0835.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg00735-amg00735c80-amgplt0835/playlist.m3u8?app_bundle=com.neotv.app&app_category=Entertainment&app_domain=neotvapp.com&app_name=NeoTV%2B&app_store_url=https%3A%2F%2Fneotvapp.com&app_version=1.0.0&brand_name=NeoTV%2B&channel_name=wedolegacy&content_livestream=1&coppa=0&dnt=0&gdpr=0&idtype=ifa&ifa_type=aaid&inv_partner_domain=neotvapp.com&lmt=0&pod_ad_slots=1&schain=&url=https%3A%2F%2Fneotvapp.com&us_privacy=1
-#EXTINF:-1 tvg-id="" tvg-chno="7490" tvg-name="Feva TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/fev2-1778272094153.jpg" group-title="Entertainment",Feva TV
+#EXTINF:-1 tvg-id="" tvg-chno="7490" tvg-name="Feva TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/fev2-1778272094153.webp" group-title="Entertainment",Feva TV
 https://streams2.sofast.tv/ptnr-khabriya/title-FevaTV_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/9fba25cd-8df0-41fe-8eae-2b371bb4cdfd/manifest.m3u8?ads.app_storeid=com.neotv.app&ads.app_storeurl=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.neotv.app&ads.app_name=NeoTV+&ads.language=EN&ads.inapp_browser=inapp&ads.w=1080&ads.h=720&ads.os_code=2&ads.device_type_code=3&ads.us_privacy=1NYN&ads.coppa=0&ads.lmt=0
-#EXTINF:-1 tvg-id="" tvg-chno="7500" tvg-name="Playzi TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/PLAYZI-1780329014036.jpg" group-title="Entertainment",Playzi TV
+#EXTINF:-1 tvg-id="" tvg-chno="7500" tvg-name="Playzi TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/PLAYZI-1780329014036.webp" group-title="Entertainment",Playzi TV
 https://stream.playzi.tv/live/fast/chunks.m3u8
-#EXTINF:-1 tvg-id="BEST ACTION TV" tvg-chno="7520" tvg-name="Best Action TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/BST-1737589548317.jpg" group-title="Movies",Best Action TV
+#EXTINF:-1 tvg-id="BEST ACTION TV" tvg-chno="7520" tvg-name="Best Action TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/BST-1737589548317.webp" group-title="Movies",Best Action TV
 https://streams2.sofast.tv/ptnr-Khabriya/title-BEST_ACTION_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/46d81239-7803-45e2-9341-99ca0226fb62/manifest.m3u8?ads.app_storeid=com.neotv.app&ads.app_storeurl=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.neotv.app&ads.app_name=NeoTV+&ads.language=EN&ads.inapp_browser=inapp&ads.w=1080&ads.h=720&ads.os_code=2&ads.device_type_code=3&ads.us_privacy=1NYN&ads.coppa=0&ads.lmt=0
-#EXTINF:-1 tvg-id="" tvg-chno="7530" tvg-name="Drama Plus" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/drama plus-1794425109306.jpg" group-title="Movies",Drama Plus
-https://fastlive.cctvplus.com/out/v1/9c35eba860394f27bac55b416bebd465/index.m3u8
-#EXTINF:-1 tvg-id="BEST THRILLER TV" tvg-chno="7570" tvg-name="BEST Thriller" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/bst-thrill-1737590557090.jpg" group-title="Movies",BEST Thriller
+#EXTINF:-1 tvg-id="BEST THRILLER TV" tvg-chno="7570" tvg-name="BEST Thriller" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/bst-thrill-1737590557090.webp" group-title="Movies",BEST Thriller
 https://streams2.sofast.tv/ptnr-Khabriya/title-BEST_THRILLER_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/32e85211-744f-490f-a5d9-e0665857a49c/manifest.m3u8?ads.app_storeid=com.neotv.app&ads.app_storeurl=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.neotv.app&ads.app_name=NeoTV+&ads.language=EN&ads.inapp_browser=inapp&ads.w=1080&ads.h=720&ads.os_code=2&ads.device_type_code=3&ads.us_privacy=1NYN&ads.coppa=0&ads.lmt=0
-#EXTINF:-1 tvg-id="BEST DRAMA TV" tvg-chno="7580" tvg-name="Best Drama Movies" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/bst-drama-1737590209477.jpg" group-title="Movies",Best Drama Movies
+#EXTINF:-1 tvg-id="BEST DRAMA TV" tvg-chno="7580" tvg-name="Best Drama Movies" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/bst-drama-1737590209477.webp" group-title="Movies",Best Drama Movies
 https://streams2.sofast.tv/ptnr-Khabriya/title-BEST_DRAMA_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/baba2147-181a-4408-90a4-792e7a28d69b/manifest.m3u8?ads.app_storeid=com.neotv.app&ads.app_storeurl=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.neotv.app&ads.app_name=NeoTV+&ads.language=EN&ads.inapp_browser=inapp&ads.w=1080&ads.h=720&ads.os_code=2&ads.device_type_code=3&ads.us_privacy=1NYN&ads.coppa=0&ads.lmt=0
-#EXTINF:-1 tvg-id="BEST CLASSIC TV" tvg-chno="7590" tvg-name="Best Classic Movies" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/bst-classic-1737589735164.jpg" group-title="Movies",Best Classic Movies
+#EXTINF:-1 tvg-id="BEST CLASSIC TV" tvg-chno="7590" tvg-name="Best Classic Movies" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/bst-classic-1737589735164.webp" group-title="Movies",Best Classic Movies
 https://streams2.sofast.tv/ptnr-Khabriya/title-BEST_CLASSICS_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/699cd05b-c33b-4004-acf8-afd84d0ec10f/manifest.m3u8?ads.app_storeid=com.neotv.app&ads.app_storeurl=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.neotv.app&ads.app_name=NeoTV+&ads.language=EN&ads.inapp_browser=inapp&ads.w=1080&ads.h=720&ads.os_code=2&ads.device_type_code=3&ads.us_privacy=1NYN&ads.coppa=0&ads.lmt=0
-#EXTINF:-1 tvg-id="NYX Stralight 1" tvg-chno="7600" tvg-name="NYX Stralight 1" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/NYX1-1767378334569.jpg" group-title="Movies",NYX Stralight 1
+#EXTINF:-1 tvg-id="NYX Stralight 1" tvg-chno="7600" tvg-name="NYX Stralight 1" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/NYX1-1767378334569.webp" group-title="Movies",NYX Stralight 1
 https://streams2.sofast.tv/ptnr-Khabriya/title-NYX_Starlight_Eng_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/bf236695-caff-4227-b007-da4f5d05799d/master.m3u8?ads.app_storeid=com.neotv.app&ads.app_storeurl=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.neotv.app&ads.app_name=NeoTV+&ads.language=EN&ads.inapp_browser=inapp&ads.w=1080&ads.h=720&ads.os_code=2&ads.device_type_code=3&ads.us_privacy=1NYN&ads.coppa=0&ads.lmt=0
-#EXTINF:-1 tvg-id="CINEPAST" tvg-chno="7610" tvg-name="Cinepast" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/cinepast-1734997217561-1739728603359.jpg" group-title="Movies",Cinepast
+#EXTINF:-1 tvg-id="CINEPAST" tvg-chno="7610" tvg-name="Cinepast" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/cinepast-1734997217561-1739728603359.webp" group-title="Movies",Cinepast
 https://streams2.sofast.tv/ptnr-khabriya/title-CINEPAST_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/f0694c40-0a6c-4674-be47-78489fcf4ddd/manifest.m3u8
-#EXTINF:-1 tvg-id="wedo bigstories" tvg-chno="7640" tvg-name="WeDO BigStories" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/wedobs-1780517838702.jpg" group-title="Movies",WeDO BigStories
+#EXTINF:-1 tvg-id="wedo bigstories" tvg-chno="7640" tvg-name="WeDO BigStories" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/wedobs-1780517838702.webp" group-title="Movies",WeDO BigStories
 https://amg00735-amg00735c39-amgplt0835.playout.now3.amagi.tv/ts-us-w2-n1/playlist/amg00735-amg00735c39-amgplt0835/playlist.m3u8?app_bundle=com.neotvplus.app&app_category=Entertainment&app_domain=neotvapp.com&app_name=NeoTV%2B&app_store_url=https%3A%2F%2Fneotvapp.com&app_version=1.0.0&brand_name=NeoTV%2B&channel_name=BigStories&content_livestream=1&coppa=0&dnt=0&gdpr=0&idtype=ifa&ifa_type=aaid&inv_partner_domain=neotvapp.com&lmt=0&pod_ad_slots=1&schain=&url=https%3A%2F%2Fneotvapp.com&us_privacy=1
-#EXTINF:-1 tvg-id="SOONER%3A COMING OF AGE" tvg-chno="7650" tvg-name="Sooner Movies 1" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/sooner-1750280994366.jpg" group-title="Movies",Sooner Movies 1
+#EXTINF:-1 tvg-id="SOONER%3A COMING OF AGE" tvg-chno="7650" tvg-name="Sooner Movies 1" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/sooner-1750280994366.webp" group-title="Movies",Sooner Movies 1
 https://streams2.sofast.tv/ptnr-Khabriya/title-Sooner_Coming_of_Age_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/6fa186f2-3df0-455e-bc0f-74b1bac2bd39/master.m3u8?ads.app_storeid=com.neotv.app&ads.app_storeurl=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.neotv.app&ads.app_name=NeoTV+&ads.language=EN&ads.inapp_browser=inapp&ads.w=1080&ads.h=720&ads.os_code=2&ads.device_type_code=3&ads.us_privacy=1NYN&ads.coppa=0&ads.lmt=0
-#EXTINF:-1 tvg-id="SOONER%3A NEXT GEN" tvg-chno="7660" tvg-name="Sooner Movies 2" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/soonr2-1750281207341.jpg" group-title="Movies",Sooner Movies 2
+#EXTINF:-1 tvg-id="SOONER%3A NEXT GEN" tvg-chno="7660" tvg-name="Sooner Movies 2" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/soonr2-1750281207341.webp" group-title="Movies",Sooner Movies 2
 https://streams2.sofast.tv/ptnr-Khabriya/title-Sooner_Next_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/c9ccdc34-b7e9-4572-8258-55c09d42b47e/master.m3u8?ads.app_storeid=com.neotv.app&ads.app_storeurl=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.neotv.app&ads.app_name=NeoTV+&ads.language=EN&ads.inapp_browser=inapp&ads.w=1080&ads.h=720&ads.os_code=2&ads.device_type_code=3&ads.us_privacy=1NYN&ads.coppa=0&ads.lmt=0
-#EXTINF:-1 tvg-id="" tvg-chno="7700" tvg-name="NetRadio Vision" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/Netradio Vision - 1080x1080-1757026213723.jpg" group-title="Music",NetRadio Vision
+#EXTINF:-1 tvg-id="" tvg-chno="7700" tvg-name="NetRadio Vision" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/Netradio Vision - 1080x1080-1757026213723.webp" group-title="Music",NetRadio Vision
 https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=68ae4202f523afacb5086bfa
-#EXTINF:-1 tvg-id="" tvg-chno="7720" tvg-name="Music EDM" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/Fast Music EDM - 1080 x 1080-1757026378030.jpg" group-title="Music",Music EDM
+#EXTINF:-1 tvg-id="" tvg-chno="7720" tvg-name="Music EDM" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/Fast Music EDM - 1080 x 1080-1757026378030.webp" group-title="Music",Music EDM
 https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=68ae48b023fe8059c40c77ba
-#EXTINF:-1 tvg-id="" tvg-chno="7740" tvg-name="Epic Music" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/epic-1740063545839.jpg" group-title="Music",Epic Music
+#EXTINF:-1 tvg-id="" tvg-chno="7740" tvg-name="Epic Music" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/epic-1740063545839.webp" group-title="Music",Epic Music
 https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=68ae4a5f5d0dcfc7650b1945
-#EXTINF:-1 tvg-id="" tvg-chno="7750" tvg-name="Urban Street" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/Urban Street (1080 x 1080 px)-1756850813227.png" group-title="Music",Urban Street
+#EXTINF:-1 tvg-id="" tvg-chno="7750" tvg-name="Urban Street" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/Urban Street (1080 x 1080 px)-1756850813227.webp" group-title="Music",Urban Street
 https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=689c1a152b3cb42c050fba59
-#EXTINF:-1 tvg-id="" tvg-chno="7760" tvg-name="Summer Vibes" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/summer-1777393361062.jpg" group-title="Music",Summer Vibes
+#EXTINF:-1 tvg-id="" tvg-chno="7760" tvg-name="Summer Vibes" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/summer-1777393361062.webp" group-title="Music",Summer Vibes
 https://ssai.aniview.com/api/v1/hls/stream.m3u8?AV_WIDTH=1920&AV_HEIGHT=1080&AV_APPNAME=neotv+&AV_APPPKGNAME=com.neotv.app&AVS_SSAIID=69ee044381070c5365044514
-#EXTINF:-1 tvg-id="" tvg-chno="7810" tvg-name="Fireplace TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/firetv9-1776378797509.jpg" group-title="Music",Fireplace TV
+#EXTINF:-1 tvg-id="" tvg-chno="7810" tvg-name="Fireplace TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/firetv9-1776378797509.webp" group-title="Music",Fireplace TV
 https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=69ddbefb8506d00def01bcd5
-#EXTINF:-1 tvg-id="" tvg-chno="7830" tvg-name="Music Synthwave" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/sythnwave-1742731545125.jpg" group-title="Music",Music Synthwave
+#EXTINF:-1 tvg-id="" tvg-chno="7830" tvg-name="Music Synthwave" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/sythnwave-1742731545125.webp" group-title="Music",Music Synthwave
 https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=68ae4be1be827a4c180c9b25
-#EXTINF:-1 tvg-id="" tvg-chno="7840" tvg-name="Feva Music" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/feva--1778272034851.jpg" group-title="Music",Feva Music
+#EXTINF:-1 tvg-id="" tvg-chno="7840" tvg-name="Feva Music" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/feva--1778272034851.webp" group-title="Music",Feva Music
 https://streams2.sofast.tv/ptnr-khabriya/title-FevaMusic_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e565b97e-2f75-4c59-a228-20094765694f/manifest.m3u8?ads.app_storeid=com.neotv.app&ads.app_storeurl=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.neotv.app&ads.app_name=NeoTV+&ads.language=EN&ads.inapp_browser=inapp&ads.w=1080&ads.h=720&ads.os_code=2&ads.device_type_code=3&ads.us_privacy=1NYN&ads.coppa=0&ads.lmt=0
-#EXTINF:-1 tvg-id="" tvg-chno="7850" tvg-name="Rising Music" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/rising-1740063765200.jpg" group-title="Music",Rising Music
+#EXTINF:-1 tvg-id="" tvg-chno="7850" tvg-name="Rising Music" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/rising-1740063765200.webp" group-title="Music",Rising Music
 https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=68ae46694a09d1d62507f0ff
-#EXTINF:-1 tvg-id="" tvg-chno="7860" tvg-name="Music LO-FI" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/lofi-1740063882619.jpg" group-title="Music",Music LO-FI
+#EXTINF:-1 tvg-id="" tvg-chno="7860" tvg-name="Music LO-FI" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/lofi-1740063882619.webp" group-title="Music",Music LO-FI
 https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=68954484dd7915fcaf0e16b7
-#EXTINF:-1 tvg-id="StigrayClassicMusic" tvg-chno="7870" tvg-name="Stingray Classic Rock" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/1522920739_artcard-stingray-classica-1759853162169.jpg" group-title="Music",Stingray Classic Rock
+#EXTINF:-1 tvg-id="StigrayClassicMusic" tvg-chno="7870" tvg-name="Stingray Classic Rock" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/1522920739_artcard-stingray-classica-1759853162169.webp" group-title="Music",Stingray Classic Rock
 https://streams2.sofast.tv/ptnr-Khabriya/title-Stingray_Classic_Rock_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/9dd2945c-8170-4680-a3ca-df9093e282ae/master.m3u8?ads.app_storeid=com.neotv.app&ads.app_storeurl=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.neotv.app&ads.app_name=NeoTV+&ads.language=EN&ads.inapp_browser=inapp&ads.w=1080&ads.h=720&ads.os_code=2&ads.device_type_code=3&ads.us_privacy=1NYN&ads.coppa=0&ads.lmt=0
-#EXTINF:-1 tvg-id="elevation-church" tvg-chno="7880" tvg-name="Elevation Church Network" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/elevation-1777066804155.jpg" group-title="Religious",Elevation Church Network
+#EXTINF:-1 tvg-id="elevation-church" tvg-chno="7880" tvg-name="Elevation Church Network" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/elevation-1777066804155.webp" group-title="Religious",Elevation Church Network
 https://linear-1066.frequency.stream/dist/neotvplus/1066/hls/master/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-chno="7890" tvg-name="SMTV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/1000125460-1773751992249.jpg" group-title="Religious",SMTV
+#EXTINF:-1 tvg-id="" tvg-chno="7890" tvg-name="SMTV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/1000125460-1773751992249.webp" group-title="Religious",SMTV
 https://cf-lbs.suprememastertv.com/origin/1080p/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-chno="8040" tvg-name="RT Arabic" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/1000124277-1773408400699.jpg" group-title="News",RT Arabic
+#EXTINF:-1 tvg-id="" tvg-chno="8040" tvg-name="RT Arabic" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/1000124277-1773408400699.webp" group-title="News",RT Arabic
 https://rt-arb.rttv.com/live/rtarab/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-chno="9000" tvg-name="RT News" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/1000124361-1773448260380.jpg" group-title="News",RT News
+#EXTINF:-1 tvg-id="" tvg-chno="9000" tvg-name="RT News" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/1000124361-1773448260380.webp" group-title="News",RT News
 https://rt-esp.rttv.com/live/rtesp/playlist.m3u8
-#EXTINF:-1 tvg-id="MARTI NOTICIAS (VOA Cuba)" tvg-chno="9010" tvg-name="MARTI VOA Cuba" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/marti-1737899826271.jpg" group-title="News",MARTI VOA Cuba
+#EXTINF:-1 tvg-id="MARTI NOTICIAS (VOA Cuba)" tvg-chno="9010" tvg-name="MARTI VOA Cuba" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/marti-1737899826271.webp" group-title="News",MARTI VOA Cuba
 https://streams2.sofast.tv/ptnr-khabriya/title-MartiNoticias_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d4820bdb-c6fb-4b59-8e75-0d45ed82686a/master.m3u8?ads.app_storeid=com.neotv.app&ads.app_storeurl=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.neotv.app&ads.app_name=NeoTV+&ads.language=EN&ads.inapp_browser=inapp&ads.w=1080&ads.h=720&ads.os_code=2&ads.device_type_code=3&ads.us_privacy=1NYN&ads.coppa=0&ads.lmt=0
-#EXTINF:-1 tvg-id="wedo amor" tvg-chno="9030" tvg-name="WeDO Amor" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/wedoamor-1780518833730.jpg" group-title="Entertainment",WeDO Amor
+#EXTINF:-1 tvg-id="wedo amor" tvg-chno="9030" tvg-name="WeDO Amor" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/wedoamor-1780518833730.webp" group-title="Entertainment",WeDO Amor
 https://amg00735-amg00735c24-amgplt0835.playout.now3.amagi.tv/ts-us-w2-n2/playlist/amg00735-amg00735c24-amgplt0835/playlist.m3u8?app_bundle=com.neotv.app&app_category=Entertainment&app_domain=neotvapp.com&app_name=NeoTV%2B&app_store_url=https%3A%2F%2Fneotvapp.com&app_version=1.35&brand_name=NeoTV%2B&channel_name=wedoamor&content_livestream=1&coppa=0&dnt=0&gdpr=0&idtype=ifa&ifa_type=aaid&inv_partner_domain=neotvapp.com&lmt=0&pod_ad_slots=1&schain=&url=https%3A%2F%2Fneotvapp.com&us_privacy=1
-#EXTINF:-1 tvg-id="UCL TV" tvg-chno="9040" tvg-name="UCL TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/ucl-1737901511897.png" group-title="Entertainment",UCL TV
+#EXTINF:-1 tvg-id="UCL TV" tvg-chno="9040" tvg-name="UCL TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/ucl-1737901511897.webp" group-title="Entertainment",UCL TV
 https://streams2.sofast.tv/ptnr-Khabriya/title-UCLTelevision_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/a4d74c20-fb80-45dd-bfae-273c80e8bfd3/master.m3u8?ads.app_storeid=com.neotv.app&ads.app_storeurl=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.neotv.app&ads.app_name=NeoTV+&ads.language=EN&ads.inapp_browser=inapp&ads.w=1080&ads.h=720&ads.os_code=2&ads.device_type_code=3&ads.us_privacy=1NYN&ads.coppa=0&ads.lmt=0
-#EXTINF:-1 tvg-id="Wedotv Piel Salvaje" tvg-chno="9050" tvg-name="Wedotv Piel Salvaje" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/piel-1780519289135.jpg" group-title="Entertainment",Wedotv Piel Salvaje
+#EXTINF:-1 tvg-id="Wedotv Piel Salvaje" tvg-chno="9050" tvg-name="Wedotv Piel Salvaje" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/piel-1780519289135.webp" group-title="Entertainment",Wedotv Piel Salvaje
 https://amg00735-amg00735c67-amgplt0835.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00735-amg00735c67-amgplt0835/playlist.m3u8?app_bundle=com.neotv.app&app_category=Entertainment&app_domain=neotvapp.com&app_name=NeoTV%2B&app_store_url=https%3A%2F%2Fneotvapp.com&app_version=1.35&brand_name=NeoTV%2B&channel_name=wedopiel&content_livestream=1&coppa=0&dnt=0&gdpr=0&idtype=ifa&ifa_type=aaid&inv_partner_domain=neotvapp.com&lmt=0&pod_ad_slots=1&schain=&url=https%3A%2F%2Fneotvapp.com&us_privacy=1
-#EXTINF:-1 tvg-id="" tvg-chno="9060" tvg-name="TvOasis" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/1000087932-1764290268389.png" group-title="Entertainment",TvOasis
+#EXTINF:-1 tvg-id="" tvg-chno="9060" tvg-name="TvOasis" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/1000087932-1764290268389.webp" group-title="Entertainment",TvOasis
 https://servilive.com:3562/live/vav4c8z38live.m3u8
-#EXTINF:-1 tvg-id="MI MIEDO CANAL" tvg-chno="9080" tvg-name="MI MIEDO CANAL" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/mei-1750086659529.jpg" group-title="Movies",MI MIEDO CANAL
+#EXTINF:-1 tvg-id="MI MIEDO CANAL" tvg-chno="9080" tvg-name="MI MIEDO CANAL" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/mei-1750086659529.webp" group-title="Movies",MI MIEDO CANAL
 https://streams2.sofast.tv/ptnr-Khabriya/title-MI-MIEDO-CANAL-SPA_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/f8bb58f8-8353-40bc-b67e-ebb75f90bbe8/manifest.m3u8?ads.app_storeid=com.neotv.app&ads.app_storeurl=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.neotv.app&ads.app_name=NeoTV+&ads.language=EN&ads.inapp_browser=inapp&ads.w=1080&ads.h=720&ads.os_code=2&ads.device_type_code=3&ads.us_privacy=1NYN&ads.coppa=0&ads.lmt=0
-#EXTINF:-1 tvg-id="MI RAZA CANAL" tvg-chno="9090" tvg-name="MI RAZA CANAL" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/rza-1750085805928.jpg" group-title="Movies",MI RAZA CANAL
+#EXTINF:-1 tvg-id="MI RAZA CANAL" tvg-chno="9090" tvg-name="MI RAZA CANAL" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/rza-1750085805928.webp" group-title="Movies",MI RAZA CANAL
 https://streams2.sofast.tv/ptnr-Khabriya/title-MI-RAZA-CANAL_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/1c8ad21c-5797-4ce0-bb93-30de3674f809/master.m3u8?ads.app_storeid=com.neotv.app&ads.app_storeurl=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.neotv.app&ads.app_name=NeoTV+&ads.language=EN&ads.inapp_browser=inapp&ads.w=1080&ads.h=720&ads.os_code=2&ads.device_type_code=3&ads.us_privacy=1NYN&ads.coppa=0&ads.lmt=0
-#EXTINF:-1 tvg-id="MI RAZA CANAL PLUS" tvg-chno="9100" tvg-name="MI RAZA CANAL PLUS" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/RAZAPLUS-1750086031160.jpg" group-title="Movies",MI RAZA CANAL PLUS
+#EXTINF:-1 tvg-id="MI RAZA CANAL PLUS" tvg-chno="9100" tvg-name="MI RAZA CANAL PLUS" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/RAZAPLUS-1750086031160.webp" group-title="Movies",MI RAZA CANAL PLUS
 https://streams2.sofast.tv/ptnr-Khabriya/title-MI_RAZA-CANAL-plus_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/dbef05ab-9d6c-40b3-a367-0feb6bc1dfc0/manifest.m3u8?ads.app_storeid=com.neotv.app&ads.app_storeurl=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.neotv.app&ads.app_name=NeoTV+&ads.language=EN&ads.inapp_browser=inapp&ads.w=1080&ads.h=720&ads.os_code=2&ads.device_type_code=3&ads.us_privacy=1NYN&ads.coppa=0&ads.lmt=0
-#EXTINF:-1 tvg-id="NYX Stralight 2" tvg-chno="9110" tvg-name="NYX Stralight Espanol" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/nyx-1767379221718.jpg" group-title="Movies",NYX Stralight Espanol
+#EXTINF:-1 tvg-id="NYX Stralight 2" tvg-chno="9110" tvg-name="NYX Stralight Espanol" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/nyx-1767379221718.webp" group-title="Movies",NYX Stralight Espanol
 https://streams2.sofast.tv/ptnr-Khabriya/title-NYX_Starlight_Spa_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/8d94ac9f-22b3-4339-a9aa-1c94355006f7/master.m3u8?ads.app_storeid=com.neotv.app&ads.app_storeurl=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.neotv.app&ads.app_name=NeoTV+&ads.language=EN&ads.inapp_browser=inapp&ads.w=1080&ads.h=720&ads.os_code=2&ads.device_type_code=3&ads.us_privacy=1NYN&ads.coppa=0&ads.lmt=0
-#EXTINF:-1 tvg-id="" tvg-chno="9130" tvg-name="China en Vivo" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/en-vivo-1789755205207.jpg" group-title="Travel",China en Vivo
+#EXTINF:-1 tvg-id="" tvg-chno="9130" tvg-name="China en Vivo" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/en-vivo-1789755205207.webp" group-title="Travel",China en Vivo
 https://fastlive.cctvplus.com/out/v1/e5288609a5e946c2882c797ef969b826/index.m3u8
-#EXTINF:-1 tvg-id="Marc in the Dark" tvg-chno="10020" tvg-name="Marc in the Dark" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/marcindark-1789062664759.jpg" group-title="Entertainment",Marc in the Dark
+#EXTINF:-1 tvg-id="Marc in the Dark" tvg-chno="10020" tvg-name="Marc in the Dark" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/marcindark-1789062664759.webp" group-title="Entertainment",Marc in the Dark
 https://marc-wise.wiseplayout.com/MarcInTheDark/playlist.m3u8
-#EXTINF:-1 tvg-id="Quinnly TV" tvg-chno="10030" tvg-name="Quinnly TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/quinly-1789062784821.jpg" group-title="Entertainment",Quinnly TV
+#EXTINF:-1 tvg-id="Quinnly TV" tvg-chno="10030" tvg-name="Quinnly TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/quinly-1789062784821.webp" group-title="Entertainment",Quinnly TV
 https://coremedia.wiseplayout.com/live/QuinnlyTV/master.m3u8
-#EXTINF:-1 tvg-id="SilverSpur TV" tvg-chno="10040" tvg-name="SilverSpur TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/SILVERSspur-1789062949751.jpg" group-title="Entertainment",SilverSpur TV
+#EXTINF:-1 tvg-id="SilverSpur TV" tvg-chno="10040" tvg-name="SilverSpur TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/SILVERSspur-1789062949751.webp" group-title="Entertainment",SilverSpur TV
 https://coremedia.wiseplayout.com/live/SilverspurTV/master.m3u8
-#EXTINF:-1 tvg-id="ON THE MARC TV" tvg-chno="10050" tvg-name="ON THE MARC TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/onthemarc-1789064775653.jpg" group-title="Entertainment",ON THE MARC TV
+#EXTINF:-1 tvg-id="ON THE MARC TV" tvg-chno="10050" tvg-name="ON THE MARC TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/onthemarc-1789064775653.webp" group-title="Entertainment",ON THE MARC TV
 https://marc-wise.wiseplayout.com/OnTheMarcTV/playlist.m3u8
-#EXTINF:-1 tvg-id="RGM NEWS" tvg-chno="10060" tvg-name="RGM NEWS" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/rgm-1789064869535.jpg" group-title="Entertainment",RGM NEWS
+#EXTINF:-1 tvg-id="RGM NEWS" tvg-chno="10060" tvg-name="RGM NEWS" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/rgm-1789064869535.webp" group-title="Entertainment",RGM NEWS
 https://5790d294af2dc.streamlock.net:443/RGM/RGM/playlist.m3u8
-#EXTINF:-1 tvg-id="DiverCity TV" tvg-chno="10080" tvg-name="DiverCity TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/divercity-1789072687134.jpg" group-title="Entertainment",DiverCity TV
+#EXTINF:-1 tvg-id="DiverCity TV" tvg-chno="10080" tvg-name="DiverCity TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/divercity-1789072687134.webp" group-title="Entertainment",DiverCity TV
 https://core-media2.wiseplayout.com:35555/DiverCityTV/master.m3u8
-#EXTINF:-1 tvg-id="Cook at MyPlace" tvg-chno="10090" tvg-name="Cook at MyPlace" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/cook-1789073568026.jpg" group-title="Entertainment",Cook at MyPlace
+#EXTINF:-1 tvg-id="Cook at MyPlace" tvg-chno="10090" tvg-name="Cook at MyPlace" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/cook-1789073568026.webp" group-title="Entertainment",Cook at MyPlace
 https://core-media2.wiseplayout.com:35555/DiverCityTV/master.m3u8
-#EXTINF:-1 tvg-id="ForwardOps TV" tvg-chno="10100" tvg-name="ForwardOps TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/frops-1789073077914.jpg" group-title="Entertainment",ForwardOps TV
+#EXTINF:-1 tvg-id="ForwardOps TV" tvg-chno="10100" tvg-name="ForwardOps TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/frops-1789073077914.webp" group-title="Entertainment",ForwardOps TV
 https://xpannsiontv.wiseplayout.com:8542/live/XPANNSIONTV/master.m3u8
-#EXTINF:-1 tvg-id="Get-Fit TV" tvg-chno="10110" tvg-name="Get-Fit TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/getfit-1789073208875.jpg" group-title="Entertainment",Get-Fit TV
+#EXTINF:-1 tvg-id="Get-Fit TV" tvg-chno="10110" tvg-name="Get-Fit TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/getfit-1789073208875.webp" group-title="Entertainment",Get-Fit TV
 https://59d39900ebfb8.streamlock.net:443/onthemarctv/onthemarctv/playlist.m3u8
-#EXTINF:-1 tvg-id="NATiV" tvg-chno="10120" tvg-name="NATiV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/natuv-1789073358928.jpg" group-title="Entertainment",NATiV
+#EXTINF:-1 tvg-id="NATiV" tvg-chno="10120" tvg-name="NATiV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/natuv-1789073358928.webp" group-title="Entertainment",NATiV
 https://5790d294af2dc.streamlock.net:443/nativ/nativ/playlist.m3u8
-#EXTINF:-1 tvg-id="Spydar TV" tvg-chno="10140" tvg-name="Spydar TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/spudar-1789073681210.jpg" group-title="Entertainment",Spydar TV
+#EXTINF:-1 tvg-id="Spydar TV" tvg-chno="10140" tvg-name="Spydar TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/spudar-1789073681210.webp" group-title="Entertainment",Spydar TV
 https://classic51.wiseplayout.com:4466/Classic51/master.m3u8
-#EXTINF:-1 tvg-id="Riff TV" tvg-chno="10200" tvg-name="Riff TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/riff-1790850542901.jpg" group-title="Entertainment",Riff TV
+#EXTINF:-1 tvg-id="Riff TV" tvg-chno="10200" tvg-name="Riff TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/riff-1790850542901.webp" group-title="Entertainment",Riff TV
 https://live20.bozztv.com/giatvplayout7/giatv-209872/playlist.m3u8
-#EXTINF:-1 tvg-id="bein-xtra" tvg-chno="11010" tvg-name="beIN Sports Xtra" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/beinsports-1767126976145.jpg" group-title="Sports",beIN Sports Xtra
+#EXTINF:-1 tvg-id="bein-xtra" tvg-chno="11010" tvg-name="beIN Sports Xtra" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/beinsports-1767126976145.webp" group-title="Sports",beIN Sports Xtra
 https://streams2.sofast.tv/ptnr-khabriya/title-Xtrasports_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/0690efb6-aa43-44a6-94a2-cfcf4c533aa0/manifest.m3u8
-#EXTINF:-1 tvg-id="TRACE SPORT STARS" tvg-chno="11015" tvg-name="Trace Sports STARS" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/trace-sports-1737591821601.jpg" group-title="Sports",Trace Sports STARS
+#EXTINF:-1 tvg-id="TRACE SPORT STARS" tvg-chno="11015" tvg-name="Trace Sports STARS" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/trace-sports-1737591821601.webp" group-title="Sports",Trace Sports STARS
 https://streams2.sofast.tv/ptnr-khabriya/title-TRACESportStars_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/5ba0c913-4b4f-4714-8ea6-bc618c602081/playlist.m3u8
-#EXTINF:-1 tvg-id="" tvg-chno="11020" tvg-name="Fite TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/fite-1731944043071.PNG" group-title="Sports",Fite TV
+#EXTINF:-1 tvg-id="" tvg-chno="11020" tvg-name="Fite TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/fite-1731944043071.webp" group-title="Sports",Fite TV
 https://streams2.sofast.tv/ptnr-khabriya/title-FiteTV_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/228def88-9b48-48ce-8382-1a39fe995936/manifest.m3u8
-#EXTINF:-1 tvg-id="Fight TV" tvg-chno="11030" tvg-name="Fight TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/fightv-1761929078436.jpg" group-title="Sports",Fight TV
+#EXTINF:-1 tvg-id="Fight TV" tvg-chno="11030" tvg-name="Fight TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/fightv-1761929078436.webp" group-title="Sports",Fight TV
 https://streams2.sofast.tv/ptnr-khabriya/title-FIGHT-TV-ENG_khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/ffaa5cb7-7af7-4b01-85fc-6f903abcb0d0/manifest.m3u8
-#EXTINF:-1 tvg-id="Cricket Gold" tvg-chno="11050" tvg-name="Cricket Gold" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/CRICKET-GOLD-1726163735205.jpg" group-title="Sports",Cricket Gold
+#EXTINF:-1 tvg-id="Cricket Gold" tvg-chno="11050" tvg-name="Cricket Gold" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/CRICKET-GOLD-1726163735205.webp" group-title="Sports",Cricket Gold
 https://d17d533u08po4z.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/Khabriya-MuxIP-CricketGold/418.m3u8
-#EXTINF:-1 tvg-id="" tvg-chno="11060" tvg-name="Sports First TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/sf-1726164461868.jpg" group-title="Sports",Sports First TV
+#EXTINF:-1 tvg-id="" tvg-chno="11060" tvg-name="Sports First TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/sf-1726164461868.webp" group-title="Sports",Sports First TV
 https://d13f5ho7dp9xg4.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/Khabriya-MuxIP-SportsFirstTV/409.m3u8
-#EXTINF:-1 tvg-id="Goal TV" tvg-chno="11070" tvg-name="Goal TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/GOAL-1762021517665.jpg" group-title="Sports",Goal TV
+#EXTINF:-1 tvg-id="Goal TV" tvg-chno="11070" tvg-name="Goal TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/GOAL-1762021517665.webp" group-title="Sports",Goal TV
 https://streams2.sofast.tv/ptnr-khabriya/title-Goal_TV_khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/42c099e0-2600-480e-827e-f0a2439d43ba/master.m3u8
-#EXTINF:-1 tvg-id="GOLF Network" tvg-chno="11080" tvg-name="GOLF Network" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/golf-network-1767112889435.png" group-title="Sports",GOLF Network
+#EXTINF:-1 tvg-id="GOLF Network" tvg-chno="11080" tvg-name="GOLF Network" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/golf-network-1767112889435.webp" group-title="Sports",GOLF Network
 https://streams2.sofast.tv/ptnr-Khabriya/title-Golf_Network_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/0b044301-f965-424d-afed-41501b417c00/manifest.m3u8?ads.app_storeid=com.neotv.app&ads.app_storeurl=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.neotv.app&ads.app_name=NeoTV+&ads.language=EN&ads.inapp_browser=inapp&ads.w=1080&ads.h=720&ads.os_code=2&ads.device_type_code=3&ads.us_privacy=1NYN&ads.coppa=0&ads.lmt=0
-#EXTINF:-1 tvg-id="Xtreme Sports" tvg-chno="11110" tvg-name="Xtrem Sports" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/Copy of Copy of 300x300_logo_for_White_Background_XtremSports-1705419907452.png" group-title="Sports",Xtrem Sports
+#EXTINF:-1 tvg-id="Xtreme Sports" tvg-chno="11110" tvg-name="Xtrem Sports" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/Copy of Copy of 300x300_logo_for_White_Background_XtremSports-1705419907452.webp" group-title="Sports",Xtrem Sports
 https://streams2.sofast.tv/ptnr-khabriya/title-XTREM-SPORTS-ENG_khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/ab466b54-5b37-480a-9e53-9d9c4aaf19bc/manifest.m3u8?ads.app_storeid=com.neotv.app&ads.app_storeurl=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.neotv.app&ads.app_name=NeoTV+&ads.language=EN&ads.inapp_browser=inapp&ads.w=1080&ads.h=720&ads.os_code=2&ads.device_type_code=3&ads.us_privacy=1NYN&ads.coppa=0&ads.lmt=0
-#EXTINF:-1 tvg-id="Nautical" tvg-chno="11120" tvg-name="Nautical" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/unnamed-1747486519404.jpg" group-title="Sports",Nautical
+#EXTINF:-1 tvg-id="Nautical" tvg-chno="11120" tvg-name="Nautical" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/unnamed-1747486519404.webp" group-title="Sports",Nautical
 https://streams2.sofast.tv/ptnr-khabriya/title-Nautical_TV_khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d5a335b7-6a60-4347-b9b7-f8f3ec07b9e4/index.m3u8?ads.app_storeid=com.neotv.app&ads.app_storeurl=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.neotv.app&ads.app_name=NeoTV+&ads.language=EN&ads.inapp_browser=inapp&ads.w=1080&ads.h=720&ads.os_code=2&ads.device_type_code=3&ads.us_privacy=1NYN&ads.coppa=0&ads.lmt=0
-#EXTINF:-1 tvg-id="SPORT FISHING TV" tvg-chno="11130" tvg-name="SPORT FISHING TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/sports-fishing-1767128873495.jpg" group-title="Sports",SPORT FISHING TV
+#EXTINF:-1 tvg-id="SPORT FISHING TV" tvg-chno="11130" tvg-name="SPORT FISHING TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/sports-fishing-1767128873495.webp" group-title="Sports",SPORT FISHING TV
 https://streams2.sofast.tv/ptnr-Khabriya/title-SPORT-FISHING-TV-ENG_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/dacf70d3-e385-46d2-8c33-2bdc5b729b38/manifest.m3u8?ads.app_storeid=com.neotv.app&ads.app_storeurl=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.neotv.app&ads.app_name=NeoTV+&ads.language=EN&ads.inapp_browser=inapp&ads.w=1080&ads.h=720&ads.os_code=2&ads.device_type_code=3&ads.us_privacy=1NYN&ads.coppa=0&ads.lmt=0
-#EXTINF:-1 tvg-id="CARTOON CLASSICS" tvg-chno="12010" tvg-name="Cartoon Classics" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/cartoon-classic-1731713240549.jpg" group-title="Kids",Cartoon Classics
+#EXTINF:-1 tvg-id="CARTOON CLASSICS" tvg-chno="12010" tvg-name="Cartoon Classics" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/cartoon-classic-1731713240549.webp" group-title="Kids",Cartoon Classics
 https://streams2.sofast.tv/ptnr-khabriya/title-CARTOON-TV-CLASSICS-ENG_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/ffbfa4cb-733b-4cd4-93c5-c7423e70f218/manifest.m3u8?ads.app_storeid=com.neotv.app&ads.app_storeurl=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.neotv.app&ads.app_name=NeoTV+&ads.language=EN&ads.inapp_browser=inapp&ads.w=1080&ads.h=720&ads.os_code=2&ads.device_type_code=3&ads.us_privacy=1NYN&ads.coppa=0&ads.lmt=0
-#EXTINF:-1 tvg-id="DIY ART" tvg-chno="12020" tvg-name="DIY Art" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/Logo Colour 1920x1080-1731942865135.png" group-title="Kids",DIY Art
+#EXTINF:-1 tvg-id="DIY ART" tvg-chno="12020" tvg-name="DIY Art" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/Logo Colour 1920x1080-1731942865135.webp" group-title="Kids",DIY Art
 https://streams2.sofast.tv/ptnr-khabriya/title-DIY-ART_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e5f1af3f-5a32-4725-be55-208aa53aa09d/manifest.m3u8
-#EXTINF:-1 tvg-id="CUISINE &amp; CULTURE" tvg-chno="13000" tvg-name="Cuisine Culture" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/CuisineCulture-1731713496960-min-1739729969178.jpg" group-title="Food",Cuisine Culture
+#EXTINF:-1 tvg-id="CUISINE &amp; CULTURE" tvg-chno="13000" tvg-name="Cuisine Culture" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/CuisineCulture-1731713496960-min-1739729969178.webp" group-title="Food",Cuisine Culture
 https://streams2.sofast.tv/ptnr-khabriya/title-Cuisine_Culture_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/44ed77f9-8d77-4345-9b36-dbafc937e9e1/manifest.m3u8?ads.app_storeid=com.neotv.app&ads.app_storeurl=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.neotv.app&ads.app_name=NeoTV+&ads.language=EN&ads.inapp_browser=inapp&ads.w=1080&ads.h=720&ads.os_code=2&ads.device_type_code=3&ads.us_privacy=1NYN&ads.coppa=0&ads.lmt=0
-#EXTINF:-1 tvg-id="WineTV" tvg-chno="13010" tvg-name="Wine Watches Whiskey" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/www43-1774649672023.jpg" group-title="Lifestyle",Wine Watches Whiskey
+#EXTINF:-1 tvg-id="WineTV" tvg-chno="13010" tvg-name="Wine Watches Whiskey" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/www43-1774649672023.webp" group-title="Lifestyle",Wine Watches Whiskey
 https://streams2.sofast.tv/ptnr-khabriya/title-Wine_Watches_Whiskey_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/3e470ecc-f5da-4382-9b31-8ae7de3701b2/manifest.m3u8
-#EXTINF:-1 tvg-id="UnchainedTV" tvg-chno="13020" tvg-name="Unchained TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/Unchained-1750280410747.jpg" group-title="Lifestyle",Unchained TV
+#EXTINF:-1 tvg-id="UnchainedTV" tvg-chno="13020" tvg-name="Unchained TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/Unchained-1750280410747.webp" group-title="Lifestyle",Unchained TV
 https://streams2.sofast.tv/ptnr-Khabriya/title-Unchained_TV_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/74789da4-e40e-4632-a5fe-59bcfe344fb1/master.m3u8?ads.app_storeid=com.neotv.app&ads.app_storeurl=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.neotv.app&ads.app_name=NeoTV+&ads.language=EN&ads.inapp_browser=inapp&ads.w=1080&ads.h=720&ads.os_code=2&ads.device_type_code=3&ads.us_privacy=1NYN&ads.coppa=0&ads.lmt=0
-#EXTINF:-1 tvg-id="H2Otv" tvg-chno="13030" tvg-name="H2O TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/watertv-1763576128739.jpg" group-title="Lifestyle",H2O TV
+#EXTINF:-1 tvg-id="H2Otv" tvg-chno="13030" tvg-name="H2O TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/watertv-1763576128739.webp" group-title="Lifestyle",H2O TV
 https://streams2.sofast.tv/ptnr-Khabriya/title-H20_TV_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/fd7cffa3-41a1-4338-91ce-0e5e6027d086/manifest.m3u8?ads.app_storeid=com.neotv.app&ads.app_storeurl=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.neotv.app&ads.app_name=NeoTV+&ads.language=EN&ads.inapp_browser=inapp&ads.w=1080&ads.h=720&ads.os_code=2&ads.device_type_code=3&ads.us_privacy=1NYN&ads.coppa=0&ads.lmt=0
-#EXTINF:-1 tvg-id="ABSINTHETV" tvg-chno="13040" tvg-name="AbsintheTV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/AbsintheTV_500x500-1763576402424.png" group-title="Lifestyle",AbsintheTV
+#EXTINF:-1 tvg-id="ABSINTHETV" tvg-chno="13040" tvg-name="AbsintheTV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/AbsintheTV_500x500-1763576402424.webp" group-title="Lifestyle",AbsintheTV
 https://streams2.sofast.tv/ptnr-Khabriya/title-Absinthe-tv_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/2e2fce58-a1f8-49b6-87de-45523f7bae19/manifest.m3u8?ads.app_storeid=com.neotv.app&ads.app_storeurl=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.neotv.app&ads.app_name=NeoTV+&ads.language=EN&ads.inapp_browser=inapp&ads.w=1080&ads.h=720&ads.os_code=2&ads.device_type_code=3&ads.us_privacy=1NYN&ads.coppa=0&ads.lmt=0
-#EXTINF:-1 tvg-id="" tvg-chno="13050" tvg-name="Wild TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/WILDTV-1726163553535-1739729857426.png" group-title="Lifestyle",Wild TV
+#EXTINF:-1 tvg-id="" tvg-chno="13050" tvg-name="Wild TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/WILDTV-1726163553535-1739729857426.webp" group-title="Lifestyle",Wild TV
 https://d2rlaw70a3lx3m.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/Khabriya-MuxIP-WildTV/476.m3u8
-#EXTINF:-1 tvg-id="HUNT FISH TV (Outdoor Channel)" tvg-chno="13060" tvg-name="Hunt Fish" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/fish-hut-1739485330378-1774650493265.jpg" group-title="Lifestyle",Hunt Fish
+#EXTINF:-1 tvg-id="HUNT FISH TV (Outdoor Channel)" tvg-chno="13060" tvg-name="Hunt Fish" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/fish-hut-1739485330378-1774650493265.webp" group-title="Lifestyle",Hunt Fish
 https://streams2.sofast.tv/ptnr-Khabriya/title-HUNT_FISH_TV_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b4d70e9b-560f-403d-8c0d-19c3ca117494/master.m3u8?ads.app_storeid=com.neotv.app&ads.app_storeurl=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.neotv.app&ads.app_name=NeoTV+&ads.language=EN&ads.inapp_browser=inapp&ads.w=1080&ads.h=720&ads.os_code=2&ads.device_type_code=3&ads.us_privacy=1NYN&ads.coppa=0&ads.lmt=0
-#EXTINF:-1 tvg-id="beach-channel" tvg-chno="13070" tvg-name="The Beach Channel" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/beach-1777931171989.jpg" group-title="Lifestyle",The Beach Channel
+#EXTINF:-1 tvg-id="beach-channel" tvg-chno="13070" tvg-name="The Beach Channel" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/beach-1777931171989.webp" group-title="Lifestyle",The Beach Channel
 https://streams2.sofast.tv/ptnr-khabriya/title-The_Beach_Channel_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/a241e9e9-15c7-4828-8274-4f0f6ecf871b/manifest.m3u8
-#EXTINF:-1 tvg-id="" tvg-chno="13080" tvg-name="Drone TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/DRONEtv-1792010126359.jpg" group-title="Lifestyle",Drone TV
+#EXTINF:-1 tvg-id="" tvg-chno="13080" tvg-name="Drone TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/DRONEtv-1792010126359.webp" group-title="Lifestyle",Drone TV
 https://airvuz-dronetv-1-us.ohlscdn.wurl.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="RV TV" tvg-chno="13090" tvg-name="RV TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/RV-1777932237350.jpg" group-title="Lifestyle",RV TV
+#EXTINF:-1 tvg-id="RV TV" tvg-chno="13090" tvg-name="RV TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/RV-1777932237350.webp" group-title="Lifestyle",RV TV
 https://streams2.sofast.tv/ptnr-khabriya/title-RVTV_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/2df56844-3de0-4af2-a583-93d923a32021/manifest.m3u8
-#EXTINF:-1 tvg-id="YACHTING TV" tvg-chno="13100" tvg-name="Yachting TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/YACHTING-1777932625233.jpg" group-title="Lifestyle",Yachting TV
+#EXTINF:-1 tvg-id="YACHTING TV" tvg-chno="13100" tvg-name="Yachting TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/YACHTING-1777932625233.webp" group-title="Lifestyle",Yachting TV
 https://streams2.sofast.tv/ptnr-khabriya/title-Yachting_TV_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e28d32f9-7fb2-4589-b071-8d6748a9b945/manifest.m3u8
-#EXTINF:-1 tvg-id="horse-tv" tvg-chno="13110" tvg-name="Horse TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/horse-1777931446714.jpg" group-title="Lifestyle",Horse TV
+#EXTINF:-1 tvg-id="horse-tv" tvg-chno="13110" tvg-name="Horse TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/horse-1777931446714.webp" group-title="Lifestyle",Horse TV
 https://streams2.sofast.tv/ptnr-khabriya/title-Horse_TV_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/dfe75d21-a13c-4c6a-8d76-b89dc52c74af/index.m3u8
-#EXTINF:-1 tvg-id="time2rlx" tvg-chno="13120" tvg-name="Time2Rlx" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/timw2rlx-1781439099988.jpg" group-title="Lifestyle",Time2Rlx
+#EXTINF:-1 tvg-id="time2rlx" tvg-chno="13120" tvg-name="Time2Rlx" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/timw2rlx-1781439099988.webp" group-title="Lifestyle",Time2Rlx
 https://amg00735-amg00735c71-amgplt0835.playout.now3.amagi.tv/ts-us-w2-n1/playlist/amg00735-amg00735c71-amgplt0835/playlist.m3u8?app_bundle=com.neotv.app&app_category=Entertainment&app_domain=neotvapp.com&app_name=NeoTV%2B&app_store_url=https%3A%2F%2Fneotvapp.com&app_version=1.0.0&brand_name=NeoTV%2B&channel_name=time2rlx&content_livestream=1&coppa=0&dnt=0&gdpr=0&idtype=ifa&ifa_type=aaid&inv_partner_domain=neotvapp.com&lmt=0&pod_ad_slots=1&schain=&url=https%3A%2F%2Fneotvapp.com&us_privacy=1
-#EXTINF:-1 tvg-id="Wedotv CARS" tvg-chno="13130" tvg-name="WeDO Cars" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/wedo-cars-1781440395480.jpg" group-title="Lifestyle",WeDO Cars
+#EXTINF:-1 tvg-id="Wedotv CARS" tvg-chno="13130" tvg-name="WeDO Cars" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/wedo-cars-1781440395480.webp" group-title="Lifestyle",WeDO Cars
 https://amg00735-amg00735c78-amgplt0835.playout.now3.amagi.tv/ts-us-w2-n1/playlist/amg00735-amg00735c78-amgplt0835/playlist.m3u8?app_bundle=com.neotv.app&app_category=Entertainment&app_domain=neotvapp.com&app_name=NeoTV%2B&app_store_url=https%3A%2F%2Fneotvapp.com&app_version=1.0.0&brand_name=NeoTV%2B&channel_name=wedolcars&content_livestream=1&coppa=0&dnt=0&gdpr=0&idtype=ifa&ifa_type=aaid&inv_partner_domain=neotvapp.com&lmt=0&pod_ad_slots=1&schain=&url=https%3A%2F%2Fneotvapp.com&us_privacy=1
-#EXTINF:-1 tvg-id="4K TRAVEL TV" tvg-chno="13140" tvg-name="Travel 4K" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/travel-tv-1731712523127-1739729806792.PNG" group-title="Travel",Travel 4K
+#EXTINF:-1 tvg-id="4K TRAVEL TV" tvg-chno="13140" tvg-name="Travel 4K" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/travel-tv-1731712523127-1739729806792.webp" group-title="Travel",Travel 4K
 https://streams2.sofast.tv/ptnr-khabriya/title-4K-TRAVEL-TV-ENG_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/8137054b-fa92-44b8-a4db-76ade385f8a1/manifest.m3u8?ads.app_storeid=com.neotv.app&ads.app_storeurl=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.neotv.app&ads.app_name=NeoTV+&ads.language=EN&ads.inapp_browser=inapp&ads.w=1080&ads.h=720&ads.os_code=2&ads.device_type_code=3&ads.us_privacy=1NYN&ads.coppa=0&ads.lmt=0
-#EXTINF:-1 tvg-id="" tvg-chno="13150" tvg-name="Heritage Plus" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/IMG_3318-1703728884348.png" group-title="Travel",Heritage Plus
+#EXTINF:-1 tvg-id="" tvg-chno="13150" tvg-name="Heritage Plus" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/IMG_3318-1703728884348.webp" group-title="Travel",Heritage Plus
 https://streams2.sofast.tv/ptnr-TEST/genre-Documentary/lang-English/ctgr-Travel/title-HERITAGE-ENG/sofastplayout/05c9af40-9d2b-445b-ab20-5e46889877ce_1000010996_HLS/manifest.m3u8?ads.app_storeid=com.neotv.app&ads.app_storeurl=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.neotv.app&ads.app_name=NeoTV+&ads.language=EN&ads.inapp_browser=inapp&ads.w=1080&ads.h=720&ads.os_code=2&ads.device_type_code=3&ads.us_privacy=1NYN&ads.coppa=0&ads.lmt=0
-#EXTINF:-1 tvg-id="" tvg-chno="13170" tvg-name="China Travel" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/china-travel-1789755595411.jpg" group-title="Travel",China Travel
+#EXTINF:-1 tvg-id="" tvg-chno="13170" tvg-name="China Travel" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/china-travel-1789755595411.webp" group-title="Travel",China Travel
 https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-chno="13190" tvg-name="Discovering China" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/dicover-china-1789749521925.jpg" group-title="Travel",Discovering China
-https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index.m3u8
