@@ -124,7 +124,7 @@ http://podhigai-primetv.stream.nellaiiptv.com:80/live/podhigai-primetv/index.m3u
 #EXTINF:-1 tvg-chno="49" tvg-id="412" tvg-name="POTHIGAI PRIME TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1788111508.webp" group-title="Entertainment",49 POTHIGAI PRIME TV [RTMP]
 
 #EXTINF:-1 tvg-chno="50" tvg-id="400" tvg-name="THARUN MOVIES" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1787311587.webp" group-title="Movies",50 THARUN MOVIES
-https://streaming.livebox.co.in/tharunmovieshls/live.m3u8
+https://streaming.livebox.co.in/Tharunmovieshls/live.m3u8
 #EXTINF:-1 tvg-chno="50" tvg-id="400" tvg-name="THARUN MOVIES" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1787311587.webp" group-title="Movies",50 THARUN MOVIES [RTMP]
 
 #EXTINF:-1 tvg-chno="51" tvg-id="399" tvg-name="7 GREEN TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1787311494.webp" group-title="Entertainment",51 7 GREEN TV
