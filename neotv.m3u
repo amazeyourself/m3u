@@ -54,10 +54,10 @@ https://livestream.unlimitedcdn.com/agm-dc/desi-channel/index.m3u8
 https://cdn12.henico.net:8443/live/punjabmailusa/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-chno="2120" tvg-name="TV NRI Canada" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/286040681_5114536905296977_5286246418919181607_n-1695221089105.webp" group-title="News",TV NRI Canada
 https://streamer12.vdn.dstreamone.net/nritv/nritv/chunks.m3u8
-#EXTINF:-1 tvg-id="" tvg-chno="2130" tvg-name="Tabbar Hits" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/z-1755812800468.webp" group-title="Movies",Tabbar Hits
-https://stream.ottlive.co.in/tabbarhits/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-chno="2130" tvg-name="D5 Punjabi" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/d5-1796357579498.webp" group-title="News",D5 Punjabi
 https://d5.tv360.ca/p/3453/live/cd5live.m3u8
+#EXTINF:-1 tvg-id="" tvg-chno="2130" tvg-name="Tabbar Hits" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/z-1755812800468.webp" group-title="Movies",Tabbar Hits
+https://stream.ottlive.co.in/tabbarhits/index.m3u8
 #EXTINF:-1 tvg-id="Balleballe" tvg-chno="2140" tvg-name="Balle Balle" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/balle-balle-min-1732294422434.webp" group-title="Music",Balle Balle
 https://mcncdndigital.com/balleballetv/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="" tvg-chno="2150" tvg-name="Hamdard TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/hamdard-tv-1650133223593.webp" group-title="News",Hamdard TV
