@@ -149,8 +149,6 @@ https://rtmp.bmlive.net/bms/eagletv/index.m3u8
 https://notvstream.in/orangetv/orangetv/index.m3u8
 #EXTINF:-1 tvg-id="133" tvg-chno="133" tvg-name="BOSE TV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1794547561_..jpeg" group-title="Tamil Nadu Channels",133 BOSE TV
 http://stream.dureshtech.com:80/vtv/vtv/index.m3u8
-#EXTINF:-1 tvg-id="134" tvg-chno="134" tvg-name="V  MUSIC " tvg-logo="https://livetv.ashokadigital.net/upload/logo/1789646188_Comp%201_00709.png" group-title="Tamil Nadu Channels",134 V  MUSIC 
-http://vmusictv.stream.nellaiiptv.com:80/live/vmusictv/index.m3u8
 #EXTINF:-1 tvg-id="135" tvg-chno="135" tvg-name="thendral tv " tvg-logo="https://livetv.ashokadigital.net/upload/logo/1786437851_1785492886_WhatsApp%20Image%202026-07-31%20at%201.50.50%20PM-Photoroom.png" group-title="Tamil Nadu Channels",135 thendral tv 
 https://hls.thendraltv.in/thendraltv_1210b43d/index.m3u8
 #EXTINF:-1 tvg-id="136" tvg-chno="136" tvg-name="Ganesh Tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1734974165_IMG-20241223-WA0162-removebg-preview.png" group-title="Tamil Nadu Channels",136 Ganesh Tv
@@ -523,5 +521,3 @@ https://stream.ashokadigital.net/RubyDigitalTv/RubyDigitalTv/index.m3u8
 https://live-stream.in/punithantv/punithantv/index.m3u8
 #EXTINF:-1 tvg-id="1027" tvg-chno="1027" tvg-name="dharshan hd" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1791256883_WhatsApp%20Image%202026-10-06%20at%208.42.31%20AM.jpeg" group-title="Bakthi",1027 dharshan hd
 http://cloudstream4k.com:1935/dharshanhd/live/playlist.m3u8
-#EXTINF:-1 tvg-id="1028" tvg-chno="1028" tvg-name="V BHAKTHI " tvg-logo="https://livetv.ashokadigital.net/upload/logo/1789645396_file_00709.png" group-title="Tamil Nadu Channels",1028 V BHAKTHI 
-http://vbhakthi.stream.nellaiiptv.com:80/live/vbhakthi/index.m3u8
