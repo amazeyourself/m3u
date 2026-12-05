@@ -297,6 +297,8 @@ https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-671a924b79fce6628115432c.m3u8
 https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-6876f76054325376973fd314.m3u8
 #EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-650b5ea1b2413c46bf584d84" tvg-name="MagellanTV Wildest" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d88193dd-489e-4dc8-8c54-04e154435ad3/Plex_MGTVWildest_Logo_DarkBackground_.png",MagellanTV Wildest
 https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-650b5ea1b2413c46bf584d84.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-6b0dfa649f74d60f56b042e3" tvg-name="CBC Docs" tvg-logo="https://provider-static.plex.tv/epg/cms/production/0d0f5b88-752b-470b-b379-9d5d1d1c6198/CBC-Docs_Plex_LOGO-COL-ON-LIGHT_WHTRed_-_Catherine_CookRDX.png",CBC Docs
+https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-6b0dfa649f74d60f56b042e3.m3u8
 #EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-66be944f8711311880995280" tvg-name="Action Hollywood Movies" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c94e3220-9a45-42e9-8bdb-01fc43e0f27c/white_textAction_Hollywood_Movies_logo_dark_-_Angela_Chan.png",Action Hollywood Movies
 https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-66be944f8711311880995280.m3u8
 #EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-66a2d97c94b6a49cb5054d77" tvg-name="Rig TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/cab375d6-3971-46c5-bd2e-66dc640879d2/RIGTV_Logo_White_1500X1000_.png",Rig TV
@@ -425,6 +427,8 @@ https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-5eea605474085f0040ddc770.m3u8
 https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-6a10994ab05301ef36a6a8e2.m3u8
 #EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-60aeb5cd87f9b1002ce12323" tvg-name="NHRA TV" tvg-logo="https://provider-static.plex.tv/epg/images/ott_channels/logos/NHRA_logo_dark.png",NHRA TV
 https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-60aeb5cd87f9b1002ce12323.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-6b059146e15be785f72934cc" tvg-name="World Rally Championship" tvg-logo="https://provider-static.plex.tv/epg/cms/production/476e5ace-6df1-4aa5-abec-c365dcd655ce/WRC_Channel_light_transparent_background_1500x1000.png",World Rally Championship
+https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-6b059146e15be785f72934cc.m3u8
 #EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-66fbf9cf128ab3f65b259bcb" tvg-name="Willow Sports" tvg-logo="https://provider-static.plex.tv/epg/cms/production/acf3d1d8-c53e-49ca-86e9-0d9410b106b4/Willow_Sports_dark_Background_1500_1000_color.png",Willow Sports
 https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-66fbf9cf128ab3f65b259bcb.m3u8
 #EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-614e286b2bac097ffd6fd6ab" tvg-name="Documentary+" tvg-logo="https://provider-static.plex.tv/epg/cms/production/dfb96456-2197-4b96-8cd4-3c360725528f/documentaryplus_logo_dark_1_WHT.png",Documentary+
@@ -443,7 +447,7 @@ https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-65e9d0ad8fe4ef7053c3c874.m3u8
 https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-64ac687b4192b4e1bab96279.m3u8
 #EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-5ef4e1b40d9ad000423c4430" tvg-name="Maverick Black Cinema" tvg-logo="https://provider-static.plex.tv/epg/images/ott_channels/logos/maverick_maverick_black_cinema_2.png",Maverick Black Cinema
 https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-5ef4e1b40d9ad000423c4430.m3u8
-#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-67858517d3749c9bdd4d2ecf" tvg-name="DP World Tour" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d6825374-e7ca-4fc3-8714-ba6752a8b286/DPWorldTour_1500x1000_for_dark_bgd_-_Eddie_Hunter-Higgins.png",DP World Tour
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-67858517d3749c9bdd4d2ecf" tvg-name="DP World Tour" tvg-logo="https://provider-static.plex.tv/epg/cms/production/a948d376-6fae-4710-a3aa-8548bf965775/DPWT_light_transparent_background_1500x1000.png",DP World Tour
 https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-67858517d3749c9bdd4d2ecf.m3u8
 #EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-60d4edd6b2fdec002c141127" tvg-name="Shout! TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/390674f3-43ef-4f52-95f9-0fdabd9b0269/S_TV_Logo_DARKRDX_2023__1_.png",Shout! TV
 https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-60d4edd6b2fdec002c141127.m3u8
@@ -453,8 +457,6 @@ https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-6615360a8423b8d7e61a099c.m3u8
 https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-698fb1938f934d915eb13488.m3u8
 #EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-66173ae27105ca5aacb0685d" tvg-name="OUTflix Proud" tvg-logo="https://provider-static.plex.tv/epg/cms/production/399d8851-ddfa-43c8-90e2-18f60c42353c/outflix-proud-plex-wh_1500x1000.png",OUTflix Proud
 https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-66173ae27105ca5aacb0685d.m3u8
-#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-6ad2b7bf301d72f12e9d1c03" tvg-name="Tock Tock Movies" tvg-logo="https://provider-static.plex.tv/epg/cms/production/a8cc6c5f-3f6d-4ff0-99f8-6bed9bb9ec9a/TockTock_logo_dark-bg_1500x1000.png",Tock Tock Movies
-https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-6ad2b7bf301d72f12e9d1c03.m3u8
 #EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-6a3c23ef776737893b3d488f" tvg-name="Judge Judy" tvg-logo="https://provider-static.plex.tv/epg/cms/production/0c434858-9cab-4ba6-a5ff-9347b2f337d6/JUDGEJUDY_LIGHT-LOGO_wht.png",Judge Judy
 https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-6a3c23ef776737893b3d488f.m3u8
 #EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-6abd4743e1b65dffbc995e44" tvg-name="NEWSMAX" tvg-logo="https://provider-static.plex.tv/epg/cms/production/90b1708c-fab8-4016-874a-33afa40fd951/NSMX_dark_base.png",NEWSMAX
@@ -467,8 +469,6 @@ https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-668561babc1490a2f408f30d.m3u8
 https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-6a3c23ec97845f69835ac533.m3u8
 #EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-6aa9c4a3083227098739435b" tvg-name="Man City 24/7" tvg-logo="https://provider-static.plex.tv/epg/cms/production/9f57b1ce-cc1d-4269-9ed9-b4fc9b4f34d3/ManCity247-FAST-Logo-Mono-WhiteRDX.png",Man City 24/7
 https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-6aa9c4a3083227098739435b.m3u8
-#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-6227c215c9f485cc7afe8c41" tvg-name="Surfer TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/8fb31408-0b3a-47bb-a8b0-8a818eea2670/PLEX_surf1500X1000_PNG_tBLUE_RDX.png",Surfer TV
-https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-6227c215c9f485cc7afe8c41.m3u8
 #EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-6a9512a7f534d4312a699c22" tvg-name="SWAC TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/45a49345-6902-4cf0-8b4b-d6c6fa73d191/SWAC_WHT_LETTERSLogo.png",SWAC TV
 https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-6a9512a7f534d4312a699c22.m3u8
 #EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-66be955c8711311880995282" tvg-name="GB News" tvg-logo="https://provider-static.plex.tv/epg/cms/production/f3cd56a1-3096-4d60-83ad-c8e6ec531384/GB_News_logo_light_-_Angela_Chan.png",GB News
@@ -583,8 +583,6 @@ https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-61f04d2bb01a6e8df3f72902.m3u8
 https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-5fd115bdb7ef8d002dcf1820.m3u8
 #EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-605a309dc5acdc002c7a20aa" tvg-name="FTF Sports" tvg-logo="https://provider-static.plex.tv/epg/cms/production/aa1c5515-a30f-4790-a384-ca23a3ba0740/FTFSportsWHT.png",FTF Sports
 https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-605a309dc5acdc002c7a20aa.m3u8
-#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-652875586425fdb1f32d2169" tvg-name="World Surf League 24/7" tvg-logo="https://provider-static.plex.tv/epg/cms/production/b4cf623f-e45e-4706-ba5c-fdf92a9e1e44/WSL_WHITE_LOGO.png",World Surf League 24/7
-https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-652875586425fdb1f32d2169.m3u8
 #EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-5ef11487d33ab9004048a1d3" tvg-name="BOOT" tvg-logo="https://provider-static.plex.tv/epg/cms/production/5e31e123-a40b-41c6-9153-67c983c6d9e6/boot_all-white_1500X1000_PNG_transparent_background.png",BOOT
 https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-5ef11487d33ab9004048a1d3.m3u8
 #EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-60d4edddb2fdec002c141135" tvg-name="WildEarth" tvg-logo="https://provider-static.plex.tv/epg/images/ott_channels/logos/wildearth_logo_dark.png",WildEarth
@@ -837,8 +835,14 @@ https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-5ef11486d33ab9004048a1cd.m3u8
 https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-646c0dfbfb58444e4e1e262d.m3u8
 #EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-630fa9e577ec3866def38fa2" tvg-name="Women's Sports Network" tvg-logo="https://provider-static.plex.tv/epg/cms/production/5c5587dd-f93b-42db-b0dc-6b7a78801c3d/WSNLogoColor_1500x1000.png",Women's Sports Network
 https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-630fa9e577ec3866def38fa2.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-6b05903de15be785f72934ca" tvg-name="Ski & Snowboard World Cup" tvg-logo="https://provider-static.plex.tv/epg/cms/production/8b48ac7e-0521-4e7f-909f-d6958bfa7f52/S_SWC_1500x1000_logo_for_dark_bgd.png",Ski & Snowboard World Cup
+https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-6b05903de15be785f72934ca.m3u8
 #EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-616df1be2cf008a748c8cb53" tvg-name="SLOPES" tvg-logo="https://provider-static.plex.tv/epg/cms/production/a8716411-7f01-4f8b-bde3-e8390a6d14ce/SLOPES_logo_dark.png",SLOPES
 https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-616df1be2cf008a748c8cb53.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-652875586425fdb1f32d2169" tvg-name="World Surf League 24/7" tvg-logo="https://provider-static.plex.tv/epg/cms/production/b4cf623f-e45e-4706-ba5c-fdf92a9e1e44/WSL_WHITE_LOGO.png",World Surf League 24/7
+https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-652875586425fdb1f32d2169.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-6227c215c9f485cc7afe8c41" tvg-name="Surfer TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/8fb31408-0b3a-47bb-a8b0-8a818eea2670/PLEX_surf1500X1000_PNG_tBLUE_RDX.png",Surfer TV
+https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-6227c215c9f485cc7afe8c41.m3u8
 #EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-66be8cd4871131188099527e" tvg-name="TRACE UK" tvg-logo="https://provider-static.plex.tv/epg/cms/production/23feecc3-94f6-49b7-98e6-1828f42695ea/1500X1000_PNG_w_transparent_background__Logo_suitable_for_dark_backgrounds__-_Pierre_Gournay.png",TRACE UK
 https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-66be8cd4871131188099527e.m3u8
 #EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-67884bd6d37f2fd48d6220db" tvg-name="Creator TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c9314545-2c15-4149-b2fe-92223dbe1b24/CreatorTV-Logo-whitepink_-_Kristi_HillRDX.png",Creator TV
@@ -851,6 +855,8 @@ https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-5fc6f3a62b6f7b002e77ffaa.m3u8
 https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-5eea71d65252710041e0ccbc.m3u8
 #EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-64d4e82ac5d4668c9cb7b5df" tvg-name="Novelisima" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c02431c6-190a-426a-a652-38502fec17d8/Novelisima_logo_lightbakg_1500x1000_-_Ali_Clausen.png",Novelisima
 https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-64d4e82ac5d4668c9cb7b5df.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-6ad2b7bf301d72f12e9d1c03" tvg-name="Tock Tock Movies" tvg-logo="https://provider-static.plex.tv/epg/cms/production/a8cc6c5f-3f6d-4ff0-99f8-6bed9bb9ec9a/TockTock_logo_dark-bg_1500x1000.png",Tock Tock Movies
+https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-6ad2b7bf301d72f12e9d1c03.m3u8
 #EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-6478acb5c83f56da796f166c" tvg-name="Noticias Telemundo AHORA" tvg-logo="https://provider-static.plex.tv/a/epg/channels/logos/gracenote/a88b95413ac88f1f1147ea1d00692653.png",Noticias Telemundo AHORA
 https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-6478acb5c83f56da796f166c.m3u8
 #EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-656fa24bdbcce28c3a417415" tvg-name="The World Poker Tour" tvg-logo="https://provider-static.plex.tv/epg/cms/production/dec2021c-78a9-47b9-ae15-5e92623ecbde/wpt_logo__1_.png",The World Poker Tour
@@ -861,6 +867,8 @@ https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-693ebecae2cae3f1bc73ae45.m3u8
 https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-60df3e18541143002f3b8607.m3u8
 #EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-60db63d29ec966002c9ea6f0" tvg-name="Made In Hollywood" tvg-logo="https://provider-static.plex.tv/epg/cms/production/cd2f9be3-7222-4b75-9653-1c9a988258dc/WHITE_LOGO_Made_Mona_Lapides.png",Made In Hollywood
 https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-60db63d29ec966002c9ea6f0.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-5fc705d7598c41002da3d4dc" tvg-name="Daystar Television Network" tvg-logo="https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4dfb4beb2309c25f40e1dfc66a41fde7.png",Daystar Television Network
+https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-5fc705d7598c41002da3d4dc.m3u8
 #EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-61d738b5a7b7c7f703418514" tvg-name="Trailers From Hell" tvg-logo="https://provider-static.plex.tv/epg/cms/production/2a86a06c-8a32-4a88-bf69-831a26032698/trailers-from-hellCircle.png",Trailers From Hell
 https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-61d738b5a7b7c7f703418514.m3u8
 #EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-6598b92d3c32e5b40440d6c2" tvg-name="Bloomberg Originals" tvg-logo="https://provider-static.plex.tv/epg/cms/production/bb0fc248-bf2e-4670-bb20-971fdefcf4e5/BBOriginals_2023_Plex_Stacked_WHTrdx.png",Bloomberg Originals
@@ -905,6 +913,8 @@ https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-63f0ca427b78030ed9990309.m3u8
 https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-64a355697d24564fba37bab8.m3u8
 #EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-67db3546d66f778a752f7eaa" tvg-name="PeliMex" tvg-logo="https://provider-static.plex.tv/epg/cms/production/fc750061-c748-4016-83e0-9f56a40a493c/Pelimex_red_logo_RDXC2.png",PeliMex
 https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-67db3546d66f778a752f7eaa.m3u8
+#EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-63c75ae68da49c3e117b7fb5" tvg-name="Daystar Español" tvg-logo="https://provider-static.plex.tv/8/epg/channels/logos/gracenote/8b321b2d7da2d375039654f8a5adbe89.png",Daystar Español
+https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-63c75ae68da49c3e117b7fb5.m3u8
 #EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-69333216ac5b3f9f53442374" tvg-name="Baby Einstein" tvg-logo="https://provider-static.plex.tv/epg/cms/production/e757f7e3-f3de-46f5-b6e0-9aa42bdb61d1/BabyEinstein_logo_1500x1000_light.png.png",Baby Einstein
 https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-69333216ac5b3f9f53442374.m3u8
 #EXTINF:-1 tvg-id="647f8d22a2fc3fadb4721685-68db6b54475aa6420c85f230" tvg-name="FilmRise Creators" tvg-logo="https://provider-static.plex.tv/epg/cms/production/bf7b3f7d-f3d7-49e7-a2f6-f81ab380f737/FilmRise_Creators_1500x1000_Dark_Logo.png",FilmRise Creators

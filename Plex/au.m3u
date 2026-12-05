@@ -291,6 +291,10 @@ https://jmp2.uk/plex-697140a85d851f5e69414688-60d4edd6b2fdec002c141125.m3u8
 https://jmp2.uk/plex-697140a85d851f5e69414688-62d1a58e520656fda09e609d.m3u8
 #EXTINF:-1 tvg-id="697140a85d851f5e69414688-68b9f334fc12601028c5651e" tvg-name="World Billiards TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/55d069fe-0219-447a-a712-e3ecaed26241/_Plex__WBT_Logo_Dark_Mode.png",World Billiards TV
 https://jmp2.uk/plex-697140a85d851f5e69414688-68b9f334fc12601028c5651e.m3u8
+#EXTINF:-1 tvg-id="697140a85d851f5e69414688-5fc705d7598c41002da3d4dc" tvg-name="Daystar Television Network" tvg-logo="https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4dfb4beb2309c25f40e1dfc66a41fde7.png",Daystar Television Network
+https://jmp2.uk/plex-697140a85d851f5e69414688-5fc705d7598c41002da3d4dc.m3u8
+#EXTINF:-1 tvg-id="697140a85d851f5e69414688-63c75ae68da49c3e117b7fb5" tvg-name="Daystar Español" tvg-logo="https://provider-static.plex.tv/8/epg/channels/logos/gracenote/8b321b2d7da2d375039654f8a5adbe89.png",Daystar Español
+https://jmp2.uk/plex-697140a85d851f5e69414688-63c75ae68da49c3e117b7fb5.m3u8
 #EXTINF:-1 tvg-id="697140a85d851f5e69414688-6aa776a1fc710687a8b4db41" tvg-name="Q With Tom Power" tvg-logo="https://provider-static.plex.tv/epg/cms/production/cf1686ce-71c2-46fb-a233-d9bde1c7d35d/CBC-Q-WithTomPower_Plex_LOGO-WHITE_791x1000RDX.png",Q With Tom Power
 https://jmp2.uk/plex-697140a85d851f5e69414688-6aa776a1fc710687a8b4db41.m3u8
 #EXTINF:-1 tvg-id="697140a85d851f5e69414688-62280162c9f485cc7afe8c46" tvg-name="Powder TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c2542d8c-a1b7-4604-b7ea-1081298e2b71/PLEX_1500X1000_PNG_WHT_POWDER_TV_Logo.png",Powder TV

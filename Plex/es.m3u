@@ -273,6 +273,12 @@ https://jmp2.uk/plex-643054b1fc3be59477853717-60d4edd6b2fdec002c141123.m3u8
 https://jmp2.uk/plex-643054b1fc3be59477853717-66f6b947515e742745f5ca34.m3u8
 #EXTINF:-1 tvg-id="643054b1fc3be59477853717-6a9512a7f534d4312a699c22" tvg-name="SWAC TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/45a49345-6902-4cf0-8b4b-d6c6fa73d191/SWAC_WHT_LETTERSLogo.png",SWAC TV
 https://jmp2.uk/plex-643054b1fc3be59477853717-6a9512a7f534d4312a699c22.m3u8
+#EXTINF:-1 tvg-id="643054b1fc3be59477853717-5fc705d7598c41002da3d4dc" tvg-name="Daystar Television Network" tvg-logo="https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4dfb4beb2309c25f40e1dfc66a41fde7.png",Daystar Television Network
+https://jmp2.uk/plex-643054b1fc3be59477853717-5fc705d7598c41002da3d4dc.m3u8
+#EXTINF:-1 tvg-id="643054b1fc3be59477853717-63c75ae68da49c3e117b7fb5" tvg-name="Daystar Español" tvg-logo="https://provider-static.plex.tv/8/epg/channels/logos/gracenote/8b321b2d7da2d375039654f8a5adbe89.png",Daystar Español
+https://jmp2.uk/plex-643054b1fc3be59477853717-63c75ae68da49c3e117b7fb5.m3u8
+#EXTINF:-1 tvg-id="643054b1fc3be59477853717-6b058defe15be785f72934c6" tvg-name="Wedotv Cars" tvg-logo="https://provider-static.plex.tv/epg/cms/production/ebe8c6d9-11d6-4f28-a0c8-59279bc08e16/wedocars_red_white_logo.png",Wedotv Cars
+https://jmp2.uk/plex-643054b1fc3be59477853717-6b058defe15be785f72934c6.m3u8
 #EXTINF:-1 tvg-id="643054b1fc3be59477853717-62280162c9f485cc7afe8c46" tvg-name="Powder TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c2542d8c-a1b7-4604-b7ea-1081298e2b71/PLEX_1500X1000_PNG_WHT_POWDER_TV_Logo.png",Powder TV
 https://jmp2.uk/plex-643054b1fc3be59477853717-62280162c9f485cc7afe8c46.m3u8
 #EXTINF:-1 tvg-id="643054b1fc3be59477853717-6aa9bc040832270987394353" tvg-name="Real Emergency" tvg-logo="https://provider-static.plex.tv/epg/cms/production/1ed26798-0ac2-47f2-b0ef-0c1667b2daf2/Real_Emergency_Logo_1500x1000_Jay_Crossman.png",Real Emergency
