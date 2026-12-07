@@ -72,30 +72,22 @@ https://knocktv2.wiseplayout.com/Knock_Bhakti_EST/master.m3u8
 https://stream.ottlive.co.in/spokesman/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-chno="2320" tvg-name="GTC News" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/gtc-1768862639236.webp" group-title="News",GTC News
 https://stream.ottlive.co.in/gtcnews/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-chno="2370" tvg-name="TV Punjab" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/81f70XEPGOL-1652167939940.webp" group-title="News",TV Punjab
-https://932y483pdjv8-hls-live.5centscdn.com/stream/deb10bae362f810630ec3abedcae5894.sdp/chunks.m3u8
 #EXTINF:-1 tvg-id="RojaTV" tvg-chno="3040" tvg-name="Roja TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/rojatv-1796357669705.webp" group-title="Entertainment",Roja TV
 https://hls.rojatv.cloud/rojatv/rojatv/index.m3u8
 #EXTINF:-1 tvg-id="UTV" tvg-chno="3050" tvg-name="UTV Tamil" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/utv-logo-com-1774905266556.webp" group-title="Entertainment",UTV Tamil
 https://stream.ottlive.co.in/utvtamil/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-chno="3055" tvg-name="V TAMIL" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/v-tamil-1796255374951.webp" group-title="Entertainment",V TAMIL
 https://hlsstream.olidigital.in/vtv/vtv/index.m3u8
-#EXTINF:-1 tvg-id="OLI TV" tvg-chno="3070" tvg-name="Oli TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/oli-1776458876096.webp" group-title="Entertainment",Oli TV
-https://hlslive.olidigital.in/olitv/olitv/index.m3u8
 #EXTINF:-1 tvg-id="RojaMovies" tvg-chno="3120" tvg-name="Roja Movies" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/IMG-20260331-WA0002-1774979228956.webp" group-title="Movies",Roja Movies
 https://hls.rojatv.cloud/rojamovies/rojamovies/index.m3u8
 #EXTINF:-1 tvg-id="Thalatv" tvg-chno="3130" tvg-name="Thalaa TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/thala-1773786599312.webp" group-title="Movies",Thalaa TV
 https://streams2.sofast.tv/ptnr-khabriya/title-THALAA-TV-TAM_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/c9d5c8a0-8c52-47bc-954d-e64a11314de2/manifest.m3u8?ads.app_storeid=com.neotv.app&ads.app_storeurl=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.neotv.app&ads.app_name=NeoTV+&ads.language=EN&ads.inapp_browser=inapp&ads.w=1080&ads.h=720&ads.os_code=2&ads.device_type_code=3&ads.us_privacy=1NYN&ads.coppa=0&ads.lmt=0
-#EXTINF:-1 tvg-id="Bongo Movies" tvg-chno="3140" tvg-name="Prime Music HD" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/PRIME-1776360229431.webp" group-title="Music",Prime Music HD
-https://live.primestream.in/prime/music/index.m3u8
 #EXTINF:-1 tvg-id="Tollytv" tvg-chno="3310" tvg-name="Tolly TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/tolly-1773786489879.webp" group-title="Movies",Tolly TV
 https://streams2.sofast.tv/ptnr-khabriya/title-TOLLY-TV-TEL_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/9bb55dff-7a74-43aa-bcf7-ea537e8b9e92/manifest.m3u8?ads.app_storeid=com.neotv.app&ads.app_storeurl=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.neotv.app&ads.app_name=NeoTV+&ads.language=EN&ads.inapp_browser=inapp&ads.w=1080&ads.h=720&ads.os_code=2&ads.device_type_code=3&ads.us_privacy=1NYN&ads.coppa=0&ads.lmt=0
 #EXTINF:-1 tvg-id="" tvg-chno="3470" tvg-name="NKR TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/nkr-tv-1775855374610.webp" group-title="Entertainment",NKR TV
 https://stream.ottlive.co.in/nkrtv/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-chno="3620" tvg-name="GlobeON TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/globeon-1794431416967.webp" group-title="Entertainment",GlobeON TV
 https://apiroot.in/globeon/video.m3u8
-#EXTINF:-1 tvg-id="" tvg-chno="3800" tvg-name="SGB TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/1000159114-1781435419226.webp" group-title="Entertainment",SGB TV
-https://hlsstream.olidigital.in/sgbtv/sgbtv/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-chno="4010" tvg-name="JJ News" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/jjnews-1776875451411.webp" group-title="News",JJ News
 https://hlsstream.olidigital.in/jjtvnewstamil/jjtvnewstamil/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-chno="6060" tvg-name="News Bartaman 24×7" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/cnnews-1775854466712.webp" group-title="News",News Bartaman 24×7
@@ -172,8 +164,6 @@ https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=68ae4a5f5d0dcfc7650b1
 https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=689c1a152b3cb42c050fba59
 #EXTINF:-1 tvg-id="" tvg-chno="7760" tvg-name="Summer Vibes" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/summer-1777393361062.webp" group-title="Music",Summer Vibes
 https://ssai.aniview.com/api/v1/hls/stream.m3u8?AV_WIDTH=1920&AV_HEIGHT=1080&AV_APPNAME=neotv+&AV_APPPKGNAME=com.neotv.app&AVS_SSAIID=69ee044381070c5365044514
-#EXTINF:-1 tvg-id="" tvg-chno="7800" tvg-name="Halloween Music" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/halloween-1796407028522.webp" group-title="Music",Halloween Music
-https://ssai.aniview.com/api/v1/hls/stream.m3u8?&AVS_SSAIID=68ae052921e009a49800f929
 #EXTINF:-1 tvg-id="" tvg-chno="7810" tvg-name="Fireplace TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/firetv9-1776378797509.webp" group-title="Music",Fireplace TV
 https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=69ddbefb8506d00def01bcd5
 #EXTINF:-1 tvg-id="" tvg-chno="7830" tvg-name="Music Synthwave" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/sythnwave-1742731545125.webp" group-title="Music",Music Synthwave
@@ -228,14 +218,10 @@ https://core-media2.wiseplayout.com:35555/DiverCityTV/master.m3u8
 https://core-media2.wiseplayout.com:35555/DiverCityTV/master.m3u8
 #EXTINF:-1 tvg-id="ForwardOps TV" tvg-chno="10100" tvg-name="ForwardOps TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/frops-1789073077914.webp" group-title="Entertainment",ForwardOps TV
 https://xpannsiontv.wiseplayout.com:8542/live/XPANNSIONTV/master.m3u8
-#EXTINF:-1 tvg-id="Get-Fit TV" tvg-chno="10110" tvg-name="Get-Fit TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/getfit-1789073208875.webp" group-title="Entertainment",Get-Fit TV
-https://59d39900ebfb8.streamlock.net:443/onthemarctv/onthemarctv/playlist.m3u8
 #EXTINF:-1 tvg-id="NATiV" tvg-chno="10120" tvg-name="NATiV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/natuv-1789073358928.webp" group-title="Entertainment",NATiV
 https://5790d294af2dc.streamlock.net:443/nativ/nativ/playlist.m3u8
 #EXTINF:-1 tvg-id="Spydar TV" tvg-chno="10140" tvg-name="Spydar TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/spudar-1789073681210.webp" group-title="Entertainment",Spydar TV
 https://classic51.wiseplayout.com:4466/Classic51/master.m3u8
-#EXTINF:-1 tvg-id="Riff TV" tvg-chno="10200" tvg-name="Riff TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/riff-1790850542901.webp" group-title="Entertainment",Riff TV
-https://live20.bozztv.com/giatvplayout7/giatv-209872/playlist.m3u8
 #EXTINF:-1 tvg-id="bein-xtra" tvg-chno="11010" tvg-name="beIN Sports Xtra" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/beinsports-1767126976145.webp" group-title="Sports",beIN Sports Xtra
 https://streams2.sofast.tv/ptnr-khabriya/title-Xtrasports_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/0690efb6-aa43-44a6-94a2-cfcf4c533aa0/manifest.m3u8
 #EXTINF:-1 tvg-id="TRACE SPORT STARS" tvg-chno="11015" tvg-name="Trace Sports STARS" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/trace-sports-1737591821601.webp" group-title="Sports",Trace Sports STARS
