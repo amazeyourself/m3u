@@ -117,3 +117,9 @@ http://sarah.7starcloud.com:1935/live/sarahtv/live.m3u8
 https://rtmphub.in/hls/bharathichannel/live/6NJr4zhjW3Dctj7aoEbvQ85CfhVokwPR/index.m3u8
 #EXTINF:-1 tvg-id="65" tvg-chno="65" tvg-name="ilantv" tvg-logo="" tvg-region="",ilantv
 https://rtmphub.in/hls/ilantv/live/YesMTyuJdQmyMeWf4ktWAQ3ELJSBSDTR/index.m3u8
+#EXTINF:-1 tvg-id="66" tvg-chno="66" tvg-name="brightsimrosetv" tvg-logo="http://phoenixcreations.online/ott/jayamott/uploads/1796567845_WhatsApp Image 2026-12-06 at 8.01.45 PM.jpeg" tvg-region="",brightsimrosetv
+https://notvstream.in/brightsimrosetv/brightsimrosetv/index.m3u8
+#EXTINF:-1 tvg-id="67" tvg-chno="67" tvg-name="primetv" tvg-logo="http://phoenixcreations.online/ott/jayamott/uploads/1796567901_WhatsApp Image 2026-12-06 at 8.07.35 PM.jpeg" tvg-region="",primetv
+https://live.applelive.in/primetv/primetv/index.m3u8
+#EXTINF:-1 tvg-id="68" tvg-chno="68" tvg-name="vtvhd" tvg-logo="http://phoenixcreations.online/ott/jayamott/uploads/1796568074_V TV copy.png" tvg-region="",vtvhd
+https://vtvhd.stream.onecloudlive.in/vtvhd/rtv/index.m3u8
