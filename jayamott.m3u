@@ -5,8 +5,6 @@ https://jayamtv-ott.tamilstream.in/jayamtv/sivakasi/playlist.m3u8
 https://phoenix-hs-ott.tamilstream.in/phoenix/phoenix/index.m3u8
 #EXTINF:-1 tvg-id="3" tvg-chno="3" tvg-name="JRP TV" tvg-logo="http://phoenixcreations.online/ott/jayamott/uploads/1775654862_JRP HD2024.png" tvg-region="Usulampatti",JRP TV
 https://ipcloud.live/jrptv/jrphd/index.m3u8
-#EXTINF:-1 tvg-id="4" tvg-chno="4" tvg-name="சஹாரா டிவி" tvg-logo="http://phoenixcreations.online/ott/jayamott/uploads/1775899044_WhatsApp Image 2026-04-11 at 2.37.02 PM.jpeg" tvg-region="திருச்செந்தூர்",சஹாரா டிவி
-https://ipcloud.live/saharatv/saharatvhd/index.m3u8
 #EXTINF:-1 tvg-id="6" tvg-chno="6" tvg-name="M TV " tvg-logo="http://phoenixcreations.online/ott/jayamott/uploads/1775654900_WhatsApp Image 2026-04-08 at 6.18.png" tvg-region="Kodaikanal",M TV 
 https://ipcloud.live/mtv/menhd/index.m3u8
 #EXTINF:-1 tvg-id="7" tvg-chno="7" tvg-name="கார்த்திக் டிவி" tvg-logo="http://phoenixcreations.online/ott/jayamott/uploads/1775656421_WhatsApp Image 2026-04-08 at 7.01.05 PM (1).jpeg" tvg-region="சங்கரன்கோவில்",கார்த்திக் டிவி
@@ -123,3 +121,7 @@ https://notvstream.in/brightsimrosetv/brightsimrosetv/index.m3u8
 https://live.applelive.in/primetv/primetv/index.m3u8
 #EXTINF:-1 tvg-id="68" tvg-chno="68" tvg-name="vtvhd" tvg-logo="http://phoenixcreations.online/ott/jayamott/uploads/1796568074_V TV copy.png" tvg-region="",vtvhd
 https://vtvhd.stream.onecloudlive.in/vtvhd/rtv/index.m3u8
+#EXTINF:-1 tvg-id="69" tvg-chno="69" tvg-name="abnaztv" tvg-logo="http://phoenixcreations.online/ott/jayamott/uploads/1796627523_WhatsApp Image 2026-12-07 at 8.28.51 AM.jpeg" tvg-region="",abnaztv
+https://live.toponlinetv.com/abnaztv/index.m3u8
+#EXTINF:-1 tvg-id="70" tvg-chno="70" tvg-name="KAVINTV" tvg-logo="http://phoenixcreations.online/ott/jayamott/uploads/1796627609_WhatsApp Image 2026-12-06 at 11.54.33 PM.jpeg" tvg-region="",KAVINTV
+http://198.144.149.206:8080/NOTV/KAVINTV/index.m3u8?token=GTR
