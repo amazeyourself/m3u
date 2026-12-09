@@ -11,3 +11,15 @@ http://112.133.198.71:1935/srivinayagatv/movies/playlist.m3u8
 http://112.133.198.71:1935/srivinayagatv/hollywood/playlist.m3u8
 #EXTINF:-1 tvg-id="6" tvg-chno="6" tvg-name="MAYIL TV" tvg-logo="http://phoenixcreations.online/ott/vinayagaott/uploads/1782824649_mayil tv logo ip tv copy.jpg" tvg-region="Mayiladuthurai ",MAYIL TV
 http://103.186.231.25:8080/hls/mayiltv/index.m3u8
+#EXTINF:-1 tvg-id="7" tvg-chno="7" tvg-name="CSK HD" tvg-logo="http://phoenixcreations.online/ott/vinayagaott/uploads/1796732313_WhatsApp Image 2026-12-08 at 5.47.03 PM.jpeg" tvg-region="Dharumapuri",CSK HD
+https://cskhdtv.live4.onecloudlive.in/cskhdtv/csktv/index.m3u8
+#EXTINF:-1 tvg-id="8" tvg-chno="8" tvg-name="EYETV" tvg-logo="http://phoenixcreations.online/ott/vinayagaott/uploads/1796732865_IMG_3954.PNG" tvg-region="Madurai",EYETV
+http://eyetv.live.mystreams.in/live/eyetv/index.m3u8
+#EXTINF:-1 tvg-id="9" tvg-chno="9" tvg-name="RIGHT TV HD" tvg-logo="http://phoenixcreations.online/ott/vinayagaott/uploads/1796732932_IMG_3635.PNG" tvg-region="Madurai",RIGHT TV HD
+https://srv-i.maduraiiptv.in/live/righttv-hd/index.m3u8
+#EXTINF:-1 tvg-id="10" tvg-chno="10" tvg-name="CHOLA TV HD" tvg-logo="http://phoenixcreations.online/ott/vinayagaott/uploads/1796733615_WhatsApp Image 2026-12-08 at 6.08.00 PM.jpeg" tvg-region="Tamilnadu",CHOLA TV HD
+https://live-stream.in/cholatv/cholatv/index.m3u8
+#EXTINF:-1 tvg-id="11" tvg-chno="11" tvg-name="MAYA TV" tvg-logo="http://phoenixcreations.online/ott/vinayagaott/uploads/1796735153_WhatsApp Image 2026-12-08 at 6.31.17 PM.jpeg" tvg-region="Tamilnadu",MAYA TV
+https://rtmphub.in/hls/mayatv/live/boBU27hMXnkmyZvnEZZCxzaER8A6UG8k/index.m3u8
+#EXTINF:-1 tvg-id="12" tvg-chno="12" tvg-name="MEET TV" tvg-logo="http://phoenixcreations.online/ott/vinayagaott/uploads/1796735247_Comp 3_00350.png" tvg-region="Tamilnadu",MEET TV
+https://sanplayout.xyz/live2/meettv/index.m3u8
