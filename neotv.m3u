@@ -76,8 +76,6 @@ https://stream.ottlive.co.in/gtcnews/index.m3u8
 https://hls.rojatv.cloud/rojatv/rojatv/index.m3u8
 #EXTINF:-1 tvg-id="UTV" tvg-chno="3050" tvg-name="UTV Tamil" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/utv-logo-com-1774905266556.webp" group-title="Entertainment",UTV Tamil
 https://stream.ottlive.co.in/utvtamil/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-chno="3055" tvg-name="V TAMIL" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/v-tamil-1796255374951.webp" group-title="Entertainment",V TAMIL
-https://hlsstream.olidigital.in/vtv/vtv/index.m3u8
 #EXTINF:-1 tvg-id="RojaMovies" tvg-chno="3120" tvg-name="Roja Movies" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/IMG-20260331-WA0002-1774979228956.webp" group-title="Movies",Roja Movies
 https://hls.rojatv.cloud/rojamovies/rojamovies/index.m3u8
 #EXTINF:-1 tvg-id="Thalatv" tvg-chno="3130" tvg-name="Thalaa TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/thala-1773786599312.webp" group-title="Movies",Thalaa TV
@@ -86,8 +84,6 @@ https://streams2.sofast.tv/ptnr-khabriya/title-THALAA-TV-TAM_Khabriya/v1/master/
 https://streams2.sofast.tv/ptnr-khabriya/title-TOLLY-TV-TEL_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/9bb55dff-7a74-43aa-bcf7-ea537e8b9e92/manifest.m3u8?ads.app_storeid=com.neotv.app&ads.app_storeurl=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.neotv.app&ads.app_name=NeoTV+&ads.language=EN&ads.inapp_browser=inapp&ads.w=1080&ads.h=720&ads.os_code=2&ads.device_type_code=3&ads.us_privacy=1NYN&ads.coppa=0&ads.lmt=0
 #EXTINF:-1 tvg-id="" tvg-chno="3470" tvg-name="NKR TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/nkr-tv-1775855374610.webp" group-title="Entertainment",NKR TV
 https://stream.ottlive.co.in/nkrtv/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-chno="3620" tvg-name="GlobeON TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/globeon-1794431416967.webp" group-title="Entertainment",GlobeON TV
-https://apiroot.in/globeon/video.m3u8
 #EXTINF:-1 tvg-id="" tvg-chno="4010" tvg-name="JJ News" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/jjnews-1776875451411.webp" group-title="News",JJ News
 https://hlsstream.olidigital.in/jjtvnewstamil/jjtvnewstamil/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-chno="6060" tvg-name="News Bartaman 24×7" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/cnnews-1775854466712.webp" group-title="News",News Bartaman 24×7
