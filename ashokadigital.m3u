@@ -29,7 +29,7 @@ https://app.ashokadigital.net/app/320fe68e/index.m3u8
 http://asokaapp-malartv.sscloud7.in/malartv/malartv/index.mpd
 #EXTINF:-1 tvg-id="20" tvg-chno="20" tvg-name="jkt tv " tvg-logo="https://livetv.ashokadigital.net/upload/logo/1746533345_jtk.png" group-title="Christian Tv Channels",20 jkt tv 
 https://app.ashokadigital.net/app/f8af5632/index.m3u8
-#EXTINF:-1 tvg-id="21" tvg-chno="21" tvg-name="archana tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1790181143_ARSHNA%20TV%201.png" group-title="Tamil Nadu Channels",21 archana tv
+#EXTINF:-1 tvg-id="21" tvg-chno="21" tvg-name="archana tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1796873086_23%20.%20ashoka%202.png" group-title="Tamil Nadu Channels",21 archana tv
 https://live-stream.in/archanatv/archanatv/index.m3u8
 #EXTINF:-1 tvg-id="23" tvg-chno="23" tvg-name="mydictionary.in" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1790918424_Thamizhpparithi%20Maari%20Sir.png" group-title="Tamil Nadu Channels",23 mydictionary.in
 https://mydictionary.in/divsection/MyDictionary.in%20Donation%20Video.mp4
@@ -49,6 +49,8 @@ https://app.ashokadigital.net/app/66a49d84/index.m3u8
 http://217.216.79.247/ctn/channel/index.m3u8
 #EXTINF:-1 tvg-id="38" tvg-chno="38" tvg-name="kunnoor CYN " tvg-logo="https://livetv.ashokadigital.net/upload/logo/1785768756_ctn.png" group-title="Tamil Nadu Channels",38 kunnoor CYN 
 https://rtmp.bmlive.net/ctn/ctntn/index.m3u8
+#EXTINF:-1 tvg-id="47" tvg-chno="47" tvg-name="THOGAI TV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1796833793_Thogai%20New%20Logo.png" group-title="Tamil Nadu Channels",47 THOGAI TV
+
 #EXTINF:-1 tvg-id="48" tvg-chno="48" tvg-name="sarah tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1794756037_Sarah%20Transparent.png" group-title="Tamil Nadu Channels",48 sarah tv
 http://sarah.7starcloud.com:1935/live/sarahtv/live.m3u8
 #EXTINF:-1 tvg-id="49" tvg-chno="49" tvg-name="madhura tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1783093211_ashoka-digital-400x225.gif" group-title="Tamil Nadu Channels",49 madhura tv
@@ -181,16 +183,16 @@ https://rtmp.notvstream.in/ezhiltv/ezhiltv/index.m3u8
 
 #EXTINF:-1 tvg-id="171" tvg-chno="171" tvg-name="udhayam tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1790083266_Udhayam%20Tv.png" group-title="Tamil Nadu Channels",171 udhayam tv
 https://hd.singamcloud.in/udhayam/udhayamtv/index.m3u8
-#EXTINF:-1 tvg-id="173" tvg-chno="173" tvg-name="VAJRAM TV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1765194225_202%20vajram%20tv%20new%20png.png" group-title="Tamil Nadu Channels",173 VAJRAM TV
-https://app.ashokadigital.net/app/68b001a0/index.m3u8
-#EXTINF:-1 tvg-id="174" tvg-chno="174" tvg-name="VAJRA TV " tvg-logo="https://livetv.ashokadigital.net/upload/logo/1765194315_203%20VAJRA%20NEW%20LOGO%202.png" group-title="Tamil Nadu Channels",174 VAJRA TV 
-https://app.ashokadigital.net/app/3b31be9f/index.m3u8
 #EXTINF:-1 tvg-id="175" tvg-chno="175" tvg-name="sai tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1739599891_logo-removebg-preview.png" group-title="Tamil Nadu Channels",175 sai tv
 
 #EXTINF:-1 tvg-id="176" tvg-chno="176" tvg-name="JEYAM TV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1745584449_Jeyam%20Logo%20copy.png" group-title="Tamil Nadu Channels",176 JEYAM TV
 
 #EXTINF:-1 tvg-id="177" tvg-chno="177" tvg-name="Lotus Tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1759064671_WhatsApp_Image_2025-09-28_at_5.56.32_PM-removebg-preview.png" group-title="Tamil Nadu Channels",177 Lotus Tv
 https://hlsstream.olidigital.in/kodumudi/tv/index.m3u8
+#EXTINF:-1 tvg-id="179" tvg-chno="179" tvg-name="ROYAL TV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1796872717_WhatsApp%20Image%202026-12-10%20at%208.42.44%20AM.jpeg" group-title="Tamil Nadu Channels",179 ROYAL TV
+https://applelive.in/royaltv/royaltv/index.m3u8
+#EXTINF:-1 tvg-id="180" tvg-chno="180" tvg-name="BHAGAVATH TV " tvg-logo="https://livetv.ashokadigital.net/upload/logo/1796820516_WhatsApp%20Image%202026-12-09%20at%206.14.12%20PM.jpeg" group-title="Tamil Nadu Channels",180 BHAGAVATH TV 
+https://applelive.in/bhagavathtv/bhagavathtv/index.m3u8
 #EXTINF:-1 tvg-id="181" tvg-chno="181" tvg-name="A1 Tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1758524651_LOGO%20PSD.png" group-title="Tamil Nadu Channels",181 A1 Tv
 rtmp://live-stream.in:1935/aonetv/aonetv
 #EXTINF:-1 tvg-id="182" tvg-chno="182" tvg-name="Voice Tv " tvg-logo="https://livetv.ashokadigital.net/upload/logo/1754494620_Ver%202.0_04.png" group-title="Tamil Nadu Channels",182 Voice Tv 
