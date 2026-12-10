@@ -377,8 +377,6 @@ https://jmp2.uk/plex-64305451fc3be5947773c339-6449369eb3ff17382cae5807.m3u8
 https://jmp2.uk/plex-64305451fc3be5947773c339-65ec577b07060fb76a3916bf.m3u8
 #EXTINF:-1 tvg-id="64305451fc3be5947773c339-6615360a8423b8d7e61a099b" tvg-name="Go Wild" tvg-logo="https://provider-static.plex.tv/epg/cms/production/616ccdb3-bc16-4546-bfda-3102d114be5a/Go_Wild_Tilef0c5e75034912cf50d05c24ee0530aa8RDXFINAL.png",Go Wild
 https://jmp2.uk/plex-64305451fc3be5947773c339-6615360a8423b8d7e61a099b.m3u8
-#EXTINF:-1 tvg-id="64305451fc3be5947773c339-5fc705d7598c41002da3d4dc" tvg-name="Daystar Television Network" tvg-logo="https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4dfb4beb2309c25f40e1dfc66a41fde7.png",Daystar Television Network
-https://jmp2.uk/plex-64305451fc3be5947773c339-5fc705d7598c41002da3d4dc.m3u8
 #EXTINF:-1 tvg-id="64305451fc3be5947773c339-6aa776a1fc710687a8b4db41" tvg-name="Q With Tom Power" tvg-logo="https://provider-static.plex.tv/epg/cms/production/cf1686ce-71c2-46fb-a233-d9bde1c7d35d/CBC-Q-WithTomPower_Plex_LOGO-WHITE_791x1000RDX.png",Q With Tom Power
 https://jmp2.uk/plex-64305451fc3be5947773c339-6aa776a1fc710687a8b4db41.m3u8
 #EXTINF:-1 tvg-id="64305451fc3be5947773c339-66f6b947515e742745f5ca34" tvg-name="21 Jump Street" tvg-logo="https://provider-static.plex.tv/epg/cms/production/a93dc428-87b4-49ce-834c-94bcad531802/21JS_Logo_Dark.png",21 Jump Street
@@ -701,6 +699,8 @@ https://jmp2.uk/plex-64305451fc3be5947773c339-61aaa17a784a2161d3caf801.m3u8
 https://jmp2.uk/plex-64305451fc3be5947773c339-5eea605574085f0040ddc794.m3u8
 #EXTINF:-1 tvg-id="64305451fc3be5947773c339-60db63d29ec966002c9ea6f0" tvg-name="Made In Hollywood" tvg-logo="https://provider-static.plex.tv/epg/cms/production/cd2f9be3-7222-4b75-9653-1c9a988258dc/WHITE_LOGO_Made_Mona_Lapides.png",Made In Hollywood
 https://jmp2.uk/plex-64305451fc3be5947773c339-60db63d29ec966002c9ea6f0.m3u8
+#EXTINF:-1 tvg-id="64305451fc3be5947773c339-5fc705d7598c41002da3d4dc" tvg-name="Daystar Television Network" tvg-logo="https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4dfb4beb2309c25f40e1dfc66a41fde7.png",Daystar Television Network
+https://jmp2.uk/plex-64305451fc3be5947773c339-5fc705d7598c41002da3d4dc.m3u8
 #EXTINF:-1 tvg-id="64305451fc3be5947773c339-61d738b5a7b7c7f703418514" tvg-name="Trailers From Hell" tvg-logo="https://provider-static.plex.tv/epg/cms/production/2a86a06c-8a32-4a88-bf69-831a26032698/trailers-from-hellCircle.png",Trailers From Hell
 https://jmp2.uk/plex-64305451fc3be5947773c339-61d738b5a7b7c7f703418514.m3u8
 #EXTINF:-1 tvg-id="64305451fc3be5947773c339-68e9436dda6bb987138625c7" tvg-name="Metal.Rocks" tvg-logo="https://provider-static.plex.tv/epg/cms/production/4171a6a6-6d73-481a-ad91-15166befee06/Channel_Logo_MetalRocks_Color_-_Ricardo_RivasRDX.png",Metal.Rocks

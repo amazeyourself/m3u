@@ -273,8 +273,6 @@ https://jmp2.uk/plex-643054b1fc3be59477853717-60d4edd6b2fdec002c141123.m3u8
 https://jmp2.uk/plex-643054b1fc3be59477853717-66f6b947515e742745f5ca34.m3u8
 #EXTINF:-1 tvg-id="643054b1fc3be59477853717-6a9512a7f534d4312a699c22" tvg-name="SWAC TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/45a49345-6902-4cf0-8b4b-d6c6fa73d191/SWAC_WHT_LETTERSLogo.png",SWAC TV
 https://jmp2.uk/plex-643054b1fc3be59477853717-6a9512a7f534d4312a699c22.m3u8
-#EXTINF:-1 tvg-id="643054b1fc3be59477853717-5fc705d7598c41002da3d4dc" tvg-name="Daystar Television Network" tvg-logo="https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4dfb4beb2309c25f40e1dfc66a41fde7.png",Daystar Television Network
-https://jmp2.uk/plex-643054b1fc3be59477853717-5fc705d7598c41002da3d4dc.m3u8
 #EXTINF:-1 tvg-id="643054b1fc3be59477853717-63c75ae68da49c3e117b7fb5" tvg-name="Daystar Español" tvg-logo="https://provider-static.plex.tv/8/epg/channels/logos/gracenote/8b321b2d7da2d375039654f8a5adbe89.png",Daystar Español
 https://jmp2.uk/plex-643054b1fc3be59477853717-63c75ae68da49c3e117b7fb5.m3u8
 #EXTINF:-1 tvg-id="643054b1fc3be59477853717-6b058defe15be785f72934c6" tvg-name="Wedotv Cars" tvg-logo="https://provider-static.plex.tv/epg/cms/production/ebe8c6d9-11d6-4f28-a0c8-59279bc08e16/wedocars_red_white_logo.png",Wedotv Cars
@@ -501,6 +499,8 @@ https://jmp2.uk/plex-643054b1fc3be59477853717-65a1d3996475bf522f9256e3.m3u8
 https://jmp2.uk/plex-643054b1fc3be59477853717-616df1be2cf008a748c8cb53.m3u8
 #EXTINF:-1 tvg-id="643054b1fc3be59477853717-69333216ac5b3f9f53442374" tvg-name="Baby Einstein" tvg-logo="https://provider-static.plex.tv/epg/cms/production/e757f7e3-f3de-46f5-b6e0-9aa42bdb61d1/BabyEinstein_logo_1500x1000_light.png.png",Baby Einstein
 https://jmp2.uk/plex-643054b1fc3be59477853717-69333216ac5b3f9f53442374.m3u8
+#EXTINF:-1 tvg-id="643054b1fc3be59477853717-5fc705d7598c41002da3d4dc" tvg-name="Daystar Television Network" tvg-logo="https://provider-static.plex.tv/4/epg/channels/logos/gracenote/4dfb4beb2309c25f40e1dfc66a41fde7.png",Daystar Television Network
+https://jmp2.uk/plex-643054b1fc3be59477853717-5fc705d7598c41002da3d4dc.m3u8
 #EXTINF:-1 tvg-id="643054b1fc3be59477853717-61d738b5a7b7c7f703418514" tvg-name="Trailers From Hell" tvg-logo="https://provider-static.plex.tv/epg/cms/production/2a86a06c-8a32-4a88-bf69-831a26032698/trailers-from-hellCircle.png",Trailers From Hell
 https://jmp2.uk/plex-643054b1fc3be59477853717-61d738b5a7b7c7f703418514.m3u8
 #EXTINF:-1 tvg-id="643054b1fc3be59477853717-6322658be67cf9cd9011fcda" tvg-name="TRACE Urban" tvg-logo="https://provider-static.plex.tv/epg/cms/production/d6fba6a2-2650-487f-ab1b-1eb034bd11c7/trace_urban_light_-_Nathan_BECKER.png",TRACE Urban
