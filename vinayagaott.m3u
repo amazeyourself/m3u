@@ -23,3 +23,7 @@ https://live-stream.in/cholatv/cholatv/index.m3u8
 https://rtmphub.in/hls/mayatv/live/boBU27hMXnkmyZvnEZZCxzaER8A6UG8k/index.m3u8
 #EXTINF:-1 tvg-id="12" tvg-chno="12" tvg-name="MEET TV" tvg-logo="http://phoenixcreations.online/ott/vinayagaott/uploads/1796735247_Comp 3_00350.png" tvg-region="Tamilnadu",MEET TV
 https://sanplayout.xyz/live2/meettv/index.m3u8
+#EXTINF:-1 tvg-id="13" tvg-chno="13" tvg-name="STRAWBERRY TV HD" tvg-logo="http://phoenixcreations.online/ott/vinayagaott/uploads/1796805248_1003605115.jpg" tvg-region="Tamilnadu",STRAWBERRY TV HD
+https://stream.onecloudlive.in/strawberrytvhd/strawberryhd/index.m3u8?origin=github.com/amazeyourself
+#EXTINF:-1 tvg-id="14" tvg-chno="14" tvg-name="LIKE TV HD" tvg-logo="http://phoenixcreations.online/ott/vinayagaott/uploads/1796809385_1003605258.jpg" tvg-region="Tamilnadu",LIKE TV HD
+https://stream.apcloud.in/liketv/liketvhd/index.m3u8?origin=github.com/amazeyourself
