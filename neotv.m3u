@@ -39,9 +39,9 @@ https://stream.ottlive.co.in/ptccanada/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-chno="2020" tvg-name="GTC Punjabi" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/gtc-1774906973031.webp" group-title="Entertainment",GTC Punjabi
 https://stream.ottlive.co.in/gtcpunjabi/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-chno="2040" tvg-name="Knock TV Punjabi" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/knock-tv-1777673558733.webp" group-title="Entertainment",Knock TV Punjabi
-https://knocktv.wiseplayout.com/Knock_TV/master.m3u8
+https://wiseknock-cdn.wiseplayout.com/Knock_TV/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-chno="2050" tvg-name="Pure Pink Punjabi" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/pure-pink-1777672998614.webp" group-title="Entertainment",Pure Pink Punjabi
-https://knocktv1.wiseplayout.com/PurePink/master.m3u8
+https://wiseknock1-cdn.wiseplayout.com/PurePink/master.m3u8
 #EXTINF:-1 tvg-id="" tvg-chno="2070" tvg-name="Sanjha TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/1000115688-1771023397782.webp" group-title="Entertainment",Sanjha TV
 https://livestream.unlimitedcdn.com/sanjhatv/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-chno="2080" tvg-name="Daily Post" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/dailypost-1774906333492.webp" group-title="Entertainment",Daily Post
@@ -54,10 +54,10 @@ https://livestream.unlimitedcdn.com/agm-dc/desi-channel/index.m3u8
 https://cdn12.henico.net:8443/live/punjabmailusa/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-chno="2120" tvg-name="TV NRI Canada" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/286040681_5114536905296977_5286246418919181607_n-1695221089105.webp" group-title="News",TV NRI Canada
 https://streamer12.vdn.dstreamone.net/nritv/nritv/chunks.m3u8
-#EXTINF:-1 tvg-id="" tvg-chno="2130" tvg-name="D5 Punjabi" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/d5-1796357579498.webp" group-title="News",D5 Punjabi
-https://d5.tv360.ca/p/3453/live/cd5live.m3u8
 #EXTINF:-1 tvg-id="" tvg-chno="2130" tvg-name="Tabbar Hits" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/z-1755812800468.webp" group-title="Movies",Tabbar Hits
 https://stream.ottlive.co.in/tabbarhits/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-chno="2130" tvg-name="D5 Punjabi" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/d5-1796357579498.webp" group-title="News",D5 Punjabi
+https://d5.tv360.ca/p/3453/live/cd5live.m3u8
 #EXTINF:-1 tvg-id="Balleballe" tvg-chno="2140" tvg-name="Balle Balle" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/balle-balle-min-1732294422434.webp" group-title="Music",Balle Balle
 https://mcncdndigital.com/balleballetv/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="" tvg-chno="2150" tvg-name="Hamdard TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/hamdard-tv-1650133223593.webp" group-title="News",Hamdard TV
@@ -67,11 +67,13 @@ https://stream.ottlive.co.in/distrogarvgurbani/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-chno="2210" tvg-name="Gur Ki Bani" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/1000115691-1771023142514.webp" group-title="Religious",Gur Ki Bani
 https://livestream.unlimitedcdn.com/gurkibani/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-chno="2220" tvg-name="Knock Bhakti Punjabi" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/KNOCK-BHAKTI-1778019474657.webp" group-title="Religious",Knock Bhakti Punjabi
-https://knocktv2.wiseplayout.com/Knock_Bhakti_EST/master.m3u8
+https://wiseknock2-cdn.wiseplayout.com/Knock_Bhakti_EST/master.m3u8
 #EXTINF:-1 tvg-id="Rozana Spokesman" tvg-chno="2300" tvg-name="Roazana Spokesman" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/rz-1755813141621.webp" group-title="News",Roazana Spokesman
 https://stream.ottlive.co.in/spokesman/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-chno="2320" tvg-name="GTC News" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/gtc-1768862639236.webp" group-title="News",GTC News
 https://stream.ottlive.co.in/gtcnews/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-chno="2330" tvg-name="Knock News Punjabi" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/knock-news-1796403962877.webp" group-title="News",Knock News Punjabi
+https://wiseknock-cdn.wiseplayout.com/Knock_News/master.m3u8
 #EXTINF:-1 tvg-id="RojaTV" tvg-chno="3040" tvg-name="Roja TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/rojatv-1796357669705.webp" group-title="Entertainment",Roja TV
 https://hls.rojatv.cloud/rojatv/rojatv/index.m3u8
 #EXTINF:-1 tvg-id="UTV" tvg-chno="3050" tvg-name="UTV Tamil" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/utv-logo-com-1774905266556.webp" group-title="Entertainment",UTV Tamil
@@ -124,6 +126,8 @@ https://streams2.sofast.tv/ptnr-khabriya/title-LOL-TV-ENG_Khabriya/v1/master/611
 https://streams2.sofast.tv/ptnr-Khabriya/title-USERIES-TV_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/67af6275-e50d-4aaf-b3f4-ac1f4fbbe75b/master.m3u8?ads.app_storeid=com.neotv.app&ads.app_storeurl=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.neotv.app&ads.app_name=NeoTV+&ads.language=EN&ads.inapp_browser=inapp&ads.w=1080&ads.h=720&ads.os_code=2&ads.device_type_code=3&ads.us_privacy=1NYN&ads.coppa=0&ads.lmt=0
 #EXTINF:-1 tvg-id="" tvg-chno="7470" tvg-name="AWE Plus" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/awe-plus-1737588938599.webp" group-title="Entertainment",AWE Plus
 https://streams2.sofast.tv/ptnr-khabriya/title-AWEPlus_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/7122edd2-f7d3-40df-a08b-0393a37bc589/playlist.m3u8?ads.app_storeid=com.neotv.app&ads.app_storeurl=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.neotv.app&ads.app_name=NeoTV+&ads.language=EN&ads.inapp_browser=inapp&ads.w=1080&ads.h=720&ads.os_code=2&ads.device_type_code=3&ads.us_privacy=1NYN&ads.coppa=0&ads.lmt=0
+#EXTINF:-1 tvg-id="https://d31l2nn7dlh4li.cloudfront.net/amg01579/epg_deliveries/amgplt0835/amg01579c1/amg01579c1" tvg-chno="7480" tvg-name="Jewel School" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/jewelschool-1796839434110.webp" group-title="Lifestyle,Entertainment",Jewel School
+https://amg01579-amg01579c1-amgplt0835.playout.now3.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="wedo legacy" tvg-chno="7480" tvg-name="WeDO TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/wedo-1781439735981.webp" group-title="Entertainment",WeDO TV
 https://amg00735-amg00735c80-amgplt0835.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg00735-amg00735c80-amgplt0835/playlist.m3u8?app_bundle=com.neotv.app&app_category=Entertainment&app_domain=neotvapp.com&app_name=NeoTV%2B&app_store_url=https%3A%2F%2Fneotvapp.com&app_version=1.0.0&brand_name=NeoTV%2B&channel_name=wedolegacy&content_livestream=1&coppa=0&dnt=0&gdpr=0&idtype=ifa&ifa_type=aaid&inv_partner_domain=neotvapp.com&lmt=0&pod_ad_slots=1&schain=&url=https%3A%2F%2Fneotvapp.com&us_privacy=1
 #EXTINF:-1 tvg-id="" tvg-chno="7490" tvg-name="Feva TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/fev2-1778272094153.webp" group-title="Entertainment",Feva TV
