@@ -39,6 +39,8 @@ https://jmp2.uk/stvp-ATAJ32000027V
 https://jmp2.uk/stvp-AT27000035R
 #EXTINF:-1 tvg-id="AT4100001P2" tvg-name="Mark Rober TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT4100001P2_20251111T011323SQUARE.png",Mark Rober TV
 https://jmp2.uk/stvp-AT4100001P2
+#EXTINF:-1 tvg-id="AT16000037C" tvg-name="Talk?Now!" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT16000037C_20261208T055833SQUARE.png",Talk?Now!
+https://jmp2.uk/stvp-AT16000037C
 #EXTINF:-1 tvg-id="AT280000324" tvg-name="BBC Lifestyle" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT280000324_20260929T035652SQUARE.png",BBC Lifestyle
 https://jmp2.uk/stvp-AT280000324
 #EXTINF:-1 tvg-id="ATBD2500001A8" tvg-name="PR1DE free" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBD2500001A8_20260210T035540SQUARE.png",PR1DE free
@@ -141,16 +143,12 @@ https://jmp2.uk/stvp-ATBD800001VA
 https://jmp2.uk/stvp-ATBD190000101
 #EXTINF:-1 tvg-id="ATBD1100002TA" tvg-name="FRANCE 24 FAST" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBD1100002TA_20250107T022112SQUARE.png",FRANCE 24 FAST
 https://jmp2.uk/stvp-ATBD1100002TA
-#EXTINF:-1 tvg-id="ATAJ0500445A" tvg-name="SPIEGEL TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATAJ0500445A_20261208T055826SQUARE.png",SPIEGEL TV
-https://jmp2.uk/stvp-ATAJ0500445A
 #EXTINF:-1 tvg-id="ATBA3300018K1" tvg-name="Bloomberg TV+" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBA3300018K1_20260421T123450SQUARE.png",Bloomberg TV+
 https://jmp2.uk/stvp-ATBA3300018K1
 #EXTINF:-1 tvg-id="AT1100004SR" tvg-name="Sky News International" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT1100004SR_20250624T020443SQUARE.png",Sky News International
 https://jmp2.uk/stvp-AT1100004SR
 #EXTINF:-1 tvg-id="AT2200004OF" tvg-name="Welt" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT2200004OF_20260804T045918SQUARE.png",Welt
 https://jmp2.uk/stvp-AT2200004OF
-#EXTINF:-1 tvg-id="ATBA3300031VR" tvg-name="Wilder Planet" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBA3300031VR_20261208T055743SQUARE.png",Wilder Planet
-https://jmp2.uk/stvp-ATBA3300031VR
 #EXTINF:-1 tvg-id="ATBC3900001W3" tvg-name="The Wicked Tuna Channel" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBC3900001W3_20250107T022235SQUARE.png",The Wicked Tuna Channel
 https://jmp2.uk/stvp-ATBC3900001W3
 #EXTINF:-1 tvg-id="ATAJ700009X4" tvg-name="Ice Pilots" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATAJ700009X4_20250107T021713SQUARE.png",Ice Pilots
@@ -161,6 +159,8 @@ https://jmp2.uk/stvp-AT22000037P
 https://jmp2.uk/stvp-ATBA3300008ZT
 #EXTINF:-1 tvg-id="ATAJ0500456A" tvg-name="Tempora" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATAJ0500456A_20250107T021932SQUARE.png",Tempora
 https://jmp2.uk/stvp-ATAJ0500456A
+#EXTINF:-1 tvg-id="ATAJ0500445A" tvg-name="SPIEGEL TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATAJ0500445A_20261208T055826SQUARE.png",SPIEGEL TV
+https://jmp2.uk/stvp-ATAJ0500445A
 #EXTINF:-1 tvg-id="ATBA3300009MF" tvg-name="SPIEGEL TV Konflikte" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBA3300009MF_20250107T022441SQUARE.png",SPIEGEL TV Konflikte
 https://jmp2.uk/stvp-ATBA3300009MF
 #EXTINF:-1 tvg-id="ATBD2700004VR" tvg-name="Royalworld - Adel & Dynastien" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBD2700004VR_20250107T022206SQUARE.png",Royalworld - Adel & Dynastien
@@ -175,6 +175,8 @@ https://jmp2.uk/stvp-ATAJ70000866
 https://jmp2.uk/stvp-ATAK3504503A
 #EXTINF:-1 tvg-id="AT1000001DC" tvg-name="Wheels & Steel" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT1000001DC_20260528T052757SQUARE.png",Wheels & Steel
 https://jmp2.uk/stvp-AT1000001DC
+#EXTINF:-1 tvg-id="ATBA3300031VR" tvg-name="Wilder Planet" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBA3300031VR_20261208T055743SQUARE.png",Wilder Planet
+https://jmp2.uk/stvp-ATBA3300031VR
 #EXTINF:-1 tvg-id="ATBA1500021SL" tvg-name="One Terra" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBA1500021SL_20260407T035704SQUARE.png",One Terra
 https://jmp2.uk/stvp-ATBA1500021SL
 #EXTINF:-1 tvg-id="ATBD2700001KY" tvg-name="Terra Mater WILD" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBD2700001KY_20250107T022229SQUARE.png",Terra Mater WILD
@@ -241,25 +243,27 @@ https://jmp2.uk/stvp-AT3600001W4
 https://jmp2.uk/stvp-AT1100003X6
 #EXTINF:-1 tvg-id="ATBA3300007PT" tvg-name="FIFA+" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBA3300007PT_20250513T005116SQUARE.png",FIFA+
 https://jmp2.uk/stvp-ATBA3300007PT
+#EXTINF:-1 tvg-id="AT1700001Y3" tvg-name="Manchester City" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT1700001Y3_20261208T055814SQUARE.png",Manchester City
+https://jmp2.uk/stvp-AT1700001Y3
 #EXTINF:-1 tvg-id="ATBD26000124P" tvg-name="Scooore" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBD26000124P_20260609T041758SQUARE.png",Scooore
 https://jmp2.uk/stvp-ATBD26000124P
 #EXTINF:-1 tvg-id="AT3000009D6" tvg-name="INTER 24/7" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT3000009D6_20260324T040404SQUARE.png",INTER 24/7
 https://jmp2.uk/stvp-AT3000009D6
 #EXTINF:-1 tvg-id="ATBD2600009FE" tvg-name="More than Sports TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBD2600009FE_20250107T022144SQUARE.png",More than Sports TV
 https://jmp2.uk/stvp-ATBD2600009FE
-#EXTINF:-1 tvg-id="AT3400007C0" tvg-name="Deluxe Winter" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT3400007C0_20261208T055808SQUARE.png",Deluxe Winter
-https://jmp2.uk/stvp-AT3400007C0
 #EXTINF:-1 tvg-id="ATBD3800001SY" tvg-name="DELUXE RAP" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBD3800001SY_20250107T022103SQUARE.png",DELUXE RAP
 https://jmp2.uk/stvp-ATBD3800001SY
 #EXTINF:-1 tvg-id="ATBA1500029H6" tvg-name="Deluxe Deutschpop" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATBA1500029H6_20250107T022108SQUARE.png",Deluxe Deutschpop
 https://jmp2.uk/stvp-ATBA1500029H6
 #EXTINF:-1 tvg-id="AT23000017K" tvg-name="Deluxe Dance By Kontor" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT23000017K_20250107T022105SQUARE.png",Deluxe Dance By Kontor
 https://jmp2.uk/stvp-AT23000017K
+#EXTINF:-1 tvg-id="AT3400007C0" tvg-name="Deluxe Winter" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT3400007C0_20261208T055808SQUARE.png",Deluxe Winter
+https://jmp2.uk/stvp-AT3400007C0
 #EXTINF:-1 tvg-id="ATAJ0500451A" tvg-name="GoldStar TV" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/ATAJ0500451A_20250506T021110SQUARE.png",GoldStar TV
 https://jmp2.uk/stvp-ATAJ0500451A
 #EXTINF:-1 tvg-id="AT44000011M" tvg-name="Metal.Rocks" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT44000011M_20260609T041737SQUARE.png",Metal.Rocks
 https://jmp2.uk/stvp-AT44000011M
-#EXTINF:-1 tvg-id="AT700006W8" tvg-name="Rolling Stones Takeover" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT700006W8_20261208T055803SQUARE.png",Rolling Stones Takeover
+#EXTINF:-1 tvg-id="AT700006W8" tvg-name="ELEVN" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT700006W8_20261208T055803SQUARE.png",ELEVN
 https://jmp2.uk/stvp-AT700006W8
 #EXTINF:-1 tvg-id="AT4100004H9" tvg-name="Holiday Fireplace Vibes" tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/AT4100004H9_20261201T055014SQUARE.png",Holiday Fireplace Vibes
 https://jmp2.uk/stvp-AT4100004H9
