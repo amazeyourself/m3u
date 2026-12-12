@@ -111,8 +111,6 @@ https://stream.singamcloud.in/Dheiveegamtv/Dheiveegamtv/index.m3u8
 
 #EXTINF:-1 tvg-id="96" tvg-chno="96" tvg-name="deiveegam tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1790782567_Glossy%20Golden%20Tamil%20Temple%20Emblem.png" group-title="Tamil Nadu Channels",96 deiveegam tv
 https://app.ashokadigital.net/app/6196d7ff/index.m3u8
-#EXTINF:-1 tvg-id="99" tvg-chno="99" tvg-name="globel TV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1787288061_WhatsApp%20Image%202026-08-21%20at%2010.15.54%20AM.jpeg" group-title="Tamil Nadu Channels",99 globel TV
-htapplelive.in/globaltv/globaltv/index.m3u8
 #EXTINF:-1 tvg-id="102" tvg-chno="102" tvg-name="kathir tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1776329455_KATHIR%20TV.png" group-title="Tamil Nadu Channels",102 kathir tv
 https://app.ashokadigital.net/app/cbc54d21/index.m3u8
 #EXTINF:-1 tvg-id="110" tvg-chno="110" tvg-name="RAINBOW TV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1731942805_RAINBOW%20TV.png" group-title="Tamil Nadu Channels",110 RAINBOW TV
@@ -155,8 +153,6 @@ http://stream.dureshtech.com:80/vtv/vtv/index.m3u8
 https://hls.thendraltv.in/thendraltv_1210b43d/index.m3u8
 #EXTINF:-1 tvg-id="136" tvg-chno="136" tvg-name="Ganesh Tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1734974165_IMG-20241223-WA0162-removebg-preview.png" group-title="Tamil Nadu Channels",136 Ganesh Tv
 https://hls.thendraltv.in/ganeshtv_ade49abb/index.m3u8
-#EXTINF:-1 tvg-id="137" tvg-chno="137" tvg-name="smaxtv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1789969924_PNG.png" group-title="Tamil Nadu Channels",137 smaxtv
-https:/index.m3u8
 #EXTINF:-1 tvg-id="138" tvg-chno="138" tvg-name="LION TV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1790778174_d6f0dc8c-f4bc-4827-a2ee-ac557900c312-Photoroom.png" group-title="Tamil Nadu Channels",138 LION TV
 https://rtmphub.in/hls/liontv/live/RJsztYyta6xSghsYCAC2eVdauitieaXY/index.m3u8
 #EXTINF:-1 tvg-id="140" tvg-chno="140" tvg-name="Kavin tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1736878149_KAVIN%20TV.png" group-title="Tamil Nadu Channels",140 Kavin tv
@@ -283,6 +279,8 @@ http://198.144.149.206:8080/DINESH/TIFCTV/index.m3u8?token=YAAL
 https://app.ashokadigital.net/app/4f231677/index.m3u8
 #EXTINF:-1 tvg-id="251" tvg-chno="251" tvg-name="phoenix tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1753871451_Untitled%202-%20Copy%20copy.png" group-title="Tamil Nadu Channels",251 phoenix tv
 
+#EXTINF:-1 tvg-id="252" tvg-chno="252" tvg-name="Rj Tamil Tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1739531400_IMG_2914.PNG" group-title="Tamil Nadu Channels",252 Rj Tamil Tv
+
 #EXTINF:-1 tvg-id="253" tvg-chno="253" tvg-name="tamil oli tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1794016445_tamil%20oli%20tv.jpeg" group-title="Tamil Nadu Channels",253 tamil oli tv
 http://view.rcserver.in/tmp_hls7/tamilolitv/index.m3u8
 #EXTINF:-1 tvg-id="254" tvg-chno="254" tvg-name="RPM TV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1795769405_PNG%20FILE.png" group-title="Tamil Nadu Channels",254 RPM TV
@@ -313,8 +311,6 @@ https://stream.d6-pro.com/Dtv/live/video.m3u8
 https://app.ashokadigital.net/app/7fe2793b/index.m3u8
 #EXTINF:-1 tvg-id="307" tvg-chno="307" tvg-name="ARK tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1787365462_1784905126_WhatsApp%20Image%202026-07-24%20at%2020.08.51.jpeg" group-title="Tamil Nadu Channels",307 ARK tv
 https://ktismaservers.in:3917/live/arktvlive.m3u8
-#EXTINF:-1 tvg-id="308" tvg-chno="308" tvg-name="Rj Tamil Tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1739531400_IMG_2914.PNG" group-title="Tamil Nadu Channels",308 Rj Tamil Tv
-
 #EXTINF:-1 tvg-id="315" tvg-chno="315" tvg-name="Gubbi TV Kannada " tvg-logo="https://livetv.ashokadigital.net/upload/logo/1761209169_315%20copy.png" group-title="Tamil Nadu Channels",315 Gubbi TV Kannada 
 https://vvsolutions-server12.in/gubbinewskannada_11/video.m3u8
 #EXTINF:-1 tvg-id="317" tvg-chno="317" tvg-name="Koickal News" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1752312590_Koickal%20Tv%20Kerala%20News.png" group-title="Tamil Nadu Channels",317 Koickal News
@@ -345,9 +341,7 @@ https://desitashantv.livebox.co.in/kmnewshls/kmnews.m3u8
 https://playlist.streambox24.in/hls/live/news16digital/index.m3u8
 #EXTINF:-1 tvg-id="616" tvg-chno="616" tvg-name="అశోక తెలుగు" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1788414638_7bc9b907-5cfd-472f-ab68-20e4677c6004-Photoroom%20(1).png" group-title="Andhra Pradesh and Telangana",616 అశోక తెలుగు
 https://app.ashokadigital.net/app/ce705f4a/index.m3u8
-#EXTINF:-1 tvg-id="620" tvg-chno="620" tvg-name="dhanya tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1788848546_3_2_01_copy__01-removebg-preview%20(1).png" group-title="Andhra Pradesh and Telangana",620 dhanya tv
-https://stream.ashokadigital.net/dhanyatv/dhanyatv/index.m3u8
-#EXTINF:-1 tvg-id="647" tvg-chno="647" tvg-name="rv digital tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1788536805_RV%20GIGITAL.png" group-title="Andhra Pradesh and Telangana",647 rv digital tv
+#EXTINF:-1 tvg-id="647" tvg-chno="647" tvg-name="rv digital tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1797064269_RV.png" group-title="Andhra Pradesh and Telangana",647 rv digital tv
 https://srt.streamwell.in/hls/rvdigital.m3u8
 #EXTINF:-1 tvg-id="648" tvg-chno="648" tvg-name="Blessing Tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1750414088_IMG_20250620_153652.jpg" group-title="Andhra Pradesh and Telangana",648 Blessing Tv
 https://mumbai-edge.smartplaytv.in/BlessingTv/index.m3u8
@@ -387,7 +381,7 @@ https://rtmp.streamwell.in/hls/7gtv.m3u8
 https://app.ashokadigital.net/app/2c33bc6b/index.m3u8
 #EXTINF:-1 tvg-id="853" tvg-chno="853" tvg-name="Reshya Tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1750518076_R.png" group-title="Andhra Pradesh and Telangana",853 Reshya Tv
 https://reshyatv.in:8052/telugu/reshyatv/index.m3u8
-#EXTINF:-1 tvg-id="854" tvg-chno="854" tvg-name="Rv tv folk songs" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1788552328_2d73aebe-c73c-4e89-a8d7-628f19215a4c-Photoroom.png" group-title="Andhra Pradesh and Telangana",854 Rv tv folk songs
+#EXTINF:-1 tvg-id="854" tvg-chno="854" tvg-name="Rv tv folk songs" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1797064291_R%20TV%20AP%20LOGO%20PNG.png" group-title="Andhra Pradesh and Telangana",854 Rv tv folk songs
 https://vvsolutions-server14.in/siticablemovies_31/video.m3u8
 #EXTINF:-1 tvg-id="855" tvg-chno="855" tvg-name="BMC TV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1750579765_IMG_20250622_133711.jpg" group-title="Andhra Pradesh and Telangana",855 BMC TV
 https://mumbai-edge.smartplaytv.in/BMC/index.m3u8
@@ -419,6 +413,10 @@ http://happy.dets.fun:8080/hls/.m3u8
 https://vvsolutions-server14.in/a1tvmedia_26/video.m3u8
 #EXTINF:-1 tvg-id="869" tvg-chno="869" tvg-name="mee tv news" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1794107090_WhatsApp%20Image%202026-11-06%20at%206.53.36%20PM.jpeg" group-title="Andhra Pradesh and Telangana",869 mee tv news
 https://sharsolution.in/hls/meetv/meetv.m3u8
+#EXTINF:-1 tvg-id="870" tvg-chno="870" tvg-name="K TIMES TV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1797062483_K%20TIME%20TV%20LOGO%20PNG.png" group-title="Andhra Pradesh and Telangana",870 K TIMES TV
+https://vvsolutions.in/ktimes/ktimes.m3u8
+#EXTINF:-1 tvg-id="871" tvg-chno="871" tvg-name="Tv 6 " tvg-logo="https://livetv.ashokadigital.net/upload/logo/1797064478_TV%206.png" group-title="Andhra Pradesh and Telangana",871 Tv 6 
+rtmp://mars.streambridge.link:8051/telugu/tv6
 #EXTINF:-1 tvg-id="900" tvg-chno="900" tvg-name="Chanakya news india (national)" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1744204347_national%20tv%20logo%20png.png" group-title="Delhi Channels",900 Chanakya news india (national)
 https://newsliveindia.com:4433/chanakyanational/index.m3u8
 #EXTINF:-1 tvg-id="901" tvg-chno="901" tvg-name="Chanakya up/uk" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1748443446_1748378448_3.png" group-title="Tamil Nadu Channels",901 Chanakya up/uk
