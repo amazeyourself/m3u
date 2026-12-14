@@ -1,4 +1,6 @@
 #EXTM3U x-tvg-url="https://i.mjh.nz/PlutoTV/it.xml.gz"
+#EXTINF:-1 tvg-id="685a807bd6388ff720b7e3ac" tvg-name="BBC Earth" tvg-logo="https://images.pluto.tv/channels/685a807bd6388ff720b7e3ac/colorLogoPNG_1751984592523.png",BBC Earth
+https://jmp2.uk/plu-685a807bd6388ff720b7e3ac.m3u8
 #EXTINF:-1 tvg-id="612e05b885183d0007958101" tvg-name="Pluto TV Christmas" tvg-logo="https://images.pluto.tv/channels/612e05b885183d0007958101/colorLogoPNG_1790837404277.png",Pluto TV Christmas
 https://jmp2.uk/plu-612e05b885183d0007958101.m3u8
 #EXTINF:-1 tvg-id="612ce23f51cce000078eeed5" tvg-name="Pluto TV Crackling  Fireplace" tvg-logo="https://images.pluto.tv/channels/612ce23f51cce000078eeed5/colorLogoPNG_1796110894407.png",Pluto TV Crackling  Fireplace
