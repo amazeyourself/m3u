@@ -94,6 +94,8 @@ https://stream.ottlive.co.in/nkrtv/index.m3u8
 https://hlsstream.olidigital.in/jjtvnewstamil/jjtvnewstamil/index.m3u8
 #EXTINF:-1 tvg-id="Mahua Play" tvg-chno="4710" tvg-name="Mahua Play" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/mahua-play-logo-1795516069480.webp" group-title="Entertainment",Mahua Play
 https://stream.ottlive.co.in/mahuaplayjio/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-chno="6010" tvg-name="K TV Bangla" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/ktv-1775854316251.webp" group-title="News",K TV Bangla
+https://stream.ottlive.co.in/tribetv/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-chno="6060" tvg-name="News Bartaman 24×7" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/cnnews-1775854466712.webp" group-title="News",News Bartaman 24×7
 https://stream.ottlive.co.in/cnnnews/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-chno="7080" tvg-name="GB News" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/gb-news-1776691923182.webp" group-title="News",GB News
@@ -286,7 +288,9 @@ https://amg00735-amg00735c78-amgplt0835.playout.now3.amagi.tv/ts-us-w2-n1/playli
 https://streams2.sofast.tv/ptnr-khabriya/title-4K-TRAVEL-TV-ENG_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/8137054b-fa92-44b8-a4db-76ade385f8a1/manifest.m3u8?ads.app_storeid=com.neotv.app&ads.app_storeurl=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.neotv.app&ads.app_name=NeoTV+&ads.language=EN&ads.inapp_browser=inapp&ads.w=1080&ads.h=720&ads.os_code=2&ads.device_type_code=3&ads.us_privacy=1NYN&ads.coppa=0&ads.lmt=0
 #EXTINF:-1 tvg-id="" tvg-chno="13150" tvg-name="Heritage Plus" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/IMG_3318-1703728884348.webp" group-title="Travel",Heritage Plus
 https://streams2.sofast.tv/ptnr-TEST/genre-Documentary/lang-English/ctgr-Travel/title-HERITAGE-ENG/sofastplayout/05c9af40-9d2b-445b-ab20-5e46889877ce_1000010996_HLS/manifest.m3u8?ads.app_storeid=com.neotv.app&ads.app_storeurl=https%3A%2F%2Fplay.google.com%2Fstore%2Fapps%2Fdetails%3Fid%3Dcom.neotv.app&ads.app_name=NeoTV+&ads.language=EN&ads.inapp_browser=inapp&ads.w=1080&ads.h=720&ads.os_code=2&ads.device_type_code=3&ads.us_privacy=1NYN&ads.coppa=0&ads.lmt=0
-#EXTINF:-1 tvg-id="" tvg-chno="13170" tvg-name="China Travel" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/china-travel-1789755595411.webp" group-title="Travel",China Travel
+#EXTINF:-1 tvg-id="" tvg-chno="13160" tvg-name="China Travel" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/china-travel-1789755584497.webp" group-title="Travel",China Travel
+https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-chno="13170" tvg-name="Test Channel" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/china-travel-1789755595411.webp" group-title="Travel",Test Channel
 https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-chno="13190" tvg-name="Discovering China" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/discover-china-1796405616370.webp" group-title="Travel",Discovering China
 https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index.m3u8
