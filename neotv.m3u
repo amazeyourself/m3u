@@ -78,6 +78,8 @@ https://stream.ottlive.co.in/spokesman/index.m3u8
 https://stream.ottlive.co.in/gtcnews/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-chno="2330" tvg-name="Knock News Punjabi" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/knock-news-1796403962877.webp" group-title="News",Knock News Punjabi
 https://wiseknock-cdn.wiseplayout.com/Knock_News/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-chno="2370" tvg-name="TV Punjab" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/81f70XEPGOL-1652167939940.webp" group-title="News",TV Punjab
+https://932y483pdjv8-hls-live.5centscdn.com/stream/deb10bae362f810630ec3abedcae5894.sdp/chunks.m3u8
 #EXTINF:-1 tvg-id="RojaTV" tvg-chno="3040" tvg-name="Roja TV" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/rojatv-1796357669705.webp" group-title="Entertainment",Roja TV
 https://hls.rojatv.cloud/rojatv/rojatv/index.m3u8
 #EXTINF:-1 tvg-id="UTV" tvg-chno="3050" tvg-name="UTV Tamil" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/utv-logo-com-1774905266556.webp" group-title="Entertainment",UTV Tamil
