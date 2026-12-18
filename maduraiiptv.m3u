@@ -1059,10 +1059,6 @@ null
 https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8
 #EXTINF:-1 tvg-chno="709" tvg-id="41" tvg-name="PBS Kids" tvg-logo="" group-title="Kids",709 PBS Kids [RTMP]
 null
-#EXTINF:-1 tvg-chno="711" tvg-id="43" tvg-name="PBS Kids Eastern/Central" tvg-logo="" group-title="Kids",711 PBS Kids Eastern/Central
-https://2-fss-2.streamhoster.com/pl_140/amlst:200914-1298290/playlist.m3u8
-#EXTINF:-1 tvg-chno="711" tvg-id="43" tvg-name="PBS Kids Eastern/Central" tvg-logo="" group-title="Kids",711 PBS Kids Eastern/Central [RTMP]
-null
 #EXTINF:-1 tvg-chno="712" tvg-id="44" tvg-name="PBS Kids Hawaii" tvg-logo="" group-title="Kids",712 PBS Kids Hawaii
 https://livestream.pbskids.org/out/v1/aa31792fee094b24b09045483f04d150/hast.m3u8
 #EXTINF:-1 tvg-chno="712" tvg-id="44" tvg-name="PBS Kids Hawaii" tvg-logo="" group-title="Kids",712 PBS Kids Hawaii [RTMP]
@@ -1210,10 +1206,6 @@ null
 #EXTINF:-1 tvg-chno="770" tvg-id="110" tvg-name="Cartoon Classics" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1787210977.webp" group-title="Kids",770 Cartoon Classics
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d5543c06-5122-49a7-9662-32187f48aa2c/manifest.m3u8
 #EXTINF:-1 tvg-chno="770" tvg-id="110" tvg-name="Cartoon Classics" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1787210977.webp" group-title="Kids",770 Cartoon Classics [RTMP]
-null
-#EXTINF:-1 tvg-chno="771" tvg-id="111" tvg-name="Gospel Cartoon" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1787210879.webp" group-title="Kids",771 Gospel Cartoon
-https:\\r2.amml.in\sony-yay\live.m3u8
-#EXTINF:-1 tvg-chno="771" tvg-id="111" tvg-name="Gospel Cartoon" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1787210879.webp" group-title="Kids",771 Gospel Cartoon [RTMP]
 null
 #EXTINF:-1 tvg-chno="776" tvg-id="125" tvg-name="KRISHNA TV" tvg-logo="https://api.maduraiiptv.in/public/uploads/channel/logos/1787211036.webp" group-title="Entertainment",776 KRISHNA TV
 https://stream.onecloudlive.in/krishnatv/krishnatvhd/index.m3u8
