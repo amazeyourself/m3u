@@ -151,6 +151,8 @@ https://rtmp.bmlive.net/bms/eagletv/index.m3u8
 https://notvstream.in/orangetv/orangetv/index.m3u8
 #EXTINF:-1 tvg-id="130" tvg-chno="130" tvg-name="PALAR TV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1791256203_PALAR%20TV.jpeg" group-title="Tamil Nadu Channels",130 PALAR TV
 
+#EXTINF:-1 tvg-id="131" tvg-chno="131" tvg-name="nila tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1791256560_WhatsApp%20Image%202026-10-06%20at%208.31.50%20AM.jpeg" group-title="Tamil Nadu Channels",131 nila tv
+
 #EXTINF:-1 tvg-id="133" tvg-chno="133" tvg-name="BOSE TV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1794547561_..jpeg" group-title="Tamil Nadu Channels",133 BOSE TV
 http://stream.dureshtech.com:80/vtv/vtv/index.m3u8
 #EXTINF:-1 tvg-id="135" tvg-chno="135" tvg-name="thendral tv " tvg-logo="https://livetv.ashokadigital.net/upload/logo/1786437851_1785492886_WhatsApp%20Image%202026-07-31%20at%201.50.50%20PM-Photoroom.png" group-title="Tamil Nadu Channels",135 thendral tv 
@@ -233,10 +235,10 @@ https://stream.ashokadigital.net/aalayamagimaitv/aalayamagimaitv/index.m3u8
 
 #EXTINF:-1 tvg-id="217" tvg-chno="217" tvg-name="FAITH TV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1775718431_new%20logo.png" group-title="Christian Tv Channels",217 FAITH TV
 
-#EXTINF:-1 tvg-id="220" tvg-chno="220" tvg-name="nila tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1791256560_WhatsApp%20Image%202026-10-06%20at%208.31.50%20AM.jpeg" group-title="Tamil Nadu Channels",220 nila tv
-
 #EXTINF:-1 tvg-id="221" tvg-chno="221" tvg-name="calvaryp tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1753570732_1747319853_0%20.%20ASHOKA%20DIGITAL%20LOGO%20(1).png" group-title="Tamil Nadu Channels",221 calvaryp tv
 rtmp://cloud.sundaylive.co.in/calvaryptv/calvaryptv
+#EXTINF:-1 tvg-id="222" tvg-chno="222" tvg-name="KCN TV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1797669051_WhatsApp%20Image%202026-12-19%20at%201.51.10%20PM.jpeg" group-title="Tamil Nadu Channels",222 KCN TV
+https://y53ryqyq.tamilstreams.com/dkrZtw2M/kcn-tv/index.m3u8
 #EXTINF:-1 tvg-id="224" tvg-chno="224" tvg-name="dhavathai tv " tvg-logo="https://livetv.ashokadigital.net/upload/logo/1784822125_LOGO%20New%20(1).png" group-title="Tamil Nadu Channels",224 dhavathai tv 
 
 #EXTINF:-1 tvg-id="225" tvg-chno="225" tvg-name="ruhasha TV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1784825225_Comp%201_00136.png" group-title="Tamil Nadu Channels",225 ruhasha TV
@@ -291,6 +293,8 @@ https://applelive.in/rpmtv/rpmtv/index.m3u8
 https://app.ashokadigital.net/app/c96edc06/index.m3u8
 #EXTINF:-1 tvg-id="256" tvg-chno="256" tvg-name="sikaram tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1797621414_6da93b7b-abf6-450e-86b1-04c8323bd2d1-Photoroom.png" group-title="Tamil Nadu Channels",256 sikaram tv
 https://singamcloud.in/sikaramtv/sikaramtv/index.m3u8
+#EXTINF:-1 tvg-id="257" tvg-chno="257" tvg-name="KCN TV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1797668885_WhatsApp%20Image%202026-12-19%20at%201.51.10%20PM.jpeg" group-title="Tamil Nadu Channels",257 KCN TV
+https://y53ryqyq.tamilstreams.com/dkrZtw2M/kcn-tv/index.m3u8
 #EXTINF:-1 tvg-id="274" tvg-chno="274" tvg-name="Ashoka Channel" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1732631212_ashoka%202%20logo.png" group-title="Tamil Nadu Channels",274 Ashoka Channel
 https://stream.ashokadigital.net/ashokaslm/ashokahd/index.m3u8
 #EXTINF:-1 tvg-id="275" tvg-chno="275" tvg-name="POTHIGAI FM" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1790769821_WhatsApp%20Image%202026-09-30%20at%204.58.03%20PM.jpeg" group-title="Tamil Nadu Channels",275 POTHIGAI FM
