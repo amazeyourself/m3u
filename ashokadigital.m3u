@@ -26,7 +26,7 @@ https://stream.ashokadigital.net/mtvlive/mtvlive/index.m3u8
 #EXTINF:-1 tvg-id="12" tvg-chno="12" tvg-name="Aaryaa Tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1784357930_aaryaa%20tv%20logo%20(1).gif" group-title="Tamil Nadu Channels",12 Aaryaa Tv
 https://app.ashokadigital.net/app/3641a4da/index.m3u8
 #EXTINF:-1 tvg-id="13" tvg-chno="13" tvg-name="velan tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1784299507_ashoka-digital-320x180.gif" group-title="Tamil Nadu Channels",13 velan tv
-http://account9.livebox.co.in/velantvhls/live.m3u8
+https://account8.livebox.co.in/velantvhls/live.m3u8
 #EXTINF:-1 tvg-id="14" tvg-chno="14" tvg-name="Oscar Tv " tvg-logo="https://livetv.ashokadigital.net/upload/logo/1741858477_PeMGZ-pz_400x400.png" group-title="Tamil Nadu Channels",14 Oscar Tv 
 https://account21.livebox.co.in/oscartvhls/live.m3u8
 #EXTINF:-1 tvg-id="15" tvg-chno="15" tvg-name="SSCN tV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1756807421_d9220ae9-986b-4336-a2a9-9c212cb00935-removebg-preview.png" group-title="Tamil Nadu Channels",15 SSCN tV
@@ -250,7 +250,7 @@ http://player.applemedianetwork.com/jcv/jcv.html
 #EXTINF:-1 tvg-id="231" tvg-chno="231" tvg-name="sky tv " tvg-logo="https://livetv.ashokadigital.net/upload/logo/1785241634_SKY%20LOGO.png" group-title="Tamil Nadu Channels",231 sky tv 
 http://skytv-iptv.sscloud7.in/live/skytv/index.m3u8
 #EXTINF:-1 tvg-id="232" tvg-chno="232" tvg-name="athithoothartv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1785218651_1785156668_athithoothartv.png" group-title="Christian Tv Channels",232 athithoothartv
-https://athithoothartv-hls.proxy.nellaiiptv.com/live/athithoothartv/index.m3u8
+http://athithoothartv.stream.nellaiiptv.com/live/athithoothartv/index.m3u8
 #EXTINF:-1 tvg-id="233" tvg-chno="233" tvg-name="garudan tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1787643805_garudan%20tv.png" group-title="Tamil Nadu Channels",233 garudan tv
 http://play.applelive.in/hls/garudantv.m3u8
 #EXTINF:-1 tvg-id="234" tvg-chno="234" tvg-name="GRACE TV MADURAI" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1794730690_Grace%20TV%20Royal%20Broadcast%20Emblem.png" group-title="Tamil Nadu Channels",234 GRACE TV MADURAI
@@ -273,8 +273,6 @@ http://manishatv1.sscloud7.in/live/maishatv/index.m3u8
 https://applelive.in/cgntv/cgntv/index.m3u8
 #EXTINF:-1 tvg-id="245" tvg-chno="245" tvg-name="joshua tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1788015723_IMG_20260829_202503_341.png" group-title="Christian Tv Channels",245 joshua tv
 https://joshuatv-hs1.tamilstream.in/joshuatv/joshuatv/playlist.m3u8
-#EXTINF:-1 tvg-id="246" tvg-chno="246" tvg-name="leo tv hd" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1788335982_27f17779-7c3a-4305-b69f-0d2a89986df3-Photoroom.png" group-title="Tamil Nadu Channels",246 leo tv hd
-
 #EXTINF:-1 tvg-id="248" tvg-chno="248" tvg-name="kingdom channel" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1789927049_qUntitled-1s.png" group-title="Christian Tv Channels",248 kingdom channel
 https://rtmp.applelive.in/kingdomtv/kingdomtv/index.m3u8
 #EXTINF:-1 tvg-id="249" tvg-chno="249" tvg-name="TIFC TV " tvg-logo="https://livetv.ashokadigital.net/upload/logo/1790226217_WhatsApp%20Image%202026-09-24%20at%207.26.44%20AM.jpeg" group-title="Tamil Nadu Channels",249 TIFC TV 
