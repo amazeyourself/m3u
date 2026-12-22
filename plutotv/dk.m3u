@@ -1,6 +1,8 @@
 #EXTM3U x-tvg-url="https://i.mjh.nz/PlutoTV/dk.xml.gz"
 #EXTINF:-1 tvg-id="6b084e9113715d850c8d80e1" tvg-name="Ex on the Beach Danmark" tvg-logo="https://images.pluto.tv/channels/6b084e9113715d850c8d80e1/colorLogoPNG_1796209184784.png",Ex on the Beach Danmark
 https://jmp2.uk/plu-6b084e9113715d850c8d80e1.m3u8
+#EXTINF:-1 tvg-id="6ae9ff4d911b1261803fb30a" tvg-name="Paradise Hotel: Ny sæson" tvg-logo="https://images.pluto.tv/channels/6ae9ff4d911b1261803fb30a/colorLogoPNG_1797434882779.png",Paradise Hotel: Ny sæson
+https://jmp2.uk/plu-6ae9ff4d911b1261803fb30a.m3u8
 #EXTINF:-1 tvg-id="6b084ed7b59d56a6bb8131e1" tvg-name="Grænseløst forelsket" tvg-logo="https://images.pluto.tv/channels/6b084ed7b59d56a6bb8131e1/colorLogoPNG_1796209455052.png",Grænseløst forelsket
 https://jmp2.uk/plu-6b084ed7b59d56a6bb8131e1.m3u8
 #EXTINF:-1 tvg-id="6b08530b0ae6f7b4fb40bd83" tvg-name="Say yes to the dress" tvg-logo="https://images.pluto.tv/channels/6b08530b0ae6f7b4fb40bd83/colorLogoPNG_1796226671320.png",Say yes to the dress
@@ -117,7 +119,7 @@ https://jmp2.uk/plu-698ddf8fe93b210d1aaaa2fc.m3u8
 https://jmp2.uk/plu-6272511cb389bb0007b30b09.m3u8
 #EXTINF:-1 tvg-id="643814ef479f6400086ff043" tvg-name="Mit plastikmareridt" tvg-logo="https://images.pluto.tv/channels/643814ef479f6400086ff043/colorLogoPNG.png",Mit plastikmareridt
 https://jmp2.uk/plu-643814ef479f6400086ff043.m3u8
-#EXTINF:-1 tvg-id="61c098df897b9d00070375c8" tvg-name="South Park" tvg-logo="https://images.pluto.tv/channels/61c098df897b9d00070375c8/colorLogoPNG_1754471522651.png",South Park
+#EXTINF:-1 tvg-id="61c098df897b9d00070375c8" tvg-name="South Park" tvg-logo="https://images.pluto.tv/channels/61c098df897b9d00070375c8/colorLogoPNG_1797840870936.png",South Park
 https://jmp2.uk/plu-61c098df897b9d00070375c8.m3u8
 #EXTINF:-1 tvg-id="65d879bd0d4561000805d190" tvg-name="South Park: Kenny Collection" tvg-logo="https://images.pluto.tv/channels/65d879bd0d4561000805d190/colorLogoPNG.png",South Park: Kenny Collection
 https://jmp2.uk/plu-65d879bd0d4561000805d190.m3u8
@@ -357,10 +359,10 @@ https://jmp2.uk/plu-660d667519ca71000849a1e1.m3u8
 https://jmp2.uk/plu-6915e0eda570568f53435398.m3u8
 #EXTINF:-1 tvg-id="627254d6ba35210007e5d4ca" tvg-name="Project Runway" tvg-logo="https://images.pluto.tv/channels/627254d6ba35210007e5d4ca/colorLogoPNG.png",Project Runway
 https://jmp2.uk/plu-627254d6ba35210007e5d4ca.m3u8
-#EXTINF:-1 tvg-id="6a329b4aff3691f8e69cc74f" tvg-name="The Bob Ross Channel" tvg-logo="https://images.pluto.tv/channels/6a329b4aff3691f8e69cc74f/colorLogoPNG_1782465052673.png",The Bob Ross Channel
-https://jmp2.uk/plu-6a329b4aff3691f8e69cc74f.m3u8
 #EXTINF:-1 tvg-id="682b385876963fba9abf0f26" tvg-name="Iron Chef" tvg-logo="https://images.pluto.tv/channels/682b385876963fba9abf0f26/colorLogoPNG_1747663110321.png",Iron Chef
 https://jmp2.uk/plu-682b385876963fba9abf0f26.m3u8
+#EXTINF:-1 tvg-id="6a329b4aff3691f8e69cc74f" tvg-name="The Bob Ross Channel" tvg-logo="https://images.pluto.tv/channels/6a329b4aff3691f8e69cc74f/colorLogoPNG_1782465052673.png",The Bob Ross Channel
+https://jmp2.uk/plu-6a329b4aff3691f8e69cc74f.m3u8
 #EXTINF:-1 tvg-id="61c194ff6f23a7000780073a" tvg-name="Hell's Kitchen" tvg-logo="https://images.pluto.tv/channels/61c194ff6f23a7000780073a/colorLogoPNG.png",Hell's Kitchen
 https://jmp2.uk/plu-61c194ff6f23a7000780073a.m3u8
 #EXTINF:-1 tvg-id="65d7239066eec8000881e293" tvg-name="Come Dine with Me" tvg-logo="https://images.pluto.tv/channels/65d7239066eec8000881e293/colorLogoPNG.png",Come Dine with Me
