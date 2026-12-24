@@ -118,9 +118,9 @@ https://app.ashokadigital.net/app/cbc54d21/index.m3u8
 #EXTINF:-1 tvg-id="110" tvg-chno="110" tvg-name="RAINBOW TV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1731942805_RAINBOW%20TV.png" group-title="Tamil Nadu Channels",110 RAINBOW TV
 https://live.cloudvu.in/rainbowtv/ssdslive/playlist.m3u8
 #EXTINF:-1 tvg-id="111" tvg-chno="111" tvg-name="acp tv madurai" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1746108596_ACP%20TV%20LOGO%2026-Mar-2025%2014-57-40%20(2)-1.png" group-title="Tamil Nadu Channels",111 acp tv madurai
-http://103.87.105.51:8080/acphd/acphd.m3u8
+http://ajkmadurai.ridsys.in:84/playout/channel/ACP_TV_HD/hls/stream.m3u8
 #EXTINF:-1 tvg-id="112" tvg-chno="112" tvg-name="Acp Tv Classic Madurai" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1746108655_ACP%20TV%20LOGO%2026-Mar-2025%2014-57-40%20(2)-2.png" group-title="Tamil Nadu Channels",112 Acp Tv Classic Madurai
-http://103.87.105.51:8080/acpclassic/acpclassic.m3u8
+http://ajkmadurai.ridsys.in:84/playout/channel/ACP_CLASSIC_HD/hls/stream.m3u8
 #EXTINF:-1 tvg-id="113" tvg-chno="113" tvg-name="Omsakthitv sankarankovil" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1746107774_rannig%20logo%20copy%20(1).png" group-title="Tamil Nadu Channels",113 Omsakthitv sankarankovil
 https://app.ashokadigital.net/app/3e178460/index.m3u8
 #EXTINF:-1 tvg-id="114" tvg-chno="114" tvg-name="Veerali tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1741273429_logo.gif" group-title="Tamil Nadu Channels",114 Veerali tv
@@ -136,7 +136,7 @@ http://198.144.149.206:8080/DINESH/rojatv/index.m3u8?token=IBC
 #EXTINF:-1 tvg-id="120" tvg-chno="120" tvg-name="ROJA MOVICE" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1795962704_1793087527_roja%20movice-Photoroom.png" group-title="Tamil Nadu Channels",120 ROJA MOVICE
 http://198.144.149.206:8080/DINESH/rojamovies/index.m3u8?token=IBC
 #EXTINF:-1 tvg-id="121" tvg-chno="121" tvg-name="ACP Isai oli" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1762800961_WhatsApp%20Image%202025-11-10%20at%202.03.57%20PM.jpeg" group-title="Tamil Nadu Channels",121 ACP Isai oli
-http://103.87.105.51:8080/acpisaioli/acpisaioli.m3u8
+http://ajkmadurai.ridsys.in:85/playout/channel/ACN_ISAI_OLI_HD/hls/stream.m3u8
 #EXTINF:-1 tvg-id="122" tvg-chno="122" tvg-name="Y  TV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1795685792_Y%20TV.png" group-title="Tamil Nadu Channels",122 Y  TV
 http://ajkmadurai.ridsys.in:84/playout/channel/Y_TV/hls/stream.m3u8
 #EXTINF:-1 tvg-id="123" tvg-chno="123" tvg-name="PR TV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1752245098_PR%20TV%20LOGO%20PNG.png" group-title="Tamil Nadu Channels",123 PR TV
