@@ -1,8 +1,4 @@
 #EXTM3U
-#EXTINF:-1 tvg-chno="1" tvg-id="344" tvg-name="INFO" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1780511754.webp" group-title="",1 INFO
-https://srv4.nellaiiptv.com/live/info-channel/index.m3u8
-#EXTINF:-1 tvg-chno="1" tvg-id="344" tvg-name="INFO" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1780511754.webp" group-title="",1 INFO [RTMP]
-
 #EXTINF:-1 tvg-chno="2" tvg-id="2" tvg-name="DURESH TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1787301696.webp" group-title="Entertainment",2 DURESH TV
 http://srvvii.nellaiiptv.com:8033/app-restream/e434f1-dureshtv/index.m3u8
 #EXTINF:-1 tvg-chno="2" tvg-id="2" tvg-name="DURESH TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1787301696.webp" group-title="Entertainment",2 DURESH TV [RTMP]
