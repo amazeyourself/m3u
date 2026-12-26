@@ -125,3 +125,5 @@ https://vtvhd.stream.onecloudlive.in/vtvhd/rtv/index.m3u8
 https://live.toponlinetv.com/abnaztv/index.m3u8
 #EXTINF:-1 tvg-id="70" tvg-chno="70" tvg-name="KAVINTV" tvg-logo="http://phoenixcreations.online/ott/jayamott/uploads/1796627609_WhatsApp Image 2026-12-06 at 11.54.33 PM.jpeg" tvg-region="",KAVINTV
 http://198.144.149.206:8080/NOTV/KAVINTV/index.m3u8?token=GTR
+#EXTINF:-1 tvg-id="71" tvg-chno="71" tvg-name="cityaalayam" tvg-logo="http://phoenixcreations.online/ott/jayamott/uploads/1798203486_Kovil  - 1 PNG.png" tvg-region="",cityaalayam
+https://hd.singamcloud.in/cityaalayam/cityaalayam/index.m3u8
