@@ -116,7 +116,7 @@ https://app.ashokadigital.net/app/6196d7ff/index.m3u8
 #EXTINF:-1 tvg-id="102" tvg-chno="102" tvg-name="kathir tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1776329455_KATHIR%20TV.png" group-title="Tamil Nadu Channels",102 kathir tv
 https://app.ashokadigital.net/app/cbc54d21/index.m3u8
 #EXTINF:-1 tvg-id="110" tvg-chno="110" tvg-name="RAINBOW TV" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1731942805_RAINBOW%20TV.png" group-title="Tamil Nadu Channels",110 RAINBOW TV
-https://live.cloudvu.in/rainbowtv/ssdslive/playlist.m3u8
+https://live.cloudvu.in/rainbowtv/ssdslive/playlist.m3u8?mso=24b86437142a
 #EXTINF:-1 tvg-id="111" tvg-chno="111" tvg-name="acp tv madurai" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1746108596_ACP%20TV%20LOGO%2026-Mar-2025%2014-57-40%20(2)-1.png" group-title="Tamil Nadu Channels",111 acp tv madurai
 http://ajkmadurai.ridsys.in:84/playout/channel/ACP_TV_HD/hls/stream.m3u8
 #EXTINF:-1 tvg-id="112" tvg-chno="112" tvg-name="Acp Tv Classic Madurai" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1746108655_ACP%20TV%20LOGO%2026-Mar-2025%2014-57-40%20(2)-2.png" group-title="Tamil Nadu Channels",112 Acp Tv Classic Madurai
