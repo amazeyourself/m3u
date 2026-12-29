@@ -163,3 +163,7 @@ http://podhigai-primetv.stream.nellaiiptv.com:80/live/podhigai-primetv/index.m3u
 https://streaming.livebox.co.in/Tharunmovieshls/live.m3u8
 #EXTINF:-1 tvg-chno="50" tvg-id="400" tvg-name="THARUN MOVIES" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1787311587.webp" group-title="Movies",50 THARUN MOVIES [RTMP]
 
+#EXTINF:-1 tvg-chno="336" tvg-id="159" tvg-name="ATHITHOOTHAR TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1771244683.webp" group-title="Devotional",336 ATHITHOOTHAR TV
+http://srvvii.nellaiiptv.com:8033/app-restream/ae5dja-athithoothartv/index.m3u8
+#EXTINF:-1 tvg-chno="336" tvg-id="159" tvg-name="ATHITHOOTHAR TV" tvg-logo="https://api.nellaiiptv.com/public/uploads/channel/logos/1771244683.webp" group-title="Devotional",336 ATHITHOOTHAR TV [RTMP]
+
