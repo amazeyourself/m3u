@@ -56,8 +56,6 @@ https://viimediacdn.wiseplayout.com/viimedia/master.m3u8
 https://livestream.unlimitedcdn.com/agm-dc/desi-channel/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-chno="2110" tvg-name="Punjab Mail USA" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/375062410_746674004142191_3679713481887418192_n-1695131283758.webp" group-title="News",Punjab Mail USA
 https://cdn12.henico.net:8443/live/punjabmailusa/index.m3u8
-#EXTINF:-1 tvg-id="" tvg-chno="2120" tvg-name="TV NRI Canada" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/286040681_5114536905296977_5286246418919181607_n-1695221089105.webp" group-title="News",TV NRI Canada
-https://streamer12.vdn.dstreamone.net/nritv/nritv/chunks.m3u8
 #EXTINF:-1 tvg-id="" tvg-chno="2130" tvg-name="Tabbar Hits" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/z-1755812800468.webp" group-title="Movies",Tabbar Hits
 https://stream.ottlive.co.in/tabbarhits/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-chno="2130" tvg-name="D5 Punjabi" tvg-logo="https://cdn.neotvapp.com/file/quickfox/top-tv/channels/d5-1796357579498.webp" group-title="News",D5 Punjabi
