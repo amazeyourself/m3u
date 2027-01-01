@@ -224,7 +224,7 @@ http://srnet.bmlive.net:1935/isaisaral/mystream/playlist.m3u8
 #EXTINF:-1 tvg-id="209" tvg-chno="209" tvg-name="himalaya tv " tvg-logo="https://livetv.ashokadigital.net/upload/logo/1780921420_himalaya%20tv%20hosur.png" group-title="Tamil Nadu Channels",209 himalaya tv 
 https://app.ashokadigital.net/app/eb990565/index.m3u8
 #EXTINF:-1 tvg-id="213" tvg-chno="213" tvg-name="HAI TV " tvg-logo="https://livetv.ashokadigital.net/upload/logo/1787907930_IMG_3011.PNG" group-title="Tamil Nadu Channels",213 HAI TV 
-https://play.applelive.in/haitv/haitv.m3u8
+https://applelive.in/stv/stv/index.m3u8
 #EXTINF:-1 tvg-id="214" tvg-chno="214" tvg-name="Sri Naga Sai Tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1751355066_250%20sri%20naga%20sai%20trust%20tv.png" group-title="Bakthi",214 Sri Naga Sai Tv
 http://singamcloud.in/saibaba/livekovai/index.m3u8
 #EXTINF:-1 tvg-id="215" tvg-chno="215" tvg-name="aalaya magimai" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1770880756_AALYA%20MAGAMAI%20TV%20LOGO%20BAKTHI%20TV.png" group-title="Tamil Nadu Channels",215 aalaya magimai
@@ -293,6 +293,8 @@ https://singamcloud.in/sikaramtv/sikaramtv/index.m3u8
 https://y53ryqyq.tamilstreams.com/dkrZtw2M/kcn-tv/index.m3u8
 #EXTINF:-1 tvg-id="258" tvg-chno="258" tvg-name="ayus tv" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1798519424_WhatsApp%20Image%202026-12-29%20at%2010.04.28%20AM.jpeg" group-title="Tamil Nadu Channels",258 ayus tv
 https://y53ryqyq.tamilstreams.com/dkrZtw2M/iptv/index.m3u8
+#EXTINF:-1 tvg-id="259" tvg-chno="259" tvg-name="varshan media" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1798729945_534f4f0f-468b-4719-b3ba-d3b7a7afb8a7-Photoroom.png" group-title="Tamil Nadu Channels",259 varshan media
+https://live-stream.in/varshanmedia/varshanmedia/index.m3u8
 #EXTINF:-1 tvg-id="274" tvg-chno="274" tvg-name="Ashoka Channel" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1732631212_ashoka%202%20logo.png" group-title="Tamil Nadu Channels",274 Ashoka Channel
 https://stream.ashokadigital.net/ashokaslm/ashokahd/index.m3u8
 #EXTINF:-1 tvg-id="275" tvg-chno="275" tvg-name="POTHIGAI FM" tvg-logo="https://livetv.ashokadigital.net/upload/logo/1790769821_WhatsApp%20Image%202026-09-30%20at%204.58.03%20PM.jpeg" group-title="Tamil Nadu Channels",275 POTHIGAI FM
